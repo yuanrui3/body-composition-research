@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this repository at the commit used and credit the original data providers listed in SOURCES.md."
+title: "Body composition from torso geometry"
+type: software
+authors:
+  - name: "yuanrui3"
+repository-code: "https://github.com/yuanrui3/body-composition-research"
+date-released: 2026-12-13
+keywords:
+  - bioimpedance
+  - body composition
+  - computer vision
+  - repeatability

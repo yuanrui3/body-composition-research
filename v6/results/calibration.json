@@ -1,0 +1,237 @@
+{
+  "cohort": "Movement_NoFace",
+  "reference_method": "Tanita MC-980 BIA",
+  "participants": 106,
+  "sampled_frames": 3476,
+  "reference_visits_per_person": 1,
+  "longitudinally_validated": false,
+  "design": "Earliest two versus latest two eligible captures, disjoint in time, same recording.",
+  "units": "BIA percentage points. Fractions are on the 0 to 1 scale.",
+  "unchanged_baseline_mae_by_construction": 0.0,
+  "conditions": {
+    "crop_to_crop": {
+      "n": 87,
+      "supported": 83,
+      "raw_mae": 3.8250930897963746,
+      "mean_absolute_shift": 1.2211874068759432,
+      "mean_shift": 0.17593014985874966,
+      "median_absolute_shift": 0.7114094056015894,
+      "p90_absolute_shift": 2.944009535054961,
+      "fraction_over_two": 0.21839080459770116,
+      "fraction_over_one": 0.40229885057471265,
+      "absolute_shift_interval": {
+        "mean": 1.2211874068759432,
+        "ci95": [
+          0.9709787890962702,
+          1.4785842654991739
+        ]
+      },
+      "folds": [
+        19,
+        16,
+        14,
+        19,
+        19
+      ],
+      "supported_mean_absolute_shift": 1.1745957098403925
+    },
+    "crop_to_full": {
+      "n": 87,
+      "supported": 84,
+      "raw_mae": 3.6366699438293772,
+      "mean_absolute_shift": 1.7507969627600284,
+      "mean_shift": -0.9570547007324882,
+      "median_absolute_shift": 1.3785652858132984,
+      "p90_absolute_shift": 3.7705747478958775,
+      "fraction_over_two": 0.3103448275862069,
+      "fraction_over_one": 0.6206896551724138,
+      "absolute_shift_interval": {
+        "mean": 1.7507969627600284,
+        "ci95": [
+          1.4548353847249447,
+          2.072178794268907
+        ]
+      },
+      "folds": [
+        20,
+        16,
+        16,
+        17,
+        18
+      ],
+      "supported_mean_absolute_shift": 1.7253457291541467
+    },
+    "full_to_crop": {
+      "n": 89,
+      "supported": 86,
+      "raw_mae": 3.810451300622234,
+      "mean_absolute_shift": 1.4749789975252017,
+      "mean_shift": 0.9524271693652783,
+      "median_absolute_shift": 1.2305328669776614,
+      "p90_absolute_shift": 3.0529897935281474,
+      "fraction_over_two": 0.23595505617977527,
+      "fraction_over_one": 0.6179775280898876,
+      "absolute_shift_interval": {
+        "mean": 1.4749789975252017,
+        "ci95": [
+          1.2361420958158804,
+          1.724396116577338
+        ]
+      },
+      "folds": [
+        20,
+        16,
+        17,
+        17,
+        19
+      ],
+      "supported_mean_absolute_shift": 1.4738612858060682
+    },
+    "full_to_full": {
+      "n": 91,
+      "supported": 87,
+      "raw_mae": 3.6374268714383584,
+      "mean_absolute_shift": 1.2224663694914748,
+      "mean_shift": -0.21062270224378132,
+      "median_absolute_shift": 0.774146298431976,
+      "p90_absolute_shift": 2.354537690167543,
+      "fraction_over_two": 0.15384615384615385,
+      "fraction_over_one": 0.4175824175824176,
+      "absolute_shift_interval": {
+        "mean": 1.2224663694914748,
+        "ci95": [
+          0.9666820645428668,
+          1.5270437332552473
+        ]
+      },
+      "folds": [
+        20,
+        18,
+        17,
+        17,
+        19
+      ],
+      "supported_mean_absolute_shift": 1.2273254735130372
+    }
+  },
+  "matched_group_sizes": {
+    "full": {
+      "n": 63,
+      "per_set": {
+        "1": {
+          "combinations_per_person": 16,
+          "mean_absolute_shift": 1.3605203049291612,
+          "fraction_over_two": 0.2003968253968254,
+          "change_vs_two": {
+            "mean": 0.34324532802379226,
+            "ci95": [
+              0.28549458108368586,
+              0.40087818275467846
+            ]
+          }
+        },
+        "2": {
+          "combinations_per_person": 36,
+          "mean_absolute_shift": 1.0172749769053688,
+          "fraction_over_two": 0.11860670194003527
+        },
+        "3": {
+          "combinations_per_person": 16,
+          "mean_absolute_shift": 0.8369848118183214,
+          "fraction_over_two": 0.09226190476190477,
+          "change_vs_two": {
+            "mean": -0.18029016508704726,
+            "ci95": [
+              -0.22272005343234832,
+              -0.14058879465601928
+            ]
+          }
+        },
+        "4": {
+          "combinations_per_person": 1,
+          "mean_absolute_shift": 0.7060184630386475,
+          "fraction_over_two": 0.07936507936507936,
+          "change_vs_two": {
+            "mean": -0.3112565138667214,
+            "ci95": [
+              -0.3933342933184798,
+              -0.2344771670841503
+            ]
+          }
+        }
+      }
+    },
+    "crop": {
+      "n": 58,
+      "per_set": {
+        "1": {
+          "combinations_per_person": 16,
+          "mean_absolute_shift": 1.668824101195177,
+          "fraction_over_two": 0.27478448275862066,
+          "change_vs_two": {
+            "mean": 0.44738201431106767,
+            "ci95": [
+              0.3778190232631588,
+              0.5265362587967909
+            ]
+          }
+        },
+        "2": {
+          "combinations_per_person": 36,
+          "mean_absolute_shift": 1.2214420868841094,
+          "fraction_over_two": 0.18917624521072796
+        },
+        "3": {
+          "combinations_per_person": 16,
+          "mean_absolute_shift": 0.9978273177126954,
+          "fraction_over_two": 0.15086206896551724,
+          "change_vs_two": {
+            "mean": -0.22361476917141387,
+            "ci95": [
+              -0.28721789210270043,
+              -0.17016519700469382
+            ]
+          }
+        },
+        "4": {
+          "combinations_per_person": 1,
+          "mean_absolute_shift": 0.8465716599468477,
+          "fraction_over_two": 0.1206896551724138,
+          "change_vs_two": {
+            "mean": -0.3748704269372616,
+            "ci95": [
+              -0.48529103491114267,
+              -0.2783412772110635
+            ]
+          }
+        }
+      }
+    }
+  },
+  "matched_framing": {
+    "full_changed_vs_consistent": {
+      "n": 70,
+      "first": 1.432131828081683,
+      "second": 1.0446194886068303,
+      "first_minus_second": {
+        "mean": 0.3875123394748527,
+        "ci95": [
+          0.16229504746136186,
+          0.6259825916626294
+        ]
+      }
+    },
+    "crop_changed_vs_consistent": {
+      "n": 70,
+      "first": 1.371712105520025,
+      "second": 1.05382387058487,
+      "first_minus_second": {
+        "mean": 0.31788823493515483,
+        "ci95": [
+          0.10589697665275212,
+          0.527607657526788
+        ]
+      }
+    }
+  }
+}

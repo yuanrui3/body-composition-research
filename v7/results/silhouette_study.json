@@ -1,0 +1,109 @@
+{
+  "source": "s3://amazon-bodym/",
+  "objective": "Predict four side-outline widths from 24 front bands.",
+  "units": "Fraction of approximate torso length. No body fat, metadata or tape labels.",
+  "aggregation": "Equal weight per supplied subject. Mean over distinct sides is the target.",
+  "train": {
+    "source_pairs": 6134,
+    "source_people": 2018,
+    "pair_counts": {
+      "incomplete_outline": 1597,
+      "accepted_pairs": 4392,
+      "duplicate_pair": 145
+    },
+    "people": 1603,
+    "repeated_front_people": 1140,
+    "front_masks": 4356,
+    "side_masks": 3662
+  },
+  "testA": {
+    "source_pairs": 1684,
+    "source_people": 87,
+    "pair_counts": {
+      "accepted_pairs": 1028,
+      "incomplete_outline": 608,
+      "duplicate_pair": 48
+    },
+    "people": 87,
+    "repeated_front_people": 86,
+    "front_masks": 1021,
+    "side_masks": 657,
+    "metrics": {
+      "training_mean_mae": 0.0517139178633854,
+      "ridge_mae": 0.028840998546436833,
+      "encoder_mae": 0.028837042643225435,
+      "pooled_encoder_mae": 0.025876622505338145,
+      "encoder_minus_training_mean": {
+        "mean": -0.022876875220159954,
+        "ci95": [
+          -0.031390984498773845,
+          -0.01534955992676721
+        ]
+      },
+      "encoder_minus_ridge": {
+        "mean": -3.955903211388115e-06,
+        "ci95": [
+          -0.000125499352135654,
+          0.00010975680848493424
+        ]
+      },
+      "pair_gap": {
+        "people": 86,
+        "ridge": 0.017486308131172967,
+        "encoder": 0.01710413186698151,
+        "encoder_minus_ridge": {
+          "mean": -0.0003821762641914577,
+          "ci95": [
+            -0.0005001296807403645,
+            -0.0002924445239710989
+          ]
+        }
+      }
+    }
+  },
+  "testB": {
+    "source_pairs": 1160,
+    "source_people": 400,
+    "pair_counts": {
+      "accepted_pairs": 600,
+      "incomplete_outline": 560
+    },
+    "people": 335,
+    "repeated_front_people": 173,
+    "front_masks": 600,
+    "side_masks": 600,
+    "metrics": {
+      "training_mean_mae": 0.0617350085171804,
+      "ridge_mae": 0.036954817449779104,
+      "encoder_mae": 0.036952129391113656,
+      "pooled_encoder_mae": 0.03450746748165003,
+      "encoder_minus_training_mean": {
+        "mean": -0.02478287912606674,
+        "ci95": [
+          -0.029667706767971754,
+          -0.020093424810861328
+        ]
+      },
+      "encoder_minus_ridge": {
+        "mean": -2.6880586654481533e-06,
+        "ci95": [
+          -7.675640314639563e-05,
+          7.230549433816163e-05
+        ]
+      },
+      "pair_gap": {
+        "people": 173,
+        "ridge": 0.03077449025930726,
+        "encoder": 0.030299203772651342,
+        "encoder_minus_ridge": {
+          "mean": -0.0004752864866559117,
+          "ci95": [
+            -0.0006382708343898445,
+            -0.00033854785382361914
+          ]
+        }
+      }
+    }
+  },
+  "shared_test_subject_keys": 1
+}

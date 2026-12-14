@@ -1,0 +1,63 @@
+{
+  "dataset": "ARA",
+  "scope": "Geometry only. No automated labels or fat percentages.",
+  "split": "First 150 JPEGs by SHA256 of partial-v7/ plus file bytes for development. Unknown subject grouping. The other 149 images are held out.",
+  "repeat": "Among accepted images only, run the five-size checks again after 97% resize.",
+  "development_variants_total": {
+    "pad": 3,
+    "tall": 2,
+    "flip": 2
+  },
+  "development": {
+    "images": 150,
+    "baseline_accepted": 2,
+    "baseline_any_size": 6,
+    "baseline_size_disagreement": 4,
+    "attempted": {
+      "pad": 71,
+      "flip": 5
+    },
+    "additional": 1,
+    "additional_by_retry": {
+      "pad": 1
+    },
+    "combined_accepted": 3,
+    "native_pass_again": 2,
+    "additional_pass_again": 0,
+    "combined_pass_again": 2
+  },
+  "held_out": {
+    "images": 149,
+    "baseline_accepted": 2,
+    "baseline_any_size": 3,
+    "baseline_size_disagreement": 3,
+    "attempted": {
+      "pad": 86,
+      "flip": 2
+    },
+    "additional": 0,
+    "additional_by_retry": {},
+    "combined_accepted": 2,
+    "native_pass_again": 1,
+    "additional_pass_again": 0,
+    "combined_pass_again": 1
+  },
+  "all": {
+    "images": 299,
+    "baseline_accepted": 4,
+    "baseline_any_size": 9,
+    "baseline_size_disagreement": 7,
+    "attempted": {
+      "pad": 157,
+      "flip": 7
+    },
+    "additional": 1,
+    "additional_by_retry": {
+      "pad": 1
+    },
+    "combined_accepted": 5,
+    "native_pass_again": 3,
+    "additional_pass_again": 0,
+    "combined_pass_again": 3
+  }
+}

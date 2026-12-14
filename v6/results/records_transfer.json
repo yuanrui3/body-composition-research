@@ -1,0 +1,263 @@
+{
+  "scope": "Records only. Separate cohorts and BIA devices. No image evaluation, linkage or DXA.",
+  "czech": {
+    "cohort": "Movement_NoFace",
+    "device": "Tanita MC-980",
+    "indexed": 120,
+    "eligible": 106
+  },
+  "health": {
+    "cohort": "Health&Gait",
+    "device": "Tanita MC 780-P MA",
+    "indexed": 398,
+    "eligible": 396,
+    "measurement_mirror_sha256": "6beffdaafd5531561e95d54e598a4dc4fa025d940e3d18c778155b5918c5e633",
+    "provenance": "Paired_Study_v4 mirror matches patients_measures.csv from Zenodo record 14039922 byte for byte."
+  },
+  "protocol": {
+    "fields": [
+      "age",
+      "female",
+      "height_cm",
+      "weight_kg"
+    ],
+    "design": "v6 fusion.design with BMI terms and sex interactions",
+    "waist_control": "Add measured waist in cm and waist divided by height",
+    "fit": "Standardization and ridge regression on the source cohort alone",
+    "support": "Source min and max of every design column and predicted value within source BIA range",
+    "units": "percentage points",
+    "bias": "prediction minus target BIA reading",
+    "delta_mae": "records plus waist minus records on the same people",
+    "ci95": "4000 target participant bootstrap draws conditional on the fitted source model",
+    "limitations": "Cohort, device and measurement protocol effects cannot be separated."
+  },
+  "czech_to_health": {
+    "train_n": 106,
+    "target_n": 396,
+    "outside_source_age": 224,
+    "rejections": {
+      "records": {
+        "input_range": 263,
+        "output_range": 0
+      },
+      "records_plus_waist": {
+        "input_range": 263,
+        "output_range": 0
+      }
+    },
+    "all_target": {
+      "records": {
+        "n": 396,
+        "mae": 4.170746027622017,
+        "bias": {
+          "mean": -2.9863223786810313,
+          "ci95": [
+            -3.433891391440132,
+            -2.5433924085702655
+          ]
+        },
+        "p90": 8.665806062405355
+      },
+      "records_plus_waist": {
+        "n": 396,
+        "mae": 4.520813576149737,
+        "bias": {
+          "mean": -3.767653739868683,
+          "ci95": [
+            -4.196319191749877,
+            -3.347092269716207
+          ]
+        },
+        "p90": 8.97794101552314
+      },
+      "delta_mae": {
+        "mean": 0.35006754852772015,
+        "ci95": [
+          0.2428081645149437,
+          0.4512007616288418
+        ]
+      }
+    },
+    "in_range": {
+      "records": {
+        "n": 133,
+        "mae": 2.9664577776121854,
+        "bias": {
+          "mean": -1.3295612849067935,
+          "ci95": [
+            -1.9492109572766763,
+            -0.738064586739954
+          ]
+        },
+        "p90": 7.068849880048133
+      },
+      "records_plus_waist": {
+        "n": 133,
+        "mae": 3.088902188063712,
+        "bias": {
+          "mean": -1.847570411537888,
+          "ci95": [
+            -2.4541161900527535,
+            -1.2645750472598833
+          ]
+        },
+        "p90": 7.0454796358252505
+      }
+    },
+    "out_of_range_records": {
+      "n": 263,
+      "mae": 4.779758716790487,
+      "bias": {
+        "mean": -3.824152133327319,
+        "ci95": [
+          -4.391999438722684,
+          -3.2538487991409064
+        ]
+      },
+      "p90": 9.725341663783688
+    },
+    "both_in_range": {
+      "records": {
+        "n": 133,
+        "mae": 2.9664577776121854,
+        "bias": {
+          "mean": -1.3295612849067935,
+          "ci95": [
+            -1.9492109572766763,
+            -0.738064586739954
+          ]
+        },
+        "p90": 7.068849880048133
+      },
+      "records_plus_waist": {
+        "n": 133,
+        "mae": 3.088902188063712,
+        "bias": {
+          "mean": -1.847570411537888,
+          "ci95": [
+            -2.4541161900527535,
+            -1.2645750472598833
+          ]
+        },
+        "p90": 7.0454796358252505
+      },
+      "delta_mae": {
+        "mean": 0.12244441045152603,
+        "ci95": [
+          0.012065752458752374,
+          0.23727514770693875
+        ]
+      }
+    }
+  },
+  "health_to_czech": {
+    "train_n": 396,
+    "target_n": 106,
+    "outside_source_age": 1,
+    "rejections": {
+      "records": {
+        "input_range": 4,
+        "output_range": 0
+      },
+      "records_plus_waist": {
+        "input_range": 6,
+        "output_range": 0
+      }
+    },
+    "all_target": {
+      "records": {
+        "n": 106,
+        "mae": 3.117963377774144,
+        "bias": {
+          "mean": 0.8920261344074314,
+          "ci95": [
+            0.15317540850500985,
+            1.6407419940930825
+          ]
+        },
+        "p90": 5.629284422991702
+      },
+      "records_plus_waist": {
+        "n": 106,
+        "mae": 3.3004082915746817,
+        "bias": {
+          "mean": 1.711302135687926,
+          "ci95": [
+            0.9825410149919547,
+            2.4857315857008544
+          ]
+        },
+        "p90": 6.463393876359136
+      },
+      "delta_mae": {
+        "mean": 0.18244491380053854,
+        "ci95": [
+          -0.14389376152219302,
+          0.5449505428845697
+        ]
+      }
+    },
+    "in_range": {
+      "records": {
+        "n": 102,
+        "mae": 3.1469896247496862,
+        "bias": {
+          "mean": 0.8337607247803576,
+          "ci95": [
+            0.05387707703482734,
+            1.6098152592420174
+          ]
+        },
+        "p90": 5.792714088394811
+      },
+      "records_plus_waist": {
+        "n": 100,
+        "mae": 3.237975567063773,
+        "bias": {
+          "mean": 1.5535230418238108,
+          "ci95": [
+            0.767220674442708,
+            2.30133951724196
+          ]
+        },
+        "p90": 6.377501376655169
+      }
+    },
+    "out_of_range_records": {
+      "n": 4
+    },
+    "both_in_range": {
+      "records": {
+        "n": 100,
+        "mae": 3.1811991973534415,
+        "bias": {
+          "mean": 0.8287025106867105,
+          "ci95": [
+            0.013366104380474603,
+            1.593456527481719
+          ]
+        },
+        "p90": 5.836191840234334
+      },
+      "records_plus_waist": {
+        "n": 100,
+        "mae": 3.237975567063773,
+        "bias": {
+          "mean": 1.5535230418238108,
+          "ci95": [
+            0.767220674442708,
+            2.30133951724196
+          ]
+        },
+        "p90": 6.377501376655169
+      },
+      "delta_mae": {
+        "mean": 0.0567763697103317,
+        "ci95": [
+          -0.19729247431158153,
+          0.32091456824106435
+        ]
+      }
+    }
+  }
+}

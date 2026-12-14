@@ -1,0 +1,31 @@
+# Model card · v6 and v7
+
+## Purpose and boundaries
+
+These models support research into repeatability, framing and the errors of photo-based regression against a specific bioimpedance device. The outcome is an estimate of a device reading in percent. No paired DXA comparison or independent ordinary-photo accuracy study is available. The original recordings show adults in fitted sportswear in a controlled studio. The models have no established use for children, diagnosis, nutrition or treatment decisions, screening, or ranking people.
+
+Input files should show one consenting adult with visible shoulders through the upper hips. Keep face images, measurements, metadata, video and predictions local. The software does not establish consent, verify age, recognize people or confirm visits. Do not use it for covert assessment. Multiple-person checks can miss a second person.
+
+## Model families
+
+- **v6 studio.** A local pose model aligns the shoulder and hip midpoints. Visible edges and arm separation yield six widths relative to projected shoulder span. Separate models use one selected frame or a pooled video profile. Optional augmented fits use complete reported age and sex, height and weight. These are separate from image-only fits. The studio CLI requires an explicit research request and confirmation of the studio protocol.
+- **v6 portrait.** Measure six widths relative to shoulder-to-hip length and again relative to outer shoulder width. Take medians across accepted sizes. Standardize using training adults and apply ridge regression. The model uses 12 image features. Neither a person's records nor other photos enter the individual estimate.
+- **v6 lower outline.** The optional view study can substitute a separate eight-feature regression when portrait geometry fails. The exterior can include clothing or a touching arm. Numerical range failures never trigger substitution. The lower fit had 4.42 points MAE on 529 supported observations from 96 adults across framings. Only 39 adults supplied supported lower observations after a failed portrait check. No supported lower observations had the raised-arm or asymmetric-arm flags. Its overall error cannot be applied to those poses.
+- **v7 hybrid.** A linear projection learned from BodyM masks maps 24 exterior widths to four predicted side-outline features. The BIA regression combines those features with the 12 portrait features. The final fit selected a ridge penalty of 0.30 and a within-person penalty of zero. The four outputs are proxies for shape. No side photo is required at inference. Neither the arm vessel score, shading score nor facial measurements contribute to these predictions.
+
+## Interpretation and failure modes
+
+The v7 quality check measures five resizes of the same photo. It requires stable measurements from at least three, complete edges and a consistent silhouette. A successful check alone gives no evidence about the accuracy of an estimate. Additional research-mode checks require fitted feature ranges, output ranges and compatible model files. The v7 comparison requires support from the v6 portrait comparator. Retries of the pose detector provide diagnostics only.
+
+- `quality_check_only` reports technical eligibility without an estimate.
+- `research_only` identifies experimental values. Read the per-image status and the session status separately.
+- `withheld` means the requested result could not be supported. A missing value is never zero. In some cases only v6 has a value.
+- The optional session mean averages unrounded paired scores. `used_inputs` is one-based. The spread is the maximum minus minimum in percentage points. Duplicate decoded images and multiple-person detections block pooling. Re-encoded copies can evade duplicate detection.
+
+Framing, clothing, perspective, visible boundaries and arm position can change a prediction. Two images can share an error in the same direction. Repeated photos cannot determine an unknown personal offset. The separate measured-baseline experiment has only a same-recording control. It has no longitudinal validation.
+
+## Evaluation scope
+
+The BIA models used one set of 106 matched adults for development. The portrait models used 1,618 training observations and weighted each adult equally. Cross-validation separated people before fitting. Skin, clothing, pose and imaging conditions were not exhaustively represented. The v6 studio group audit uses the categories recorded in the source survey. No reported race or ethnicity data were available for that audit. No demographic category was inferred from the images.
+
+On the 97 adults with repeated, mutually supported crops, v7's session MAE was 3.67 percentage points and its 90th percentile absolute error was 7.61. Bias was +4.08 points in the lowest measured third and −4.30 in the highest. These group summaries cannot establish an individual confidence interval. The [report](RESULTS.md) gives coverage, comparison groups, paired uncertainty and ablations.

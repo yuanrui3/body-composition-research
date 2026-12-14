@@ -1,0 +1,67 @@
+# Reproducing the studies
+
+## Test the software without participant data
+
+Follow the [quick start](README.md#quick-start) in an isolated Python 3.12 environment. The [detector notes](v6/pose_rebuild.md) give exact source and output digests. Use the pinned dependencies and a MediaPipe wheel that contains the expected model assets. FFmpeg and ffprobe must be on the executable path for video work. The optional face diagnostic can use a local OpenCV LBP XML file via `FACE_LBP_XML`. The corresponding test skips when the file is absent. The research estimators do not need that XML.
+
+The test runners use synthetic data and published aggregates. They check fold isolation, feature and weight compatibility, rejection behavior, repeated-view pooling and report consistency. They do not retrain from the raw cohort. To verify the distributed files from the repository root, run `shasum -a 256 -c SHA256SUMS` or `sha256sum -c SHA256SUMS`.
+
+## Rebuild the studio experiments
+
+Use the [original sources](SOURCES.md) under their research terms. Keep all original and temporary data in private storage. The three files in the studio directory must be the original bytes, with the original names.
+
+| File | Source |
+|---|---|
+| `Movement_NoFace.rar` | Zenodo video archive |
+| `Target descriptives.xlsx` | Zenodo target descriptions |
+| `Dataset_physical-fitness.xlsx` | OSF physical fitness project |
+
+Use bsdtar with RAR5 support. Allow about 12 GB of temporary space for a studio run. The programs verify the archive or workbook fingerprints before processing. Each command below processes the linked cohort again. The programs use temporary extraction and may take several minutes. Use a new output directory for each experiment. Run the examples from the repository root and replace paths with your own directories.
+
+~~~sh
+umask 077
+export VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+STUDIO=/private/path/to/studio
+OUT=/private/path/to/new-results
+mkdir -p "$OUT"
+python -B v6/validate.py "$STUDIO" --out "$OUT/studio" --jobs 2
+python -B v6/portrait_study.py "$STUDIO" --out "$OUT/portrait" --jobs 2
+python -B v6/angles_study.py "$STUDIO" --out "$OUT/views" --jobs 2
+python -B v6/calibration_study.py "$STUDIO" --out "$OUT/calibration" --jobs 2
+python -B v7/study.py "$STUDIO" --out "$OUT/hybrid" --jobs 2
+~~~
+
+The last command uses the included silhouette projection. It rebuilds v6 portrait coefficients for the same 1,618 observations and checks the result against the distributed comparator before evaluating v7. A full study should find 106 matched adults, 3,476 sampled frames and 922 primary frames. Check [v7/results/study.json](v7/results/study.json) under `conditions.crop.common_support` for the paired 97-adult comparison. The `all_measurable` section precedes range checks. The aggregate scores are out-of-fold estimates. Running the final weights on training participants would evaluate a different procedure.
+
+The main BIA regression uses participant-balanced ridge regression on standardized features. v7 compares ridge strengths 0.01, 0.03, 0.10 and 0.30 and penalties on within-person variation of 0, 0.5 and 2. The five outer person folds evaluate the model selected by four inner folds. Hardware, floating point libraries and video decoders can affect numerical output. A different crop, decoder or selection policy can change eligibility. Treat a changed sample count as a distinct run.
+
+## Refit the silhouette projection
+
+Obtain the complete BodyM train, testA and testB directories from the provider. Each split should contain `mask/`, `mask_left/`, `subject_to_photo_map.csv`, `hwg_metadata.csv` and `measurements.csv`. Indexing hashes all files to reproduce the original listing. The learner reads only the masks and mapping. The index contains private file keys and stays with your dataset. Use `--check` to verify the inputs without writing indices.
+
+~~~sh
+BODYM=/private/path/to/bodym
+python -B index_bodym.py "$BODYM"
+python -B v7/silhouette.py --source "$BODYM" --jobs 4 --out "$OUT/shape"
+python -B v7/study.py "$STUDIO" --encoder "$OUT/shape/silhouette_weights.json" --jobs 2 --out "$OUT/refit"
+~~~
+
+The original model learns four expected side widths from 24 bands. The training loss weights each person equally and adds a ridge penalty of 0.03 and a within-person prediction variance penalty of 0.5. The projection and BIA fit are separate stages. The included v7 inference code checks the digests of its specific encoder and v6 comparator. Keep refits separate for scientific comparison.
+
+## Additional diagnostics
+
+For the optional ARA coverage study, use an existing copy of the Parquet file from the [pinned revision](https://huggingface.co/datasets/MasterMIARFID/gold_label_male_torso_dataset/commit/331ad1572ebadca22f02f90f93453b5592292c29) and an environment with PyArrow. The importer reads only the image column. Keep its output local. The partial study writes an aggregate report to `v7/results/partial.json`, so run it in a separate checkout if comparing with the published file.
+
+~~~sh
+python -B v6/dataset_torso.py samples/external/ara --source /private/path/to/train-00000-of-00001.parquet
+python -B v7/partial.py
+~~~
+
+The field stress study and the Health&Gait records-only transfer study have separate entry points.
+
+~~~sh
+python -B v6/field_study.py "$STUDIO" --out "$OUT/field.json" --jobs 2
+python -B v6/records_transfer.py "$STUDIO" /private/path/to/patients_measures.csv --out "$OUT/records.json"
+~~~
+
+The public tree omits personal demonstrations, participant-level troubleshooting files and tests tied to them. Keep those materials out of commits and issues.

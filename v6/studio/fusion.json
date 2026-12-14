@@ -1,0 +1,602 @@
+{
+  "cohort": "Movement_NoFace",
+  "reference_method": "Tanita MC-980 BIA",
+  "rows": 106,
+  "coverage": {
+    "n": 106,
+    "unreported": 106,
+    "group_counts": {}
+  },
+  "comparisons": {
+    "shape": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "training_mean"
+      ],
+      "candidate": [
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 5.385827123302151,
+        "bias": {
+          "mean": -0.008005126578935344,
+          "ci95": [
+            -1.2958936829448782,
+            1.2531689491834452
+          ]
+        },
+        "p90": 10.81470588235294
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 3.9967333165169046,
+        "bias": {
+          "mean": -0.024205852098212084,
+          "ci95": [
+            -0.9786338373308247,
+            0.9418430618051347
+          ]
+        },
+        "p90": 8.111295234597137
+      },
+      "delta_mae": {
+        "mean": -1.3890938067852472,
+        "ci95": [
+          -2.109603886770766,
+          -0.6831959541359931
+        ]
+      },
+      "groups": {},
+      "export": true
+    },
+    "shape+vein_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "candidate": [
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6",
+        "vein_score"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 3.9967333165169046,
+        "bias": {
+          "mean": -0.024205852098212084,
+          "ci95": [
+            -0.9786338373308247,
+            0.9418430618051347
+          ]
+        },
+        "p90": 8.111295234597137
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 4.130304166314723,
+        "bias": {
+          "mean": -0.17357922444066695,
+          "ci95": [
+            -1.1846806032864208,
+            0.8411345328822746
+          ]
+        },
+        "p90": 8.616576665707887
+      },
+      "delta_mae": {
+        "mean": 0.13357084979781905,
+        "ci95": [
+          -0.04965056525140067,
+          0.43640840799948594
+        ]
+      },
+      "groups": {},
+      "export": false
+    },
+    "shape+muscle_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "candidate": [
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6",
+        "muscle_score"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 3.9967333165169046,
+        "bias": {
+          "mean": -0.024205852098212084,
+          "ci95": [
+            -0.9786338373308247,
+            0.9418430618051347
+          ]
+        },
+        "p90": 8.111295234597137
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 3.974360845635824,
+        "bias": {
+          "mean": -0.04520114213294121,
+          "ci95": [
+            -0.9911487827746982,
+            0.9102700058768554
+          ]
+        },
+        "p90": 8.203877474699073
+      },
+      "delta_mae": {
+        "mean": -0.022372470881079642,
+        "ci95": [
+          -0.14962483647823221,
+          0.1080320098625691
+        ]
+      },
+      "groups": {},
+      "export": false
+    },
+    "shape+vein_score+muscle_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "candidate": [
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6",
+        "vein_score",
+        "muscle_score"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 3.9967333165169046,
+        "bias": {
+          "mean": -0.024205852098212084,
+          "ci95": [
+            -0.9786338373308247,
+            0.9418430618051347
+          ]
+        },
+        "p90": 8.111295234597137
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 4.041712766644174,
+        "bias": {
+          "mean": -0.1719137249193056,
+          "ci95": [
+            -1.1497772990928665,
+            0.813052454355472
+          ]
+        },
+        "p90": 8.369649810967003
+      },
+      "delta_mae": {
+        "mean": 0.044979450127269574,
+        "ci95": [
+          -0.1717250595364405,
+          0.3035075276011927
+        ]
+      },
+      "groups": {},
+      "add_one_last": {
+        "vein_score": {
+          "mean": 0.06735192100834922,
+          "ci95": [
+            -0.05249139931368324,
+            0.21225016515789114
+          ]
+        },
+        "muscle_score": {
+          "mean": -0.08859139967054948,
+          "ci95": [
+            -0.276426397545995,
+            0.08514558873343904
+          ]
+        }
+      },
+      "export": false
+    },
+    "meta_shape": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg"
+      ],
+      "candidate": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg",
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 3.070752903924866,
+        "bias": {
+          "mean": -0.04806370195660153,
+          "ci95": [
+            -0.8164876073505262,
+            0.6807527003651422
+          ]
+        },
+        "p90": 5.559393064007274
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 2.8224492349551125,
+        "bias": {
+          "mean": 0.01916857937396559,
+          "ci95": [
+            -0.7086448289961432,
+            0.7112381933209946
+          ]
+        },
+        "p90": 5.380666467528528
+      },
+      "delta_mae": {
+        "mean": -0.24830366896975306,
+        "ci95": [
+          -0.4777807924385062,
+          -0.03217326254021302
+        ]
+      },
+      "groups": {},
+      "export": true
+    },
+    "meta_shape+vein_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg",
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "candidate": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg",
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6",
+        "vein_score"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 2.8224492349551125,
+        "bias": {
+          "mean": 0.01916857937396559,
+          "ci95": [
+            -0.7086448289961432,
+            0.7112381933209946
+          ]
+        },
+        "p90": 5.380666467528528
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 2.9079391294542964,
+        "bias": {
+          "mean": -0.09401653395997069,
+          "ci95": [
+            -0.8823309733616002,
+            0.6579821052805485
+          ]
+        },
+        "p90": 5.420095708016831
+      },
+      "delta_mae": {
+        "mean": 0.08548989449918393,
+        "ci95": [
+          -0.07473830847305404,
+          0.34645499051835793
+        ]
+      },
+      "groups": {},
+      "export": false
+    },
+    "meta_shape+muscle_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg",
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "candidate": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg",
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6",
+        "muscle_score"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 2.8224492349551125,
+        "bias": {
+          "mean": 0.01916857937396559,
+          "ci95": [
+            -0.7086448289961432,
+            0.7112381933209946
+          ]
+        },
+        "p90": 5.380666467528528
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 2.8046529408677507,
+        "bias": {
+          "mean": 0.022506862592818037,
+          "ci95": [
+            -0.7067703253019506,
+            0.7258362653825778
+          ]
+        },
+        "p90": 5.457053909250271
+      },
+      "delta_mae": {
+        "mean": -0.017796294087362514,
+        "ci95": [
+          -0.08373484525032192,
+          0.04875943571505621
+        ]
+      },
+      "groups": {},
+      "export": false
+    },
+    "meta_shape+vein_score+muscle_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {},
+      "folds": [
+        22,
+        21,
+        21,
+        21,
+        21
+      ],
+      "status": "evaluated",
+      "baseline": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg",
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6"
+      ],
+      "candidate": [
+        "age",
+        "female",
+        "height_cm",
+        "weight_kg",
+        "shape1",
+        "shape2",
+        "shape3",
+        "shape4",
+        "shape5",
+        "shape6",
+        "vein_score",
+        "muscle_score"
+      ],
+      "baseline_error": {
+        "n": 106,
+        "mae": 2.8224492349551125,
+        "bias": {
+          "mean": 0.01916857937396559,
+          "ci95": [
+            -0.7086448289961432,
+            0.7112381933209946
+          ]
+        },
+        "p90": 5.380666467528528
+      },
+      "candidate_error": {
+        "n": 106,
+        "mae": 2.889571567482942,
+        "bias": {
+          "mean": -0.0881954571450059,
+          "ci95": [
+            -0.8704157714598031,
+            0.6554396347515695
+          ]
+        },
+        "p90": 5.516500998227632
+      },
+      "delta_mae": {
+        "mean": 0.06712233252782933,
+        "ci95": [
+          -0.10733966423337836,
+          0.31562084412352837
+        ]
+      },
+      "groups": {},
+      "add_one_last": {
+        "vein_score": {
+          "mean": 0.08491862661519185,
+          "ci95": [
+            -0.044883006197952144,
+            0.30079739920966836
+          ]
+        },
+        "muscle_score": {
+          "mean": -0.018367561971354605,
+          "ci95": [
+            -0.0883621881667296,
+            0.05166897248824725
+          ]
+        }
+      },
+      "export": false
+    }
+  },
+  "eligible": {
+    "n": 106,
+    "unreported": 106,
+    "group_counts": {}
+  },
+  "with_metadata": {
+    "n": 106,
+    "unreported": 106,
+    "group_counts": {}
+  },
+  "with_cue": {
+    "vein_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {}
+    },
+    "muscle_score": {
+      "n": 106,
+      "unreported": 106,
+      "group_counts": {}
+    },
+    "face_ratio": {
+      "n": 0,
+      "unreported": 0,
+      "group_counts": {}
+    }
+  },
+  "patch_qc": {
+    "patches": 1042,
+    "muscle_warning_limited_resolution": 1042,
+    "accepted_vein_score": 1042,
+    "accepted_muscle_score": 1042
+  }
+}
