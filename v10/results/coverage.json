@@ -1,0 +1,43 @@
+{
+  "scope": "Independent geometry only, before numerical support checks",
+  "ara": {
+    "n": 299,
+    "torso": 4,
+    "hip": 2,
+    "thigh": 0,
+    "both": 0,
+    "all_three": 0
+  },
+  "development": {
+    "n": 150,
+    "torso": 2,
+    "hip": 1,
+    "thigh": 0,
+    "both": 0,
+    "all_three": 0
+  },
+  "held_out": {
+    "n": 149,
+    "torso": 2,
+    "hip": 1,
+    "thigh": 0,
+    "both": 0,
+    "all_three": 0
+  },
+  "unidata_front": {
+    "n": 6,
+    "torso": 3,
+    "hip": 2,
+    "thigh": 5,
+    "both": 2,
+    "all_three": 2
+  },
+  "unidata_side": {
+    "n": 6,
+    "torso": 0,
+    "hip": 0,
+    "thigh": 0,
+    "both": 0,
+    "all_three": 0
+  }
+}

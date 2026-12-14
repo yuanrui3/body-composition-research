@@ -1,12 +1,27 @@
 # Body composition from torso geometry
 
-How much does a second view help when predicting body-fat readings from a photograph? This repository contains the v6 and v7 research models, fitted parameters, validation code and aggregate results. Both models predict readings on the Tanita MC-980 bioelectrical impedance analysis (BIA) scale.
+**When do extra photos improve a body-fat estimate?** In a studio, holding the framing steady reduced apparent drift. Additional hip and thigh measurements reduced average underestimation in women, but the change in individual accuracy was uncertain. A model trained on studio outlines performed worse than a constant when transferred to walking silhouettes.
 
-**Averaging repeated views helped a little. Adding learned silhouette features showed no clear advantage over the portrait baseline.** Both approaches tended to overestimate lower BIA readings and underestimate higher ones. The models lack independent validation on everyday photos, longitudinal changes and DXA measurements.
+This repository contains v6–v11 research code, fitted parameters and aggregate evaluations. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
 
 [Scientific report](RESULTS.md) · [Model card](MODEL_CARD.md) · [Reproduction guide](REPRODUCE.md) · [Data sources and terms](SOURCES.md)
 
-## Results at a glance
+## New studies
+
+![Coverage on field images, walking transfer and measurement sensitivity](v11/overview.svg)
+
+| Question | Result | Evidence |
+|---|---|---|
+| Does recalibration help? | On 97 adults, recalibrating v7 reduced portrait session error from 3.67 to 3.53 percentage points. | [v8 study](v8/README.md) |
+| Do partial views add information? | The average gain was below 0.001 points for 94 eligible portrait sessions. | [v9 study](v9/README.md) |
+| Do hips and thighs help women? | In 49 women, mean signed error moved from −1.31 to −0.77. The change in absolute error was −0.17 points, with a 95% interval of −0.53 to +0.20. | [v10 study](v10/README.md) |
+| Can the model track change? | Matched framing reduced apparent drift from 1.40 to 1.05 points within one recording. Testing true change requires paired visits. | [Framing results and planned DXA evaluation](v10/change/README.md) |
+| Can we work without visible hips? | An exploratory area method scored 45 of 106 studio crops. Only 17 of 299 field images stayed in range across two image sizes. | [v11 upper-body study](v11/upper/README.md) |
+| How far do results transfer? | Studio silhouette regressions failed on a walking cohort. Simulated measurement errors also weakened the value of waist measurements. | [Walking transfer](v11/walk/README.md) · [Measurement simulation](v11/noise/README.md) |
+
+The [recorded-group audit](subgroups/README.md) shows how overall bias can conceal opposite errors in women and men. The separate [NHANES study](subgroup_nhanes/README.md) uses measurements and DXA without linked photographs. All figures are exploratory. Each study has its own coverage and comparison group.
+
+## Original v6 and v7 benchmarks
 
 We kept all images of each adult together in five-fold cross-validation. These are mean absolute errors in percentage points on the same 841 supported portrait crops from 97 of 106 adults. A session consists of frames from a single recording. Each adult contributes equally.
 
@@ -27,8 +42,12 @@ python3.12 -m venv .venv
 python -m pip install -r requirements.txt
 python -B v6/make_onnx.py
 python -B v7/run.py --help
-sh test_v7.sh
 sh test_v6.sh
+sh test_v7.sh
+sh test_v8.sh
+sh test_v9.sh
+sh test_v10.sh
+sh test_v11.sh
 ~~~
 
 Use only consented images of a single adult. Keep images, measurements and output files private. Start with a quality check. The examples use placeholder filenames.
@@ -51,6 +70,8 @@ python -B v6/predict.py recording.mov
 ~~~
 
 The v6 view study can use a separately trained lower-outline model when the portrait geometry is missing. Inspect the returned method. There is no established error rate for that model on raised or uneven arms. The v7 comparison requires portrait geometry and omits these fallback values.
+
+For multi-photo experiments see the [v8 comparison](v8/README.md#reliability-and-reproduction), [v9 external validation guide](v9/external.md) and [v10 geometry checks](v10/README.md#reproduce-the-study). The [v11 studies](v11/README.md) are experimental analyses. They do not change the default photo estimator.
 
 ## Find a model or result
 

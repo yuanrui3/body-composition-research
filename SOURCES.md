@@ -12,7 +12,11 @@ This repository distributes an independent analysis, fitted statistical paramete
 
 - [MasterMIARFID / ARA torso crops](https://huggingface.co/datasets/MasterMIARFID/gold_label_male_torso_dataset), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The image-only analysis checked detector coverage and sensitivity to rescaling. We excluded the model-generated labels and did not estimate body fat for that dataset.
 - Sheikh-Akbari and Iqbal, [HyperVein](https://doi.org/10.5281/zenodo.20544429) (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Eight RGB and mask pairs from two people supported a separate vessel segmentation experiment. The fitted vessel score served as a candidate predictor in an ablation study. It is absent from the body-fat estimates.
-- [Health&Gait](https://zenodo.org/records/14039922). The secondary transfer study used the published measurement table to evaluate records-only models across cohorts. It did not provide an independent evaluation of photographic predictions.
+- [Health&Gait](https://zenodo.org/records/14039922). We used the published table for records-only transfer and the walking silhouettes for separate coverage, lower-body and cross-cohort studies. The walking data contain no RGB inputs for validation of the photo pipeline.
+- [NHANES](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx), 2011–2018. The measurement and DXA studies use DEMO, BMX and DXX tables from a [pinned CSV conversion](https://github.com/deepayan/nhanes-snapshot/tree/c92730678df1a7bebd26fd0a8b39406d82632a0a/data). We report aggregate statistics from screened records. No individuals were linked between NHANES and BodyM.
+- [UniData sample collection](https://github.com/UniData-Biometrics/body-measurements-image-dataset). The optional v10 coverage study used six public front and side demonstrations to check extraction. No images or individual records are redistributed.
+
+The [paired-visit protocol](v10/change/README.md) is available for authorized use by a data holder. No MetabolicMosaic records or images were acquired or evaluated.
 
 ## Software and rights
 

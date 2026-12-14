@@ -1,0 +1,1977 @@
+{
+  "reference": "Tanita MC-980 BIA",
+  "offered": 106,
+  "field_validated": false,
+  "hips_below": 103,
+  "hips_below_shorter": 106,
+  "original_ara_torso": 4,
+  "units": "percentage points",
+  "constant": "Mean of each training fold\u2019s supported upper-model adults",
+  "connected": {
+    "training_per_fold": [
+      36,
+      38,
+      42,
+      37,
+      39
+    ],
+    "studio": {
+      "primary": {
+        "reasons": {
+          "few_scales": 13,
+          "asymmetric_outline": 11,
+          "low_confidence": 11,
+          "scale_disagreement": 31,
+          "no_pose": 6,
+          "elbow_unseen_or_raised": 4,
+          "small_or_turned": 13,
+          "missing_edge": 6,
+          "ok": 11
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 11,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 8,
+            "mae": 4.081180199771352,
+            "bias": -2.2820378070538103,
+            "comparator_mae": 4.821438677688677,
+            "comparator_bias": -3.467390094692725,
+            "paired_mae_change": {
+              "mean": -0.7402584779173247,
+              "ci95": [
+                -1.7057545404380776,
+                0.4736367720821807
+              ]
+            },
+            "improved": 6
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 8,
+            "mae": 4.081180199771352,
+            "bias": -2.2820378070538103,
+            "comparator_mae": 4.821438677688677,
+            "comparator_bias": -3.467390094692725,
+            "paired_mae_change": {
+              "mean": -0.7402584779173247,
+              "ci95": [
+                -1.7057545404380776,
+                0.4736367720821807
+              ]
+            },
+            "improved": 6
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 9,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 7,
+            "mae": 3.6918905524901997,
+            "bias": -3.580358598167129,
+            "comparator_mae": 4.926699148127718,
+            "comparator_bias": -4.546248020308169,
+            "paired_mae_change": {
+              "mean": -1.2348085956375192,
+              "ci95": [
+                -1.8406554642884732,
+                -0.551006982259548
+              ]
+            },
+            "improved": 6
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 7,
+            "mae": 3.6918905524901997,
+            "bias": -3.580358598167129,
+            "comparator_mae": 4.926699148127718,
+            "comparator_bias": -4.546248020308169,
+            "paired_mae_change": {
+              "mean": -1.2348085956375192,
+              "ci95": [
+                -1.8406554642884732,
+                -0.551006982259548
+              ]
+            },
+            "improved": 6
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 2,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 1
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 1
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 11,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 8,
+            "mae": 4.081180199771352,
+            "bias": -2.2820378070538103,
+            "comparator_mae": 4.821438677688677,
+            "comparator_bias": -3.467390094692725,
+            "paired_mae_change": {
+              "mean": -0.7402584779173247,
+              "ci95": [
+                -1.7057545404380776,
+                0.4736367720821807
+              ]
+            },
+            "improved": 6
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 8,
+            "mae": 4.081180199771352,
+            "bias": -2.2820378070538103,
+            "comparator_mae": 4.821438677688677,
+            "comparator_bias": -3.467390094692725,
+            "paired_mae_change": {
+              "mean": -0.7402584779173247,
+              "ci95": [
+                -1.7057545404380776,
+                0.4736367720821807
+              ]
+            },
+            "improved": 6
+          },
+          "lost_previous": 0
+        }
+      },
+      "shorter": {
+        "reasons": {
+          "ok": 9,
+          "mask_gap": 12,
+          "low_confidence": 25,
+          "elbow_unseen_or_raised": 15,
+          "small_or_turned": 10,
+          "asymmetric_outline": 7,
+          "missing_edge": 6,
+          "few_scales": 6,
+          "scale_disagreement": 11,
+          "no_pose": 5
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 9,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 5,
+            "mae": 5.586009456849329,
+            "bias": -5.586009456849329,
+            "comparator_mae": 6.190519993677887,
+            "comparator_bias": -4.577888414730518,
+            "paired_mae_change": {
+              "mean": -0.6045105368285583,
+              "ci95": [
+                -2.0085678366377486,
+                0.45572252835056803
+              ]
+            },
+            "improved": 3
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 5,
+            "mae": 5.586009456849329,
+            "bias": -5.586009456849329,
+            "comparator_mae": 6.190519993677887,
+            "comparator_bias": -4.577888414730518,
+            "paired_mae_change": {
+              "mean": -0.6045105368285583,
+              "ci95": [
+                -2.0085678366377486,
+                0.45572252835056803
+              ]
+            },
+            "improved": 3
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 6,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 3
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 3
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 3,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 2
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 2
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 9,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 5,
+            "mae": 5.586009456849329,
+            "bias": -5.586009456849329,
+            "comparator_mae": 6.190519993677887,
+            "comparator_bias": -4.577888414730518,
+            "paired_mae_change": {
+              "mean": -0.6045105368285583,
+              "ci95": [
+                -2.0085678366377486,
+                0.45572252835056803
+              ]
+            },
+            "improved": 3
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 5,
+            "mae": 5.586009456849329,
+            "bias": -5.586009456849329,
+            "comparator_mae": 6.190519993677887,
+            "comparator_bias": -4.577888414730518,
+            "paired_mae_change": {
+              "mean": -0.6045105368285583,
+              "ci95": [
+                -2.0085678366377486,
+                0.45572252835056803
+              ]
+            },
+            "improved": 3
+          },
+          "lost_previous": 0
+        }
+      },
+      "portrait": {
+        "reasons": {
+          "ok": 38,
+          "scale_disagreement": 40,
+          "missing_edge": 15,
+          "asymmetric_outline": 2,
+          "few_scales": 3,
+          "small_or_turned": 8
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 38,
+          "v7_vs_constant": {
+            "n": 76,
+            "mae": 3.5814554081725554,
+            "bias": 0.1565484804880247,
+            "comparator_mae": 5.14590971561193,
+            "comparator_bias": -0.498269309384267,
+            "paired_mae_change": {
+              "mean": -1.564454307439376,
+              "ci95": [
+                -2.335666582173786,
+                -0.8111643423217
+              ]
+            },
+            "improved": 53
+          },
+          "shoulder_vs_constant": {
+            "n": 31,
+            "mae": 5.7838368139149665,
+            "bias": 0.028241969743754806,
+            "comparator_mae": 6.029556011729186,
+            "comparator_bias": 0.4207639233106132,
+            "paired_mae_change": {
+              "mean": -0.24571919781421872,
+              "ci95": [
+                -1.0429849309355048,
+                0.5443662669597179
+              ]
+            },
+            "improved": 17
+          },
+          "common_vs_v7": {
+            "n": 29,
+            "mae": 5.66907937280044,
+            "bias": -0.4834530468308548,
+            "comparator_mae": 4.466200600114706,
+            "comparator_bias": 0.46570250209566366,
+            "paired_mae_change": {
+              "mean": 1.2028787726857357,
+              "ci95": [
+                0.14940671724745017,
+                2.2755273745188234
+              ]
+            },
+            "improved": 11
+          },
+          "new_vs_constant": {
+            "n": 2
+          },
+          "lost_previous": 47
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 15,
+          "v7_vs_constant": {
+            "n": 40,
+            "mae": 3.7702367441074487,
+            "bias": -1.3649873940050994,
+            "comparator_mae": 5.292777408698461,
+            "comparator_bias": -4.1006683157998935,
+            "paired_mae_change": {
+              "mean": -1.5225406645910127,
+              "ci95": [
+                -2.721995127730885,
+                -0.36273816211978827
+              ]
+            },
+            "improved": 28
+          },
+          "shoulder_vs_constant": {
+            "n": 11,
+            "mae": 7.194436212789672,
+            "bias": -5.215938785234351,
+            "comparator_mae": 7.25649939597308,
+            "comparator_bias": -5.768387507861192,
+            "paired_mae_change": {
+              "mean": -0.062063183183407554,
+              "ci95": [
+                -1.030844280058072,
+                1.0171418515472257
+              ]
+            },
+            "improved": 7
+          },
+          "common_vs_v7": {
+            "n": 11,
+            "mae": 7.194436212789672,
+            "bias": -5.215938785234351,
+            "comparator_mae": 5.606605581287345,
+            "comparator_bias": -2.531880096378686,
+            "paired_mae_change": {
+              "mean": 1.5878306315023267,
+              "ci95": [
+                -0.38941559048299007,
+                3.672973174907566
+              ]
+            },
+            "improved": 4
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 29
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 23,
+          "v7_vs_constant": {
+            "n": 36,
+            "mae": 3.3716983682448958,
+            "bias": 1.8471438965914961,
+            "comparator_mae": 4.982723389960231,
+            "comparator_bias": 3.504396253299763,
+            "paired_mae_change": {
+              "mean": -1.6110250217153357,
+              "ci95": [
+                -2.5729982283301513,
+                -0.6192582823283445
+              ]
+            },
+            "improved": 25
+          },
+          "shoulder_vs_constant": {
+            "n": 20,
+            "mae": 5.008007144533881,
+            "bias": 2.9125413849817123,
+            "comparator_mae": 5.354737150395044,
+            "comparator_bias": 3.824797210455105,
+            "paired_mae_change": {
+              "mean": -0.34673000586116487,
+              "ci95": [
+                -1.4352123419130187,
+                0.7528525801775934
+              ]
+            },
+            "improved": 10
+          },
+          "common_vs_v7": {
+            "n": 18,
+            "mae": 4.73691685947369,
+            "bias": 2.4086215710823926,
+            "comparator_mae": 3.7692864449536483,
+            "comparator_bias": 2.2975585344966554,
+            "paired_mae_change": {
+              "mean": 0.967630414520041,
+              "ci95": [
+                -0.1247990988396331,
+                2.0597344967926423
+              ]
+            },
+            "improved": 7
+          },
+          "new_vs_constant": {
+            "n": 2
+          },
+          "lost_previous": 18
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 38,
+          "v7_vs_constant": {
+            "n": 76,
+            "mae": 3.5814554081725554,
+            "bias": 0.1565484804880247,
+            "comparator_mae": 5.14590971561193,
+            "comparator_bias": -0.498269309384267,
+            "paired_mae_change": {
+              "mean": -1.564454307439376,
+              "ci95": [
+                -2.335666582173786,
+                -0.8111643423217
+              ]
+            },
+            "improved": 53
+          },
+          "shoulder_vs_constant": {
+            "n": 31,
+            "mae": 5.7838368139149665,
+            "bias": 0.028241969743754806,
+            "comparator_mae": 6.029556011729186,
+            "comparator_bias": 0.4207639233106132,
+            "paired_mae_change": {
+              "mean": -0.24571919781421872,
+              "ci95": [
+                -1.0429849309355048,
+                0.5443662669597179
+              ]
+            },
+            "improved": 17
+          },
+          "common_vs_v7": {
+            "n": 29,
+            "mae": 5.66907937280044,
+            "bias": -0.4834530468308548,
+            "comparator_mae": 4.466200600114706,
+            "comparator_bias": 0.46570250209566366,
+            "paired_mae_change": {
+              "mean": 1.2028787726857357,
+              "ci95": [
+                0.14940671724745017,
+                2.2755273745188234
+              ]
+            },
+            "improved": 11
+          },
+          "new_vs_constant": {
+            "n": 2
+          },
+          "lost_previous": 47
+        }
+      },
+      "displaced": {
+        "reasons": {
+          "shoulder_cut": 7,
+          "low_confidence": 30,
+          "small_or_turned": 19,
+          "no_pose": 45,
+          "missing_edge": 1,
+          "elbow_unseen_or_raised": 4
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        }
+      },
+      "shadow": {
+        "reasons": {
+          "few_scales": 10,
+          "ok": 12,
+          "scale_disagreement": 25,
+          "low_confidence": 13,
+          "small_or_turned": 17,
+          "asymmetric_outline": 6,
+          "no_pose": 8,
+          "elbow_unseen_or_raised": 4,
+          "missing_edge": 10,
+          "asymmetric_arms": 1
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 12,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 10,
+            "mae": 5.274967748194153,
+            "bias": 0.5670919352069632,
+            "comparator_mae": 6.84000449842555,
+            "comparator_bias": 0.49275619749304056,
+            "paired_mae_change": {
+              "mean": -1.5650367502313969,
+              "ci95": [
+                -2.9916195122085565,
+                -0.2168960927180077
+              ]
+            },
+            "improved": 8
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 10,
+            "mae": 5.274967748194153,
+            "bias": 0.5670919352069632,
+            "comparator_mae": 6.84000449842555,
+            "comparator_bias": 0.49275619749304056,
+            "paired_mae_change": {
+              "mean": -1.5650367502313969,
+              "ci95": [
+                -2.9916195122085565,
+                -0.2168960927180077
+              ]
+            },
+            "improved": 8
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 8,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 6,
+            "mae": 5.398457092072427,
+            "bias": -2.4480025962395566,
+            "comparator_mae": 6.353476148212988,
+            "comparator_bias": -4.2252710200078605,
+            "paired_mae_change": {
+              "mean": -0.9550190561405619,
+              "ci95": [
+                -2.2708622681650517,
+                0.3537353374501701
+              ]
+            },
+            "improved": 5
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 6,
+            "mae": 5.398457092072427,
+            "bias": -2.4480025962395566,
+            "comparator_mae": 6.353476148212988,
+            "comparator_bias": -4.2252710200078605,
+            "paired_mae_change": {
+              "mean": -0.9550190561405619,
+              "ci95": [
+                -2.2708622681650517,
+                0.3537353374501701
+              ]
+            },
+            "improved": 5
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 4,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 4
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 4
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 12,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 10,
+            "mae": 5.274967748194153,
+            "bias": 0.5670919352069632,
+            "comparator_mae": 6.84000449842555,
+            "comparator_bias": 0.49275619749304056,
+            "paired_mae_change": {
+              "mean": -1.5650367502313969,
+              "ci95": [
+                -2.9916195122085565,
+                -0.2168960927180077
+              ]
+            },
+            "improved": 8
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 10,
+            "mae": 5.274967748194153,
+            "bias": 0.5670919352069632,
+            "comparator_mae": 6.84000449842555,
+            "comparator_bias": 0.49275619749304056,
+            "paired_mae_change": {
+              "mean": -1.5650367502313969,
+              "ci95": [
+                -2.9916195122085565,
+                -0.2168960927180077
+              ]
+            },
+            "improved": 8
+          },
+          "lost_previous": 0
+        }
+      },
+      "first": {
+        "reasons": {
+          "no_pose": 106
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        }
+      }
+    },
+    "field": {
+      "ara": {
+        "images": 299,
+        "geometry": 21,
+        "repeat97": 11,
+        "in_feature_range": 0,
+        "in_range_and_repeat": 0,
+        "reasons": {
+          "low_confidence": 53,
+          "scale_disagreement": 37,
+          "small_or_turned": 14,
+          "no_pose": 120,
+          "asymmetric_outline": 15,
+          "few_scales": 20,
+          "missing_edge": 7,
+          "elbow_unseen_or_raised": 10,
+          "ok": 21,
+          "asymmetric_arms": 1,
+          "crossing": 1
+        }
+      },
+      "development": {
+        "images": 150,
+        "geometry": 13,
+        "repeat97": 7,
+        "in_feature_range": 0,
+        "in_range_and_repeat": 0,
+        "reasons": {
+          "low_confidence": 28,
+          "scale_disagreement": 18,
+          "small_or_turned": 10,
+          "no_pose": 55,
+          "asymmetric_outline": 6,
+          "few_scales": 9,
+          "missing_edge": 4,
+          "elbow_unseen_or_raised": 5,
+          "ok": 13,
+          "asymmetric_arms": 1,
+          "crossing": 1
+        }
+      },
+      "held_out": {
+        "images": 149,
+        "geometry": 8,
+        "repeat97": 4,
+        "in_feature_range": 0,
+        "in_range_and_repeat": 0,
+        "reasons": {
+          "no_pose": 65,
+          "asymmetric_outline": 9,
+          "scale_disagreement": 19,
+          "low_confidence": 25,
+          "ok": 8,
+          "elbow_unseen_or_raised": 5,
+          "few_scales": 11,
+          "small_or_turned": 4,
+          "missing_edge": 3
+        }
+      }
+    },
+    "source_discrimination": {
+      "studio_adults": 11,
+      "field_images": 21,
+      "auc": 0.987012987012987
+    },
+    "split_sensitivity": {
+      "splits": 30,
+      "nonempty": 30,
+      "columns": [
+        "supported",
+        "mae",
+        "mae_minus_training_mean"
+      ],
+      "min_median_max": [
+        [
+          8.0,
+          3.233164950752278,
+          -1.238636723506088
+        ],
+        [
+          8.0,
+          3.7622167960129316,
+          -0.785865570456098
+        ],
+        [
+          8.0,
+          4.379055182644155,
+          -0.30094783440373707
+        ]
+      ],
+      "better": 30
+    }
+  },
+  "area": {
+    "training_per_fold": [
+      72,
+      75,
+      75,
+      72,
+      74
+    ],
+    "studio": {
+      "primary": {
+        "reasons": {
+          "asymmetric_outline": 1,
+          "ok": 51,
+          "low_confidence": 11,
+          "no_pose": 6,
+          "elbow_unseen_or_raised": 4,
+          "few_scales": 10,
+          "small_or_turned": 13,
+          "scale_disagreement": 9,
+          "missing_edge": 1
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 51,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 45,
+            "mae": 4.078594424477213,
+            "bias": -0.4453569809398342,
+            "comparator_mae": 4.886038238238238,
+            "comparator_bias": -1.04871865198532,
+            "paired_mae_change": {
+              "mean": -0.8074438137610248,
+              "ci95": [
+                -1.541090801293096,
+                -0.09848894141922504
+              ]
+            },
+            "improved": 27
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 45,
+            "mae": 4.078594424477213,
+            "bias": -0.4453569809398342,
+            "comparator_mae": 4.886038238238238,
+            "comparator_bias": -1.04871865198532,
+            "paired_mae_change": {
+              "mean": -0.8074438137610248,
+              "ci95": [
+                -1.541090801293096,
+                -0.09848894141922504
+              ]
+            },
+            "improved": 27
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 38,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 32,
+            "mae": 4.180608972478168,
+            "bias": -1.916115740510019,
+            "comparator_mae": 4.88581076388889,
+            "comparator_bias": -3.1950105574324335,
+            "paired_mae_change": {
+              "mean": -0.7052017914107216,
+              "ci95": [
+                -1.5820454418844718,
+                0.1792886812196843
+              ]
+            },
+            "improved": 20
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 32,
+            "mae": 4.180608972478168,
+            "bias": -1.916115740510019,
+            "comparator_mae": 4.88581076388889,
+            "comparator_bias": -3.1950105574324335,
+            "paired_mae_change": {
+              "mean": -0.7052017914107216,
+              "ci95": [
+                -1.5820454418844718,
+                0.1792886812196843
+              ]
+            },
+            "improved": 20
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 13,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 13,
+            "mae": 3.827481690936402,
+            "bias": 3.1749722733867745,
+            "comparator_mae": 4.886598175098175,
+            "comparator_bias": 4.234461422961423,
+            "paired_mae_change": {
+              "mean": -1.059116484161772,
+              "ci95": [
+                -2.3912990606908613,
+                0.17314117788372937
+              ]
+            },
+            "improved": 7
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 13,
+            "mae": 3.827481690936402,
+            "bias": 3.1749722733867745,
+            "comparator_mae": 4.886598175098175,
+            "comparator_bias": 4.234461422961423,
+            "paired_mae_change": {
+              "mean": -1.059116484161772,
+              "ci95": [
+                -2.3912990606908613,
+                0.17314117788372937
+              ]
+            },
+            "improved": 7
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 51,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 45,
+            "mae": 4.078594424477213,
+            "bias": -0.4453569809398342,
+            "comparator_mae": 4.886038238238238,
+            "comparator_bias": -1.04871865198532,
+            "paired_mae_change": {
+              "mean": -0.8074438137610248,
+              "ci95": [
+                -1.541090801293096,
+                -0.09848894141922504
+              ]
+            },
+            "improved": 27
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 45,
+            "mae": 4.078594424477213,
+            "bias": -0.4453569809398342,
+            "comparator_mae": 4.886038238238238,
+            "comparator_bias": -1.04871865198532,
+            "paired_mae_change": {
+              "mean": -0.8074438137610248,
+              "ci95": [
+                -1.541090801293096,
+                -0.09848894141922504
+              ]
+            },
+            "improved": 27
+          },
+          "lost_previous": 0
+        }
+      },
+      "shorter": {
+        "reasons": {
+          "ok": 21,
+          "mask_gap": 12,
+          "low_confidence": 25,
+          "elbow_unseen_or_raised": 15,
+          "small_or_turned": 10,
+          "scale_disagreement": 7,
+          "few_scales": 5,
+          "missing_edge": 4,
+          "no_pose": 5,
+          "asymmetric_outline": 2
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 21,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 20,
+            "mae": 4.454562850828155,
+            "bias": -3.273101271162382,
+            "comparator_mae": 5.287984834834835,
+            "comparator_bias": -3.8699292792792788,
+            "paired_mae_change": {
+              "mean": -0.8334219840066801,
+              "ci95": [
+                -1.9918124942787248,
+                0.246835646677021
+              ]
+            },
+            "improved": 11
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 20,
+            "mae": 4.454562850828155,
+            "bias": -3.273101271162382,
+            "comparator_mae": 5.287984834834835,
+            "comparator_bias": -3.8699292792792788,
+            "paired_mae_change": {
+              "mean": -0.8334219840066801,
+              "ci95": [
+                -1.9918124942787248,
+                0.246835646677021
+              ]
+            },
+            "improved": 11
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 16,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 15,
+            "mae": 4.77960219028182,
+            "bias": -4.114632348029195,
+            "comparator_mae": 5.458331631631631,
+            "comparator_bias": -5.418331631631631,
+            "paired_mae_change": {
+              "mean": -0.6787294413498131,
+              "ci95": [
+                -1.8088713342867397,
+                0.48798035162925146
+              ]
+            },
+            "improved": 9
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 15,
+            "mae": 4.77960219028182,
+            "bias": -4.114632348029195,
+            "comparator_mae": 5.458331631631631,
+            "comparator_bias": -5.418331631631631,
+            "paired_mae_change": {
+              "mean": -0.6787294413498131,
+              "ci95": [
+                -1.8088713342867397,
+                0.48798035162925146
+              ]
+            },
+            "improved": 9
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 5,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 5,
+            "mae": 3.4794448324671627,
+            "bias": -0.7485080405619392,
+            "comparator_mae": 4.776944444444444,
+            "comparator_bias": 0.7752777777777773,
+            "paired_mae_change": {
+              "mean": -1.297499611977281,
+              "ci95": [
+                -3.9096567441762495,
+                1.3146575202216872
+              ]
+            },
+            "improved": 2
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 5,
+            "mae": 3.4794448324671627,
+            "bias": -0.7485080405619392,
+            "comparator_mae": 4.776944444444444,
+            "comparator_bias": 0.7752777777777773,
+            "paired_mae_change": {
+              "mean": -1.297499611977281,
+              "ci95": [
+                -3.9096567441762495,
+                1.3146575202216872
+              ]
+            },
+            "improved": 2
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 21,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 20,
+            "mae": 4.454562850828155,
+            "bias": -3.273101271162382,
+            "comparator_mae": 5.287984834834835,
+            "comparator_bias": -3.8699292792792788,
+            "paired_mae_change": {
+              "mean": -0.8334219840066801,
+              "ci95": [
+                -1.9918124942787248,
+                0.246835646677021
+              ]
+            },
+            "improved": 11
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 20,
+            "mae": 4.454562850828155,
+            "bias": -3.273101271162382,
+            "comparator_mae": 5.287984834834835,
+            "comparator_bias": -3.8699292792792788,
+            "paired_mae_change": {
+              "mean": -0.8334219840066801,
+              "ci95": [
+                -1.9918124942787248,
+                0.246835646677021
+              ]
+            },
+            "improved": 11
+          },
+          "lost_previous": 0
+        }
+      },
+      "portrait": {
+        "reasons": {
+          "ok": 92,
+          "scale_disagreement": 5,
+          "small_or_turned": 8,
+          "missing_edge": 1
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 92,
+          "v7_vs_constant": {
+            "n": 76,
+            "mae": 3.5814554081725554,
+            "bias": 0.1565484804880247,
+            "comparator_mae": 5.083594298245613,
+            "comparator_bias": 0.24218916943258903,
+            "paired_mae_change": {
+              "mean": -1.5021388900730583,
+              "ci95": [
+                -2.2667378856781935,
+                -0.7649802004206712
+              ]
+            },
+            "improved": 48
+          },
+          "shoulder_vs_constant": {
+            "n": 84,
+            "mae": 4.3534861184208085,
+            "bias": 0.21563594061522565,
+            "comparator_mae": 5.030154422279422,
+            "comparator_bias": 0.361839464464463,
+            "paired_mae_change": {
+              "mean": -0.6766683038586135,
+              "ci95": [
+                -1.1431472495851345,
+                -0.20773737566274192
+              ]
+            },
+            "improved": 54
+          },
+          "common_vs_v7": {
+            "n": 70,
+            "mae": 4.368679219714468,
+            "bias": 0.2962182852581436,
+            "comparator_mae": 3.5764265950128986,
+            "comparator_bias": 0.4363409316925527,
+            "paired_mae_change": {
+              "mean": 0.7922526247015699,
+              "ci95": [
+                0.10065880457152716,
+                1.5124976742410343
+              ]
+            },
+            "improved": 30
+          },
+          "new_vs_constant": {
+            "n": 14,
+            "mae": 4.277520611952506,
+            "bias": -0.18727578259936348,
+            "comparator_mae": 4.305962247962247,
+            "comparator_bias": -0.7160615615615628,
+            "paired_mae_change": {
+              "mean": -0.028441636009740177,
+              "ci95": [
+                -1.2497706090495695,
+                1.1375720691981668
+              ]
+            },
+            "improved": 7
+          },
+          "lost_previous": 6
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 51,
+          "v7_vs_constant": {
+            "n": 40,
+            "mae": 3.7702367441074487,
+            "bias": -1.3649873940050994,
+            "comparator_mae": 4.806210510510511,
+            "comparator_bias": -3.3943342342342353,
+            "paired_mae_change": {
+              "mean": -1.0359737664030633,
+              "ci95": [
+                -2.166849593228737,
+                0.06131300331179465
+              ]
+            },
+            "improved": 23
+          },
+          "shoulder_vs_constant": {
+            "n": 45,
+            "mae": 4.231333366911774,
+            "bias": -2.642674022316236,
+            "comparator_mae": 4.825674774774776,
+            "comparator_bias": -3.139932899566235,
+            "paired_mae_change": {
+              "mean": -0.5943414078630008,
+              "ci95": [
+                -1.2277193793752603,
+                0.05062009848068777
+              ]
+            },
+            "improved": 28
+          },
+          "common_vs_v7": {
+            "n": 36,
+            "mae": 4.220716645879441,
+            "bias": -2.8684064096732635,
+            "comparator_mae": 3.7088940984754206,
+            "comparator_bias": -1.0363948205839213,
+            "paired_mae_change": {
+              "mean": 0.5118225474040208,
+              "ci95": [
+                -0.5051425063275881,
+                1.593244447967944
+              ]
+            },
+            "improved": 18
+          },
+          "new_vs_constant": {
+            "n": 9,
+            "mae": 4.273800251041109,
+            "bias": -1.7397444728881273,
+            "comparator_mae": 4.693981481481481,
+            "comparator_bias": -2.5402777777777783,
+            "paired_mae_change": {
+              "mean": -0.4201812304403714,
+              "ci95": [
+                -1.911040550983309,
+                1.122577770059082
+              ]
+            },
+            "improved": 5
+          },
+          "lost_previous": 4
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 41,
+          "v7_vs_constant": {
+            "n": 36,
+            "mae": 3.3716983682448958,
+            "bias": 1.8471438965914961,
+            "comparator_mae": 5.391798506840171,
+            "comparator_bias": 4.282770729062394,
+            "paired_mae_change": {
+              "mean": -2.020100138595275,
+              "ci95": [
+                -3.0212390625050682,
+                -0.9681210690655493
+              ]
+            },
+            "improved": 25
+          },
+          "shoulder_vs_constant": {
+            "n": 39,
+            "mae": 4.4944316009312315,
+            "bias": 3.5136858978438354,
+            "comparator_mae": 5.266092477092475,
+            "comparator_bias": 4.402346038346036,
+            "paired_mae_change": {
+              "mean": -0.7716608761612435,
+              "ci95": [
+                -1.4497626882592933,
+                -0.12732163842644723
+              ]
+            },
+            "improved": 26
+          },
+          "common_vs_v7": {
+            "n": 34,
+            "mae": 4.525345474363322,
+            "bias": 3.6469973740090444,
+            "comparator_mae": 3.4361668854643463,
+            "comparator_bias": 1.9957081988088192,
+            "paired_mae_change": {
+              "mean": 1.0891785888989745,
+              "ci95": [
+                0.15285361163968192,
+                2.0426734321374878
+              ]
+            },
+            "improved": 12
+          },
+          "new_vs_constant": {
+            "n": 5,
+            "mae": 4.284217261593022,
+            "bias": 2.6071678599204113,
+            "comparator_mae": 3.6075276276276256,
+            "comparator_bias": 2.567527627627625,
+            "paired_mae_change": {
+              "mean": 0.676689633965396,
+              "ci95": [
+                -1.0012219560725761,
+                2.384284077384554
+              ]
+            },
+            "improved": 2
+          },
+          "lost_previous": 2
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 91,
+          "v7_vs_constant": {
+            "n": 76,
+            "mae": 3.5814554081725554,
+            "bias": 0.1565484804880247,
+            "comparator_mae": 5.083594298245613,
+            "comparator_bias": 0.24218916943258903,
+            "paired_mae_change": {
+              "mean": -1.5021388900730583,
+              "ci95": [
+                -2.2667378856781935,
+                -0.7649802004206712
+              ]
+            },
+            "improved": 48
+          },
+          "shoulder_vs_constant": {
+            "n": 83,
+            "mae": 4.385652920226497,
+            "bias": 0.1979491258208467,
+            "comparator_mae": 5.048590017728571,
+            "comparator_bias": 0.3240303013857216,
+            "paired_mae_change": {
+              "mean": -0.6629370975020749,
+              "ci95": [
+                -1.1272138822992224,
+                -0.17481173655479246
+              ]
+            },
+            "improved": 53
+          },
+          "common_vs_v7": {
+            "n": 70,
+            "mae": 4.368679219714468,
+            "bias": 0.2962182852581436,
+            "comparator_mae": 3.5764265950128986,
+            "comparator_bias": 0.4363409316925527,
+            "paired_mae_change": {
+              "mean": 0.7922526247015699,
+              "ci95": [
+                0.10065880457152716,
+                1.5124976742410343
+              ]
+            },
+            "improved": 30
+          },
+          "new_vs_constant": {
+            "n": 13,
+            "mae": 4.477049769137417,
+            "bias": -0.33119250191844346,
+            "comparator_mae": 4.367959343959343,
+            "comparator_bias": -1.0403739893739905,
+            "paired_mae_change": {
+              "mean": 0.10909042517807367,
+              "ci95": [
+                -1.1796459541709692,
+                1.3216679618530291
+              ]
+            },
+            "improved": 6
+          },
+          "lost_previous": 6
+        }
+      },
+      "displaced": {
+        "reasons": {
+          "shoulder_cut": 7,
+          "low_confidence": 30,
+          "small_or_turned": 19,
+          "no_pose": 45,
+          "missing_edge": 1,
+          "elbow_unseen_or_raised": 4
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        }
+      },
+      "shadow": {
+        "reasons": {
+          "few_scales": 10,
+          "ok": 37,
+          "scale_disagreement": 15,
+          "low_confidence": 13,
+          "small_or_turned": 17,
+          "no_pose": 8,
+          "elbow_unseen_or_raised": 4,
+          "missing_edge": 1,
+          "asymmetric_arms": 1
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 37,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 34,
+            "mae": 4.413270446534981,
+            "bias": -1.2170585993435523,
+            "comparator_mae": 5.615003223812047,
+            "comparator_bias": -1.8596831390213753,
+            "paired_mae_change": {
+              "mean": -1.2017327772770663,
+              "ci95": [
+                -2.0030956619274165,
+                -0.32758525846315384
+              ]
+            },
+            "improved": 22
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 34,
+            "mae": 4.413270446534981,
+            "bias": -1.2170585993435523,
+            "comparator_mae": 5.615003223812047,
+            "comparator_bias": -1.8596831390213753,
+            "paired_mae_change": {
+              "mean": -1.2017327772770663,
+              "ci95": [
+                -2.0030956619274165,
+                -0.32758525846315384
+              ]
+            },
+            "improved": 22
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 30,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 27,
+            "mae": 4.6347392583968645,
+            "bias": -2.4014941501379865,
+            "comparator_mae": 5.656672839506173,
+            "comparator_bias": -3.7558951729507295,
+            "paired_mae_change": {
+              "mean": -1.0219335811093087,
+              "ci95": [
+                -1.9181857943767602,
+                -0.15609679779841049
+              ]
+            },
+            "improved": 18
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 27,
+            "mae": 4.6347392583968645,
+            "bias": -2.4014941501379865,
+            "comparator_mae": 5.656672839506173,
+            "comparator_bias": -3.7558951729507295,
+            "paired_mae_change": {
+              "mean": -1.0219335811093087,
+              "ci95": [
+                -1.9181857943767602,
+                -0.15609679779841049
+              ]
+            },
+            "improved": 18
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 7,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 7,
+            "mae": 3.559033600782002,
+            "bias": 3.351478525149264,
+            "comparator_mae": 5.454277563277562,
+            "comparator_bias": 5.454277563277562,
+            "paired_mae_change": {
+              "mean": -1.8952439624955595,
+              "ci95": [
+                -3.9262713289993583,
+                0.0671886271111924
+              ]
+            },
+            "improved": 4
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 7,
+            "mae": 3.559033600782002,
+            "bias": 3.351478525149264,
+            "comparator_mae": 5.454277563277562,
+            "comparator_bias": 5.454277563277562,
+            "paired_mae_change": {
+              "mean": -1.8952439624955595,
+              "ci95": [
+                -3.9262713289993583,
+                0.0671886271111924
+              ]
+            },
+            "improved": 4
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 37,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 34,
+            "mae": 4.413270446534981,
+            "bias": -1.2170585993435523,
+            "comparator_mae": 5.615003223812047,
+            "comparator_bias": -1.8596831390213753,
+            "paired_mae_change": {
+              "mean": -1.2017327772770663,
+              "ci95": [
+                -2.0030956619274165,
+                -0.32758525846315384
+              ]
+            },
+            "improved": 22
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 34,
+            "mae": 4.413270446534981,
+            "bias": -1.2170585993435523,
+            "comparator_mae": 5.615003223812047,
+            "comparator_bias": -1.8596831390213753,
+            "paired_mae_change": {
+              "mean": -1.2017327772770663,
+              "ci95": [
+                -2.0030956619274165,
+                -0.32758525846315384
+              ]
+            },
+            "improved": 22
+          },
+          "lost_previous": 0
+        }
+      },
+      "first": {
+        "reasons": {
+          "no_pose": 106
+        },
+        "all": {
+          "offered": 106,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "women": {
+          "offered": 51,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "men": {
+          "offered": 55,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        },
+        "hips_below": {
+          "offered": 103,
+          "geometry": 0,
+          "v7_vs_constant": {
+            "n": 0
+          },
+          "shoulder_vs_constant": {
+            "n": 0
+          },
+          "common_vs_v7": {
+            "n": 0
+          },
+          "new_vs_constant": {
+            "n": 0
+          },
+          "lost_previous": 0
+        }
+      }
+    },
+    "field": {
+      "ara": {
+        "images": 299,
+        "geometry": 49,
+        "repeat97": 39,
+        "in_feature_range": 20,
+        "in_range_and_repeat": 17,
+        "reasons": {
+          "low_confidence": 53,
+          "ok": 49,
+          "small_or_turned": 14,
+          "no_pose": 120,
+          "few_scales": 17,
+          "missing_edge": 16,
+          "elbow_unseen_or_raised": 10,
+          "scale_disagreement": 13,
+          "asymmetric_arms": 1,
+          "asymmetric_outline": 5,
+          "crossing": 1
+        }
+      },
+      "development": {
+        "images": 150,
+        "geometry": 24,
+        "repeat97": 19,
+        "in_feature_range": 11,
+        "in_range_and_repeat": 10,
+        "reasons": {
+          "low_confidence": 28,
+          "ok": 24,
+          "small_or_turned": 10,
+          "no_pose": 55,
+          "few_scales": 7,
+          "missing_edge": 10,
+          "elbow_unseen_or_raised": 5,
+          "scale_disagreement": 7,
+          "asymmetric_arms": 1,
+          "asymmetric_outline": 2,
+          "crossing": 1
+        }
+      },
+      "held_out": {
+        "images": 149,
+        "geometry": 25,
+        "repeat97": 20,
+        "in_feature_range": 9,
+        "in_range_and_repeat": 7,
+        "reasons": {
+          "no_pose": 65,
+          "few_scales": 10,
+          "scale_disagreement": 6,
+          "low_confidence": 25,
+          "ok": 25,
+          "elbow_unseen_or_raised": 5,
+          "small_or_turned": 4,
+          "missing_edge": 6,
+          "asymmetric_outline": 3
+        }
+      }
+    },
+    "source_discrimination": {
+      "studio_adults": 51,
+      "field_images": 49,
+      "auc": 0.8895558223289316
+    },
+    "split_sensitivity": {
+      "splits": 30,
+      "nonempty": 30,
+      "columns": [
+        "supported",
+        "mae",
+        "mae_minus_training_mean"
+      ],
+      "min_median_max": [
+        [
+          44.0,
+          3.578538391164733,
+          -1.2583455268332633
+        ],
+        [
+          46.0,
+          3.8437787851880008,
+          -1.046628559405315
+        ],
+        [
+          46.0,
+          4.0669001572721815,
+          -0.8417415488312143
+        ]
+      ],
+      "better": 30
+    }
+  }
+}

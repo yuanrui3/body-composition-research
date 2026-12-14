@@ -1,10 +1,10 @@
-# Model card · v6 and v7
+# Model card · v6–v11
 
 ## Purpose and boundaries
 
 These models support research into repeatability, framing and the errors of photo-based regression against a specific bioimpedance device. The outcome is an estimate of a device reading in percent. No paired DXA comparison or independent ordinary-photo accuracy study is available. The original recordings show adults in fitted sportswear in a controlled studio. The models have no established use for children, diagnosis, nutrition or treatment decisions, screening, or ranking people.
 
-Input files should show one consenting adult with visible shoulders through the upper hips. Keep face images, measurements, metadata, video and predictions local. The software does not establish consent, verify age, recognize people or confirm visits. Do not use it for covert assessment. Multiple-person checks can miss a second person.
+For v6 and v7, input files should show one consenting adult with visible shoulders through the upper hips. Keep face images, measurements, metadata, video and predictions local. The software does not establish consent, verify age, recognize people or confirm visits. Do not use it for covert assessment. Multiple-person checks can miss a second person.
 
 ## Model families
 
@@ -12,6 +12,15 @@ Input files should show one consenting adult with visible shoulders through the 
 - **v6 portrait.** Measure six widths relative to shoulder-to-hip length and again relative to outer shoulder width. Take medians across accepted sizes. Standardize using training adults and apply ridge regression. The model uses 12 image features. Neither a person's records nor other photos enter the individual estimate.
 - **v6 lower outline.** The optional view study can substitute a separate eight-feature regression when portrait geometry fails. The exterior can include clothing or a touching arm. Numerical range failures never trigger substitution. The lower fit had 4.42 points MAE on 529 supported observations from 96 adults across framings. Only 39 adults supplied supported lower observations after a failed portrait check. No supported lower observations had the raised-arm or asymmetric-arm flags. Its overall error cannot be applied to those poses.
 - **v7 hybrid.** A linear projection learned from BodyM masks maps 24 exterior widths to four predicted side-outline features. The BIA regression combines those features with the 12 portrait features. The final fit selected a ridge penalty of 0.30 and a within-person penalty of zero. The four outputs are proxies for shape. No side photo is required at inference. Neither the arm vessel score, shading score nor facial measurements contribute to these predictions.
+
+## Later experimental models
+
+* [v8](v8/README.md) trains on sets of views, recalibrates predictions on inner held-out adults, and compares interval widths. A session requires multiple distinct supported views. A narrow spread between estimates does not establish accuracy.
+* [v9](v9/README.md) can supplement a complete session using visible bands from partial photos. The gain was negligible. The [external evaluator](v9/external.md) keeps test methods separate and reports aggregate coverage on small groups.
+* [v10](v10/README.md) fits a correction using visible lower hips and thighs. The photo command reports eligibility without individual percentages. [Matched framing](v10/change/README.md) reduced drift during a single recording. The paired-visit evaluation kit has not been tested on actual MetabolicMosaic visits.
+* [v11](v11/README.md) contains exploratory shoulder-based fits for a specific cropping experiment. In the secondary area method, 32 of 51 women and 13 of 55 men had supported inputs. Their mean signed errors were −1.92 and +3.17 percentage points, respectively. This method performed worse than v7 on longer portraits with shared support. Keep the fits out of automatic fallback decisions.
+
+The [walking transfer test](v11/walk/README.md) uses newly fitted side-silhouette regressions. Its deliberately extrapolated results expose failure outside the training range. The [measurement simulation](v11/noise/README.md) propagates shape measurement errors through anthropometric regressions. Neither study establishes the accuracy of the RGB photo models.
 
 ## Interpretation and failure modes
 

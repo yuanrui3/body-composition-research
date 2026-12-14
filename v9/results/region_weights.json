@@ -1,0 +1,17 @@
+{
+  "n": 100,
+  "contributors": 42,
+  "penalty": 0.3,
+  "coef": [
+    0.07464093133141722,
+    0.041386303766694485,
+    0.018391828526394562,
+    0.03420837439858496,
+    0.015008705604923261,
+    0.21370078188508726
+  ],
+  "schema": "v9-region-1",
+  "field_validated": false,
+  "research_only": true,
+  "v8_sha256": "ef998e611d6d9bbcd67f0b617e528babe061bc8d395c2458ca4e0fdfbb863e3a"
+}

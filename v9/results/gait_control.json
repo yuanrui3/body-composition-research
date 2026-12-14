@@ -1,0 +1,733 @@
+{
+  "study": "v9-gait-control-1",
+  "reference": "Health&Gait Tanita BIA",
+  "units": "percentage points",
+  "modality": "walking silhouettes",
+  "simulated_missing_bands": true,
+  "frozen_photo_model": {
+    "applicable": false,
+    "matched_rgb_sessions": 0,
+    "predictions": 0,
+    "reason": "No RGB camera views in the retained archive"
+  },
+  "records": 398,
+  "adult_complete_metadata": 397,
+  "adult_valid_bia": 396,
+  "qc": {
+    "sampled_frames": 74928,
+    "accepted_frames": 60926,
+    "usable_clips": 3122
+  },
+  "ridge": 0.03,
+  "bootstrap_resamples": 4000,
+  "by_speed": {
+    "UGS": {
+      "n": 382,
+      "fold_sizes": [
+        77,
+        77,
+        76,
+        76,
+        76
+      ],
+      "scores": {
+        "upper_only": {
+          "mae": 4.862802644078514,
+          "bias": -0.013051570661821986,
+          "rmse": 5.857281444731664
+        },
+        "upper_plus_opposite_lower": {
+          "mae": 4.7984062218357035,
+          "bias": -0.017315158035558192,
+          "rmse": 5.771041095947276
+        },
+        "complete": {
+          "mae": 4.799654706861191,
+          "bias": -0.01795399292315784,
+          "rmse": 5.779095432543309
+        },
+        "complete_plus_opposite_lower": {
+          "mae": 4.768154364281361,
+          "bias": -0.019825692626820192,
+          "rmse": 5.7461837974995165
+        },
+        "both_complete": {
+          "mae": 4.742451733157703,
+          "bias": -0.02412696728079295,
+          "rmse": 5.710302016666869
+        },
+        "upper_plus_opposite_lower_jacket": {
+          "mae": 5.054218147099904,
+          "bias": 1.9093216575340262,
+          "rmse": 6.0733691588936285
+        },
+        "complete_plus_opposite_lower_jacket": {
+          "mae": 4.811751485200645,
+          "bias": 1.26283550808481,
+          "rmse": 5.812261800457491
+        },
+        "training_mean": {
+          "mae": 6.093064100643834,
+          "bias": 4.499319253843939e-05,
+          "rmse": 7.4385989815132785
+        }
+      },
+      "change": {
+        "upper_plus_opposite_lower minus upper_only": {
+          "mean": -0.06439642224281107,
+          "ci95": [
+            -0.14961978534935857,
+            0.01980636711674733
+          ],
+          "helped": 195,
+          "hurt": 187
+        },
+        "upper_plus_opposite_lower minus complete": {
+          "mean": -0.001248485025487368,
+          "ci95": [
+            -0.022271176474789055,
+            0.020479891599406552
+          ],
+          "helped": 185,
+          "hurt": 197
+        },
+        "complete_plus_opposite_lower minus complete": {
+          "mean": -0.0315003425798302,
+          "ci95": [
+            -0.0586669732114735,
+            -0.00460495971317729
+          ],
+          "helped": 203,
+          "hurt": 179
+        },
+        "both_complete minus complete": {
+          "mean": -0.057202973703487675,
+          "ci95": [
+            -0.08897127672857448,
+            -0.025912818323599426
+          ],
+          "helped": 227,
+          "hurt": 155
+        },
+        "upper_plus_opposite_lower_jacket minus upper_only": {
+          "mean": 0.19141550302138885,
+          "ci95": [
+            -0.03776734049323366,
+            0.41662455265997556
+          ],
+          "helped": 186,
+          "hurt": 196
+        },
+        "complete_plus_opposite_lower_jacket minus complete": {
+          "mean": 0.012096778339453815,
+          "ci95": [
+            -0.13973185313729117,
+            0.1674592045041444
+          ],
+          "helped": 183,
+          "hurt": 199
+        },
+        "upper_plus_opposite_lower_jacket minus upper_plus_opposite_lower": {
+          "mean": 0.2558119252642,
+          "ci95": [
+            0.02909400560512567,
+            0.4801171085521367
+          ],
+          "helped": 171,
+          "hurt": 211
+        },
+        "complete_plus_opposite_lower_jacket minus complete_plus_opposite_lower": {
+          "mean": 0.04359712091928401,
+          "ci95": [
+            -0.1147120079039135,
+            0.20304383463755124
+          ],
+          "helped": 172,
+          "hurt": 210
+        }
+      },
+      "posthoc_by_reported_sex_code": {
+        "0": {
+          "n": 197,
+          "scores": {
+            "upper_only": {
+              "mae": 4.946737400249061,
+              "bias": -3.581511736802581
+            },
+            "upper_plus_opposite_lower": {
+              "mae": 4.920460724322384,
+              "bias": -3.47460251127394
+            },
+            "complete": {
+              "mae": 4.908457868881048,
+              "bias": -3.4637742988658404
+            },
+            "complete_plus_opposite_lower": {
+              "mae": 4.887895216308039,
+              "bias": -3.4385526827889916
+            },
+            "both_complete": {
+              "mae": 4.847358881870797,
+              "bias": -3.4277112069729916
+            },
+            "upper_plus_opposite_lower_jacket": {
+              "mae": 4.2603392846340435,
+              "bias": -1.34326948428467
+            },
+            "complete_plus_opposite_lower_jacket": {
+              "mae": 4.245052832596777,
+              "bias": -2.026589834870964
+            },
+            "training_mean": {
+              "mae": 5.815564197996195,
+              "bias": -3.5807214996619727
+            }
+          },
+          "change": {
+            "upper_plus_opposite_lower minus upper_only": {
+              "mean": -0.026276675926677675,
+              "ci95": [
+                -0.15391539669571894,
+                0.09887682362517279
+              ],
+              "helped": 92,
+              "hurt": 105
+            },
+            "upper_plus_opposite_lower minus complete": {
+              "mean": 0.012002855441334904,
+              "ci95": [
+                -0.02046807827768324,
+                0.045583280968856416
+              ],
+              "helped": 85,
+              "hurt": 112
+            },
+            "complete_plus_opposite_lower minus complete": {
+              "mean": -0.020562652573008867,
+              "ci95": [
+                -0.060813355512840915,
+                0.021776485402767765
+              ],
+              "helped": 103,
+              "hurt": 94
+            },
+            "both_complete minus complete": {
+              "mean": -0.06109898701025283,
+              "ci95": [
+                -0.11204494545015059,
+                -0.013282921949814716
+              ],
+              "helped": 119,
+              "hurt": 78
+            },
+            "upper_plus_opposite_lower_jacket minus upper_only": {
+              "mean": -0.6863981156150173,
+              "ci95": [
+                -1.0012355703522677,
+                -0.35842917107143585
+              ],
+              "helped": 129,
+              "hurt": 68
+            },
+            "complete_plus_opposite_lower_jacket minus complete": {
+              "mean": -0.6634050362842715,
+              "ci95": [
+                -0.8663056824193061,
+                -0.4537703894009819
+              ],
+              "helped": 136,
+              "hurt": 61
+            },
+            "upper_plus_opposite_lower_jacket minus upper_plus_opposite_lower": {
+              "mean": -0.6601214396883396,
+              "ci95": [
+                -0.9551879319407051,
+                -0.3511240644050196
+              ],
+              "helped": 125,
+              "hurt": 72
+            },
+            "complete_plus_opposite_lower_jacket minus complete_plus_opposite_lower": {
+              "mean": -0.6428423837112628,
+              "ci95": [
+                -0.8471171400423492,
+                -0.4312924754874354
+              ],
+              "helped": 129,
+              "hurt": 68
+            }
+          }
+        },
+        "1": {
+          "n": 185,
+          "scores": {
+            "upper_only": {
+              "mae": 4.773423471291501,
+              "bias": 3.7868762819313107
+            },
+            "upper_plus_opposite_lower": {
+              "mae": 4.668434670539077,
+              "bias": 3.6642286721696378
+            },
+            "complete": {
+              "mae": 4.683794042440045,
+              "bias": 3.651378981513104
+            },
+            "complete_plus_opposite_lower": {
+              "mae": 4.640646538069167,
+              "bias": 3.6206565617620865
+            },
+            "both_complete": {
+              "mae": 4.630739796419977,
+              "bias": 3.6002303041752235
+            },
+            "upper_plus_opposite_lower_jacket": {
+              "mae": 5.899591854698684,
+              "bias": 5.372891684227448
+            },
+            "complete_plus_opposite_lower_jacket": {
+              "mae": 5.415208969324763,
+              "bias": 4.765628981394472
+            },
+            "training_mean": {
+              "mae": 6.388563996976726,
+              "bias": 3.8130774207186935
+            }
+          },
+          "change": {
+            "upper_plus_opposite_lower minus upper_only": {
+              "mean": -0.10498880075242338,
+              "ci95": [
+                -0.21152400471118046,
+                0.0005224143939174349
+              ],
+              "helped": 103,
+              "hurt": 82
+            },
+            "upper_plus_opposite_lower minus complete": {
+              "mean": -0.015359371900968383,
+              "ci95": [
+                -0.04061812236416689,
+                0.007066562469994841
+              ],
+              "helped": 100,
+              "hurt": 85
+            },
+            "complete_plus_opposite_lower minus complete": {
+              "mean": -0.043147504370877776,
+              "ci95": [
+                -0.07930072048908916,
+                -0.008709552229643095
+              ],
+              "helped": 100,
+              "hurt": 85
+            },
+            "both_complete minus complete": {
+              "mean": -0.05305424602006746,
+              "ci95": [
+                -0.09518264706685614,
+                -0.012399036760738101
+              ],
+              "helped": 108,
+              "hurt": 77
+            },
+            "upper_plus_opposite_lower_jacket minus upper_only": {
+              "mean": 1.1261683834071836,
+              "ci95": [
+                0.8584625106753093,
+                1.4042796359057905
+              ],
+              "helped": 57,
+              "hurt": 128
+            },
+            "complete_plus_opposite_lower_jacket minus complete": {
+              "mean": 0.7314149268847181,
+              "ci95": [
+                0.5494241086055317,
+                0.9219125581538817
+              ],
+              "helped": 47,
+              "hurt": 138
+            },
+            "upper_plus_opposite_lower_jacket minus upper_plus_opposite_lower": {
+              "mean": 1.2311571841596072,
+              "ci95": [
+                0.9518550016553612,
+                1.5193812875272767
+              ],
+              "helped": 46,
+              "hurt": 139
+            },
+            "complete_plus_opposite_lower_jacket minus complete_plus_opposite_lower": {
+              "mean": 0.7745624312555959,
+              "ci95": [
+                0.5892118902825635,
+                0.9668588159916568
+              ],
+              "helped": 43,
+              "hurt": 142
+            }
+          }
+        }
+      },
+      "historical": {
+        "n": 382,
+        "no_jacket_mae": 4.742451733157703
+      }
+    },
+    "FGS": {
+      "n": 383,
+      "fold_sizes": [
+        77,
+        77,
+        77,
+        76,
+        76
+      ],
+      "scores": {
+        "upper_only": {
+          "mae": 5.019330300740961,
+          "bias": 0.005871086908044444,
+          "rmse": 6.058051243392667
+        },
+        "upper_plus_opposite_lower": {
+          "mae": 4.893992912946904,
+          "bias": -0.006357861674042858,
+          "rmse": 5.90901360203253
+        },
+        "complete": {
+          "mae": 4.924127297860521,
+          "bias": -0.006764329475432944,
+          "rmse": 5.945439560743013
+        },
+        "complete_plus_opposite_lower": {
+          "mae": 4.865790464528061,
+          "bias": -0.010617192267062054,
+          "rmse": 5.890027911172823
+        },
+        "both_complete": {
+          "mae": 4.836072095464442,
+          "bias": -0.012080244069312192,
+          "rmse": 5.850567804038104
+        },
+        "upper_plus_opposite_lower_jacket": {
+          "mae": 5.226996850673461,
+          "bias": 2.129713429012554,
+          "rmse": 6.3363517485548835
+        },
+        "complete_plus_opposite_lower_jacket": {
+          "mae": 4.955451508080966,
+          "bias": 1.3439113770959068,
+          "rmse": 5.9903891432653795
+        },
+        "training_mean": {
+          "mae": 6.084626242635239,
+          "bias": 0.0011446260408550985,
+          "rmse": 7.430498711952044
+        }
+      },
+      "change": {
+        "upper_plus_opposite_lower minus upper_only": {
+          "mean": -0.12533738779405607,
+          "ci95": [
+            -0.23227387950648462,
+            -0.01850829080134424
+          ],
+          "helped": 220,
+          "hurt": 163
+        },
+        "upper_plus_opposite_lower minus complete": {
+          "mean": -0.030134384913615826,
+          "ci95": [
+            -0.056077917997631684,
+            -0.004018640922267496
+          ],
+          "helped": 216,
+          "hurt": 167
+        },
+        "complete_plus_opposite_lower minus complete": {
+          "mean": -0.058336833332459134,
+          "ci95": [
+            -0.09511380574689314,
+            -0.019784228293681184
+          ],
+          "helped": 223,
+          "hurt": 160
+        },
+        "both_complete minus complete": {
+          "mean": -0.08805520239607745,
+          "ci95": [
+            -0.1300833879895836,
+            -0.04528250398819442
+          ],
+          "helped": 222,
+          "hurt": 161
+        },
+        "upper_plus_opposite_lower_jacket minus upper_only": {
+          "mean": 0.20766654993250105,
+          "ci95": [
+            -0.06010727129710712,
+            0.4952806422758457
+          ],
+          "helped": 188,
+          "hurt": 195
+        },
+        "complete_plus_opposite_lower_jacket minus complete": {
+          "mean": 0.031324210220445965,
+          "ci95": [
+            -0.14447488973498934,
+            0.21532073649665479
+          ],
+          "helped": 186,
+          "hurt": 197
+        },
+        "upper_plus_opposite_lower_jacket minus upper_plus_opposite_lower": {
+          "mean": 0.3330039377265571,
+          "ci95": [
+            0.06716569780792986,
+            0.6086795031822025
+          ],
+          "helped": 173,
+          "hurt": 210
+        },
+        "complete_plus_opposite_lower_jacket minus complete_plus_opposite_lower": {
+          "mean": 0.08966104355290509,
+          "ci95": [
+            -0.09013717680513302,
+            0.2734360834750604
+          ],
+          "helped": 175,
+          "hurt": 208
+        }
+      },
+      "posthoc_by_reported_sex_code": {
+        "0": {
+          "n": 198,
+          "scores": {
+            "upper_only": {
+              "mae": 5.056030624235628,
+              "bias": -3.5753299153447604
+            },
+            "upper_plus_opposite_lower": {
+              "mae": 5.084426783132713,
+              "bias": -3.433307414952937
+            },
+            "complete": {
+              "mae": 5.087393856399148,
+              "bias": -3.4481581194827253
+            },
+            "complete_plus_opposite_lower": {
+              "mae": 5.069661575654626,
+              "bias": -3.399333645794778
+            },
+            "both_complete": {
+              "mae": 5.0336357627109045,
+              "bias": -3.394761559533604
+            },
+            "upper_plus_opposite_lower_jacket": {
+              "mae": 4.346510665835237,
+              "bias": -1.1079995197571681
+            },
+            "complete_plus_opposite_lower_jacket": {
+              "mae": 4.395610010917181,
+              "bias": -1.9304386134405482
+            },
+            "training_mean": {
+              "mae": 5.798394445078836,
+              "bias": -3.5661813441089487
+            }
+          },
+          "change": {
+            "upper_plus_opposite_lower minus upper_only": {
+              "mean": 0.028396158897084516,
+              "ci95": [
+                -0.1106836784730891,
+                0.17146547347787958
+              ],
+              "helped": 100,
+              "hurt": 98
+            },
+            "upper_plus_opposite_lower minus complete": {
+              "mean": -0.002967073266435204,
+              "ci95": [
+                -0.03141763738265987,
+                0.026695553627150273
+              ],
+              "helped": 111,
+              "hurt": 87
+            },
+            "complete_plus_opposite_lower minus complete": {
+              "mean": -0.01773228074452216,
+              "ci95": [
+                -0.06517442296650384,
+                0.030355554689150136
+              ],
+              "helped": 106,
+              "hurt": 92
+            },
+            "both_complete minus complete": {
+              "mean": -0.05375809368824363,
+              "ci95": [
+                -0.11170022519301853,
+                0.004436998818346477
+              ],
+              "helped": 108,
+              "hurt": 90
+            },
+            "upper_plus_opposite_lower_jacket minus upper_only": {
+              "mean": -0.7095199584003913,
+              "ci95": [
+                -1.0871837123403811,
+                -0.3139767361132183
+              ],
+              "helped": 127,
+              "hurt": 71
+            },
+            "complete_plus_opposite_lower_jacket minus complete": {
+              "mean": -0.6917838454819673,
+              "ci95": [
+                -0.928873109340779,
+                -0.44494683432542625
+              ],
+              "helped": 134,
+              "hurt": 64
+            },
+            "upper_plus_opposite_lower_jacket minus upper_plus_opposite_lower": {
+              "mean": -0.7379161172974757,
+              "ci95": [
+                -1.0917209195033082,
+                -0.37077182263587266
+              ],
+              "helped": 130,
+              "hurt": 68
+            },
+            "complete_plus_opposite_lower_jacket minus complete_plus_opposite_lower": {
+              "mean": -0.674051564737445,
+              "ci95": [
+                -0.914340981019503,
+                -0.42712402641081804
+              ],
+              "helped": 132,
+              "hurt": 66
+            }
+          }
+        },
+        "1": {
+          "n": 185,
+          "scores": {
+            "upper_only": {
+              "mae": 4.980051035595316,
+              "bias": 3.8387240514813166
+            },
+            "upper_plus_opposite_lower": {
+              "mae": 4.690177203234525,
+              "bias": 3.661404362916341
+            },
+            "complete": {
+              "mae": 4.749387954127286,
+              "bias": 3.6764571322621005
+            },
+            "complete_plus_opposite_lower": {
+              "mae": 4.647593275322332,
+              "bias": 3.6162252823193586
+            },
+            "both_complete": {
+              "mae": 4.624625575924986,
+              "bias": 3.608303001670848
+            },
+            "upper_plus_opposite_lower_jacket": {
+              "mae": 6.169355037689507,
+              "bias": 5.594941341749878
+            },
+            "complete_plus_opposite_lower_jacket": {
+              "mae": 5.554633218558964,
+              "bias": 4.848350826426816
+            },
+            "training_mean": {
+              "mae": 6.390971625965877,
+              "bias": 3.8191475562552397
+            }
+          },
+          "change": {
+            "upper_plus_opposite_lower minus upper_only": {
+              "mean": -0.2898738323607903,
+              "ci95": [
+                -0.4420566064329841,
+                -0.13384657507378028
+              ],
+              "helped": 120,
+              "hurt": 65
+            },
+            "upper_plus_opposite_lower minus complete": {
+              "mean": -0.05921075089276048,
+              "ci95": [
+                -0.10139610850002713,
+                -0.014980665014030854
+              ],
+              "helped": 105,
+              "hurt": 80
+            },
+            "complete_plus_opposite_lower minus complete": {
+              "mean": -0.10179467880495383,
+              "ci95": [
+                -0.15338181367124132,
+                -0.046502342295982484
+              ],
+              "helped": 117,
+              "hurt": 68
+            },
+            "both_complete minus complete": {
+              "mean": -0.12476237820229957,
+              "ci95": [
+                -0.1865034563407648,
+                -0.06317754032616744
+              ],
+              "helped": 114,
+              "hurt": 71
+            },
+            "upper_plus_opposite_lower_jacket minus upper_only": {
+              "mean": 1.1893040020941912,
+              "ci95": [
+                0.8595979032207786,
+                1.535537687042848
+              ],
+              "helped": 61,
+              "hurt": 124
+            },
+            "complete_plus_opposite_lower_jacket minus complete": {
+              "mean": 0.8052452644316774,
+              "ci95": [
+                0.600269619252724,
+                1.0191690377997586
+              ],
+              "helped": 52,
+              "hurt": 133
+            },
+            "upper_plus_opposite_lower_jacket minus upper_plus_opposite_lower": {
+              "mean": 1.4791778344549815,
+              "ci95": [
+                1.155823025280126,
+                1.8098388508094017
+              ],
+              "helped": 43,
+              "hurt": 142
+            },
+            "complete_plus_opposite_lower_jacket minus complete_plus_opposite_lower": {
+              "mean": 0.9070399432366312,
+              "ci95": [
+                0.6966908875016934,
+                1.1237391870513824
+              ],
+              "helped": 43,
+              "hurt": 142
+            }
+          }
+        }
+      },
+      "historical": {
+        "n": 383,
+        "no_jacket_mae": 4.836072095464446
+      }
+    }
+  }
+}

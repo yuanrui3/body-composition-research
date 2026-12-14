@@ -1,0 +1,140 @@
+{
+  "protocol": "v10-framing-negative-control-1",
+  "visits_per_adult": 1,
+  "units": "BIA percentage points",
+  "longitudinal_validation": false,
+  "comparison": "Full vs crop on identical frame times in a single recording",
+  "bootstrap_draws": 4000,
+  "all": {
+    "offered": 106,
+    "n": 70,
+    "mean_absolute_drift": {
+      "full_to_full": 1.0446194886068305,
+      "crop_to_crop": 1.0538238705848701,
+      "full_to_crop": 1.432131828081683,
+      "crop_to_full": 1.3717121055200254,
+      "single_matched": 1.5606626197769047,
+      "single_switched": 1.8485511576308575,
+      "pair_matched": 1.0492216795958509,
+      "pair_switched": 1.4019219668008547
+    },
+    "paired_difference": {
+      "pair_matched_minus_pair_switched": {
+        "mean": -0.35270028720500374,
+        "ci95": [
+          -0.47421947743076215,
+          -0.2446969259186225
+        ]
+      },
+      "single_matched_minus_single_switched": {
+        "mean": -0.287888537853953,
+        "ci95": [
+          -0.3932672583540803,
+          -0.19625027684911603
+        ]
+      },
+      "pair_matched_minus_single_matched": {
+        "mean": -0.5114409401810539,
+        "ci95": [
+          -0.674736366554669,
+          -0.3717003102078544
+        ]
+      },
+      "pair_switched_minus_single_matched": {
+        "mean": -0.1587406529760501,
+        "ci95": [
+          -0.3628128977372585,
+          0.034426629078707305
+        ]
+      }
+    }
+  },
+  "men": {
+    "offered": 55,
+    "n": 28,
+    "mean_absolute_drift": {
+      "full_to_full": 0.9808163959159455,
+      "crop_to_crop": 0.8055764391483856,
+      "full_to_crop": 1.308614149190942,
+      "crop_to_full": 1.5538791537701486,
+      "single_matched": 1.30890471487424,
+      "single_switched": 1.8020012410435544,
+      "pair_matched": 0.8931964175321657,
+      "pair_switched": 1.4312466514805453
+    },
+    "paired_difference": {
+      "pair_matched_minus_pair_switched": {
+        "mean": -0.5380502339483796,
+        "ci95": [
+          -0.7694830495123264,
+          -0.32720811522967147
+        ]
+      },
+      "single_matched_minus_single_switched": {
+        "mean": -0.49309652616931415,
+        "ci95": [
+          -0.7071560241012474,
+          -0.3014839118278479
+        ]
+      },
+      "pair_matched_minus_single_matched": {
+        "mean": -0.4157082973420745,
+        "ci95": [
+          -0.687851632093091,
+          -0.21581954764707545
+        ]
+      },
+      "pair_switched_minus_single_matched": {
+        "mean": 0.12234193660630512,
+        "ci95": [
+          -0.26617511987186876,
+          0.48262038239738175
+        ]
+      }
+    }
+  },
+  "women": {
+    "offered": 51,
+    "n": 42,
+    "mean_absolute_drift": {
+      "full_to_full": 1.0871548837340876,
+      "crop_to_crop": 1.2193221582091935,
+      "full_to_crop": 1.5144769473421775,
+      "crop_to_full": 1.2502674066866102,
+      "single_matched": 1.7285012230453471,
+      "single_switched": 1.8795844353557263,
+      "pair_matched": 1.1532385209716405,
+      "pair_switched": 1.3823721770143937
+    },
+    "paired_difference": {
+      "pair_matched_minus_pair_switched": {
+        "mean": -0.22913365604275324,
+        "ci95": [
+          -0.34555300276848333,
+          -0.12746757845293757
+        ]
+      },
+      "single_matched_minus_single_switched": {
+        "mean": -0.15108321231037897,
+        "ci95": [
+          -0.22333725230049392,
+          -0.08308287058803633
+        ]
+      },
+      "pair_matched_minus_single_matched": {
+        "mean": -0.5752627020737068,
+        "ci95": [
+          -0.7920664236516642,
+          -0.3946948014164206
+        ]
+      },
+      "pair_switched_minus_single_matched": {
+        "mean": -0.3461290460309535,
+        "ci95": [
+          -0.559804482527181,
+          -0.15825370348885479
+        ]
+      }
+    }
+  }
+}

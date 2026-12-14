@@ -4,6 +4,16 @@
 
 A model trained on frontal torso measurements predicted studio bioimpedance readings more accurately than the training-set mean. Learning additional shape features from front and side silhouettes improved prediction of a side outline. Its contribution to body-fat prediction remained uncertain. On the same 97 adults with repeated supported portrait crops, averaging all views gave a mean absolute error of **3.715 percentage points with v6 portrait and 3.670 with v7**. The paired difference was −0.045 points, with a 95% interval from −0.184 to +0.095.
 
+## Follow-up studies
+
+The original v6–v7 results below serve as the baseline. Later studies reuse that cohort, so a new participant split does not remove prior development exposure. See the [study index](README.md#new-studies) for all follow-ups.
+
+* **Bias and calibration.** The [v8 recalibration comparison](v8/README.md) improved mean absolute error (MAE) modestly. [Partial views](v9/README.md) changed very little. The [subgroup audit](subgroups/README.md) found near-zero aggregate bias in 94 portrait sessions alongside −1.14 points in women and +1.16 in men.
+* **Visible lower body.** The [v10 experiment](v10/README.md) tested hips, thighs and additional views separately. In 39 women with repeated lower-body evidence, pooling these measurements instead of taking the best one changed MAE by −0.14 points [−0.33, +0.05] with torso evidence fixed. [Matching the camera setup](v10/change/README.md) reduced same-recording drift. Real changes between visits remain untested.
+* **Upper-body crops.** The [planned connected-outline method](v11/upper/README.md) supported eight studio crops. A post hoc area method supported 45. On the latter group, MAE was 4.08 points versus 4.89 for the training mean. On 70 longer portraits supported by both methods, area was worse than v7 by 0.79 points [0.10, 1.51].
+* **Transfer and calibration.** On 396 adults walking at usual speed, the [studio torso and hip regression](v11/walk/README.md) gave 11.80 points MAE versus 7.03 for the studio mean. Centering on unlabelled profiles reduced pooled MAE to 6.45 but increased women's MAE from 7.92 to 9.03.
+* **Measurement sensitivity.** In a [simulation with 2,424 NHANES adults](v11/noise/README.md), adding hip circumference under assumed BodyM errors reduced MAE by 1.15 points overall and 0.60 in women. Averaging available views reduced MAE by another 0.035 points overall. The [DXA records](subgroup_nhanes/README.md) lack linked photographs. No BIA-to-DXA calibration was estimated.
+
 ## Study design
 
 Of 120 studio recordings, 106 had matched adult records and a Tanita MC-980 bioelectrical impedance analysis (BIA) reference. There was one usable BIA reading per person. We sampled 3,476 frames from these recordings. The original v6 geometry checks retained 922 distinct frames. The checks covered orientation, joint confidence, arm position, image quality and whether both torso boundaries could be separated from the arms and background.

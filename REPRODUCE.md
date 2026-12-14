@@ -65,3 +65,22 @@ python -B v6/records_transfer.py "$STUDIO" /private/path/to/patients_measures.cs
 ~~~
 
 The public tree omits personal demonstrations, participant-level troubleshooting files and tests tied to them. Keep those materials out of commits and issues.
+
+## Follow-up experiments
+
+Run `sh test_v8.sh`, `sh test_v9.sh`, `sh test_v10.sh` and `sh test_v11.sh` from the repository root. The last script includes the recorded-group and NHANES checks. These checks run without raw study inputs. Use the existing pinned Python environment. Regenerating charts additionally uses Matplotlib (tested with 3.11.2). The published charts are included.
+
+Use an isolated copy for reruns. Some scripts update their aggregate reports in place. Verify the original hashes before comparing results. Keep working files under ignored directories or outside the repository. Set `STUDIO` as above and supply only the datasets required by the selected experiment.
+
+| Study | Inputs and instructions |
+|---|---|
+| [v8 calibration](v8/README.md#reliability-and-reproduction) | Studio files and the indexed BodyM splits described above. |
+| [v9 partial torsos](v9/README.md) | Studio files. The optional ARA coverage audit uses only the image column. |
+| [v10 hips and thighs](v10/README.md#reproduce-the-study) | Studio files. The optional geometry check uses ARA and six permitted UniData demo pairs. |
+| [Matched setup control](v10/change/README.md) | The framing control uses one studio visit. The separate paired-visit runner requires authorized photos and verified references at both visits. |
+| [v11 partial photos](v11/upper/README.md#reproduce-offline) | Studio files and ARA images. The code replays the v7 participant folds directly. |
+| [Walking studies](v11/walk/README.md#reproduce-offline) | Put Health&amp;Gait `patients_measures.csv` and `silhouettes.zip` in `samples/external/health/`. The direct transfer test also requires the studio files. |
+| [Recorded-group audits](subgroups/README.md) | Use the same image cohorts and the [measurement study](subgroup_nhanes/README.md#limits-and-reproduction) for the survey analysis. |
+| [v11 measurement simulation](v11/noise/README.md#reproduce-offline) | NHANES CSV files under `samples/nhanes/`, indexed BodyM splits and v8 fits. |
+
+The public version excludes the separate private case review and any individual predictions. The camera and measurement studies can be reproduced without those cases.
