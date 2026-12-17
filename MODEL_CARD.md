@@ -1,4 +1,4 @@
-# Model card · v6–v11
+# Model card · v6–v14
 
 ## Purpose and boundaries
 
@@ -19,6 +19,11 @@ For v6 and v7, input files should show one consenting adult with visible shoulde
 * [v9](v9/README.md) can supplement a complete session using visible bands from partial photos. The gain was negligible. The [external evaluator](v9/external.md) keeps test methods separate and reports aggregate coverage on small groups.
 * [v10](v10/README.md) fits a correction using visible lower hips and thighs. The photo command reports eligibility without individual percentages. [Matched framing](v10/change/README.md) reduced drift during a single recording. The paired-visit evaluation kit has not been tested on actual MetabolicMosaic visits.
 * [v11](v11/README.md) contains exploratory shoulder-based fits for a specific cropping experiment. In the secondary area method, 32 of 51 women and 13 of 55 men had supported inputs. Their mean signed errors were −1.92 and +3.17 percentage points, respectively. This method performed worse than v7 on longer portraits with shared support. Keep the fits out of automatic fallback decisions.
+* [v12](v12/README.md) compares front and near-side stills from a single visit. Camera calibration and exact yaw are unknown.
+* [v13](v13/README.md) fits an upright torso and hip surface from multiple angles. Dimensions are relative to torso length and include clothing. Treat exported geometry as private participant data.
+* [v14](v14/README.md) compares records alone with the same records plus six shape descriptors. It requires explicitly supplied adult age, recorded sex, height and weight. Weight and reference body fat came from the same worksheet. Supplying guessed values or estimating demographics from appearance falls outside the study.
+
+These commands report geometry by default. Numerical output requires explicit confirmation of the original studio protocol and research mode. Neither a successful reconstruction nor a matching resolution establishes accuracy on new images.
 
 The [walking transfer test](v11/walk/README.md) uses newly fitted side-silhouette regressions. Its deliberately extrapolated results expose failure outside the training range. The [measurement simulation](v11/noise/README.md) propagates shape measurement errors through anthropometric regressions. Neither study establishes the accuracy of the RGB photo models.
 

@@ -1,0 +1,15 @@
+{
+  "source": "UniData front and side demo",
+  "offered_pairs": 6,
+  "by_role": {
+    "front": {
+      "front": 6
+    },
+    "side": {
+      "side": 6
+    }
+  },
+  "geometry_pairs": 6,
+  "in_range_pairs": 3,
+  "body_fat_reference": false
+}

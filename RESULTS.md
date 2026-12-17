@@ -14,6 +14,14 @@ The original v6–v7 results below serve as the baseline. Later studies reuse th
 * **Transfer and calibration.** On 396 adults walking at usual speed, the [studio torso and hip regression](v11/walk/README.md) gave 11.80 points MAE versus 7.03 for the studio mean. Centering on unlabelled profiles reduced pooled MAE to 6.45 but increased women's MAE from 7.92 to 9.03.
 * **Measurement sensitivity.** In a [simulation with 2,424 NHANES adults](v11/noise/README.md), adding hip circumference under assumed BodyM errors reduced MAE by 1.15 points overall and 0.60 in women. Averaging available views reduced MAE by another 0.035 points overall. The [DXA records](subgroup_nhanes/README.md) lack linked photographs. No BIA-to-DXA calibration was estimated.
 
+## Paired views, 3D shape and recorded measurements
+
+The [front and side experiment](v12/README.md) kept the number of frames fixed. The front-plus-side model increased absolute error by 0.156 points versus two fronts on the 106 adults. The paired interval was +0.034 to +0.287 with fixed predictions and −0.034 to +0.365 when refitting. [Pose normalization](v13/README.md) reduced projection error on withheld side frames, but adding those features as a correction to v10 showed no clear improvement in body-fat prediction.
+
+The [v14 study](v14/README.md) used the same records design with and without six reconstructed shape descriptors. The prespecified comparison included every woman supported by v10. On these 49 women, v14 changed absolute error by −0.350 points versus v10 [−1.070, +0.358] and by +0.042 versus records [−0.277, +0.352]. Only 39 women passed all three models’ range checks. The corresponding errors were 3.38 for v10, 2.97 for records and 3.09 for v14.
+
+In the [exploratory split check](v14/results/followup.json) covering all 51 women, v14 improved on records in 997 of 1,000 alternative partitions. Averaging loss differences within each adult first yielded a mean change of −0.227 [−0.556, +0.091]. These partitions reuse participants. No independent cohort was added and there was no change to the default estimator.
+
 ## Study design
 
 Of 120 studio recordings, 106 had matched adult records and a Tanita MC-980 bioelectrical impedance analysis (BIA) reference. There was one usable BIA reading per person. We sampled 3,476 frames from these recordings. The original v6 geometry checks retained 922 distinct frames. The checks covered orientation, joint confidence, arm position, image quality and whether both torso boundaries could be separated from the arms and background.

@@ -2,11 +2,23 @@
 
 **When do extra photos improve a body-fat estimate?** In a studio, holding the framing steady reduced apparent drift. Additional hip and thigh measurements reduced average underestimation in women, but the change in individual accuracy was uncertain. A model trained on studio outlines performed worse than a constant when transferred to walking silhouettes.
 
-This repository contains v6–v11 research code, fitted parameters and aggregate evaluations. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
+This repository contains v6–v14 research code, fitted parameters and aggregate evaluations. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
 
 [Scientific report](RESULTS.md) · [Model card](MODEL_CARD.md) · [Reproduction guide](REPRODUCE.md) · [Data sources and terms](SOURCES.md)
 
 ## New studies
+
+**Can 3D shape improve on personal records?** On the original split of 49 women, mean absolute error was 3.48 percentage points with v10, 3.09 with age, recorded sex, height and weight, and 3.13 with v14 combining those records with reconstructed shape. The v10 score combined with records yielded 2.90. Repeated splits favored v14 over records alone in women, but the interval across people still included zero. All comparisons reused the studio cohort.
+
+![Held-out v14 errors and paired comparisons](v14/results/comparison.svg)
+
+| Study | Main finding |
+|---|---|
+| [v14 · Records and 3D shape](v14/README.md) | No clear advantage over both baselines. Includes an independent implementation of the split checks and a leave-one-adult-out analysis. |
+| [v13 · Pose-normalized 3D](v13/README.md) | We reconstructed 106 clothed torsos. Adding a shape correction to v10 changed error from 3.48 to 3.66 points for 49 women. |
+| [v12 · Front and side views](v12/README.md) | Two fronts gave 4.28 points of error versus 4.43 with one front and one side on the same 106 adults. |
+
+## Earlier studies
 
 ![Coverage on field images, walking transfer and measurement sensitivity](v11/overview.svg)
 
@@ -48,6 +60,9 @@ sh test_v8.sh
 sh test_v9.sh
 sh test_v10.sh
 sh test_v11.sh
+sh test_v12.sh
+sh test_v13.sh
+sh test_v14.sh
 ~~~
 
 Use only consented images of a single adult. Keep images, measurements and output files private. Start with a quality check. The examples use placeholder filenames.

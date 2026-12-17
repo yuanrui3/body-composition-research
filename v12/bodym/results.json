@@ -1,0 +1,480 @@
+{
+  "source": "BodyM",
+  "units": "absolute error in circumference divided by height",
+  "scope": "Measured geometry only. BodyM has no body-fat target.",
+  "train": {
+    "source_people": 2018,
+    "source_pairs": 6134,
+    "people": 1603,
+    "pair_counts": {
+      "incomplete_outline": 1597,
+      "used": 4356,
+      "duplicate_pair": 145,
+      "repeated_front": 36
+    },
+    "distinct_sides": 3638,
+    "shared_keys_with_earlier": 0,
+    "shared_pixel_hashes_with_earlier": 0
+  },
+  "selection": {
+    "shared": {
+      "front": {
+        "penalties": [
+          0.0003,
+          0.003,
+          0.03
+        ],
+        "folds": 3,
+        "validation_mae": [
+          0.01599399442134836,
+          0.015491371267694487,
+          0.016742512545917142
+        ],
+        "penalty": 0.003,
+        "iterations": 635
+      },
+      "front_side": {
+        "penalties": [
+          0.0003,
+          0.003,
+          0.03
+        ],
+        "folds": 3,
+        "validation_mae": [
+          0.014071041283895696,
+          0.013323884338049038,
+          0.01489746591256638
+        ],
+        "penalty": 0.003,
+        "iterations": 867
+      }
+    },
+    "ridge": {
+      "front": {
+        "penalties": [
+          0.01,
+          0.1,
+          1.0
+        ],
+        "folds": 3,
+        "validation_mae": [
+          0.017997930168297028,
+          0.018179192678933358,
+          0.019461414315377436
+        ],
+        "penalty": 0.01,
+        "iterations": null
+      },
+      "front_side": {
+        "penalties": [
+          0.01,
+          0.1,
+          1.0
+        ],
+        "folds": 3,
+        "validation_mae": [
+          0.015075469992679214,
+          0.015145004835121807,
+          0.01623354794266074
+        ],
+        "penalty": 0.01,
+        "iterations": null
+      }
+    }
+  },
+  "testA": {
+    "source_people": 87,
+    "source_pairs": 1684,
+    "people": 87,
+    "pair_counts": {
+      "used": 1021,
+      "incomplete_outline": 608,
+      "duplicate_pair": 48,
+      "repeated_front": 7
+    },
+    "distinct_sides": 656,
+    "shared_keys_with_earlier": 0,
+    "shared_pixel_hashes_with_earlier": 0,
+    "shared": {
+      "one_front": {
+        "people": 87,
+        "front": {
+          "waist_per_height": 0.01863635997678374,
+          "hip_per_height": 0.012299734037844307,
+          "chest_per_height": 0.018678417275698793,
+          "average": 0.016538170430108946
+        },
+        "front_side": {
+          "waist_per_height": 0.015071132294036099,
+          "hip_per_height": 0.012382614512595423,
+          "chest_per_height": 0.016332320676584446,
+          "average": 0.014595355827738656
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": -0.0035652276827476408,
+            "ci95": [
+              -0.005469300807801489,
+              -0.0018469028250314688
+            ]
+          },
+          "hip_per_height": {
+            "mean": 8.288047475111182e-05,
+            "ci95": [
+              -0.001237893158571896,
+              0.001373157892105693
+            ]
+          },
+          "chest_per_height": {
+            "mean": -0.0023460965991143486,
+            "ci95": [
+              -0.004221995428000997,
+              -0.0004917389390403051
+            ]
+          },
+          "average": {
+            "mean": -0.0019428146023702918,
+            "ci95": [
+              -0.003184051567986914,
+              -0.000762318345919237
+            ]
+          }
+        }
+      },
+      "two_front_control": {
+        "people": 86,
+        "two_front": {
+          "waist_per_height": 0.01741963110800343,
+          "hip_per_height": 0.011333879489149828,
+          "chest_per_height": 0.0172679454465678,
+          "average": 0.015340485347907018
+        },
+        "front_side": {
+          "waist_per_height": 0.014656564339763834,
+          "hip_per_height": 0.012235457773728708,
+          "chest_per_height": 0.01617277247405131,
+          "average": 0.014354931529181287
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": -0.002763066768239589,
+            "ci95": [
+              -0.004650035469590896,
+              -0.0009552601875454882
+            ]
+          },
+          "hip_per_height": {
+            "mean": 0.0009015782845788758,
+            "ci95": [
+              -0.00047675258740053245,
+              0.002206670633114684
+            ]
+          },
+          "chest_per_height": {
+            "mean": -0.001095172972516479,
+            "ci95": [
+              -0.003034578893288683,
+              0.0008385896957531697
+            ]
+          },
+          "average": {
+            "mean": -0.0009855538187257303,
+            "ci95": [
+              -0.002250686496526579,
+              0.00018807978775567041
+            ]
+          }
+        }
+      }
+    },
+    "ridge": {
+      "one_front": {
+        "people": 87,
+        "front": {
+          "waist_per_height": 0.025239249661752953,
+          "hip_per_height": 0.012834375806032448,
+          "chest_per_height": 0.020351932440854866,
+          "average": 0.019475185969546754
+        },
+        "front_side": {
+          "waist_per_height": 0.018668163222824993,
+          "hip_per_height": 0.012018774649608106,
+          "chest_per_height": 0.01732543852321373,
+          "average": 0.01600412546521561
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": -0.006571086438927958,
+            "ci95": [
+              -0.009192708286030499,
+              -0.003953282048034328
+            ]
+          },
+          "hip_per_height": {
+            "mean": -0.000815601156424342,
+            "ci95": [
+              -0.0020104183114880367,
+              0.0003735188067694173
+            ]
+          },
+          "chest_per_height": {
+            "mean": -0.003026493917641134,
+            "ci95": [
+              -0.004939353305268346,
+              -0.0011511513734878992
+            ]
+          },
+          "average": {
+            "mean": -0.0034710605043311448,
+            "ci95": [
+              -0.005101681059573883,
+              -0.0018815622094039734
+            ]
+          }
+        }
+      },
+      "two_front_control": {
+        "people": 86,
+        "two_front": {
+          "waist_per_height": 0.023855871983672537,
+          "hip_per_height": 0.011862956767133866,
+          "chest_per_height": 0.018482364133112345,
+          "average": 0.018067064294639577
+        },
+        "front_side": {
+          "waist_per_height": 0.017993167289723954,
+          "hip_per_height": 0.01163872446017456,
+          "chest_per_height": 0.017000815975111307,
+          "average": 0.015544235908336604
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": -0.005862704693948573,
+            "ci95": [
+              -0.00821689482683673,
+              -0.003620403434040423
+            ]
+          },
+          "hip_per_height": {
+            "mean": -0.00022423230695930532,
+            "ci95": [
+              -0.0013156855697645112,
+              0.000808431742544809
+            ]
+          },
+          "chest_per_height": {
+            "mean": -0.0014815481580010407,
+            "ci95": [
+              -0.0034952094188092403,
+              0.0005305447277502174
+            ]
+          },
+          "average": {
+            "mean": -0.0025228283863029726,
+            "ci95": [
+              -0.0039629474915706744,
+              -0.0011669265055079263
+            ]
+          }
+        }
+      }
+    }
+  },
+  "testB": {
+    "source_people": 400,
+    "source_pairs": 1160,
+    "people": 334,
+    "pair_counts": {
+      "used": 597,
+      "incomplete_outline": 556,
+      "earlier_subject": 7
+    },
+    "distinct_sides": 597,
+    "shared_keys_with_earlier": 1,
+    "shared_pixel_hashes_with_earlier": 0,
+    "shared": {
+      "one_front": {
+        "people": 334,
+        "front": {
+          "waist_per_height": 0.023101631412853346,
+          "hip_per_height": 0.019106449184937733,
+          "chest_per_height": 0.02418480737321501,
+          "average": 0.022130962657002023
+        },
+        "front_side": {
+          "waist_per_height": 0.023695841292655156,
+          "hip_per_height": 0.01838303875813975,
+          "chest_per_height": 0.02183013357961358,
+          "average": 0.021303004543469492
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": 0.0005942098798018123,
+            "ci95": [
+              -0.0010530908689824203,
+              0.0023480178715733443
+            ]
+          },
+          "hip_per_height": {
+            "mean": -0.0007234104267980034,
+            "ci95": [
+              -0.0019160703131296682,
+              0.0005166973151134067
+            ]
+          },
+          "chest_per_height": {
+            "mean": -0.0023546737936014092,
+            "ci95": [
+              -0.004019138429378251,
+              -0.0006340742737669126
+            ]
+          },
+          "average": {
+            "mean": -0.0008279581135325334,
+            "ci95": [
+              -0.0019013229387886345,
+              0.00027010843550119335
+            ]
+          }
+        }
+      },
+      "two_front_control": {
+        "people": 172,
+        "two_front": {
+          "waist_per_height": 0.02159236406802303,
+          "hip_per_height": 0.01717733863133976,
+          "chest_per_height": 0.020594040509904443,
+          "average": 0.01978791440308908
+        },
+        "front_side": {
+          "waist_per_height": 0.024611277173189998,
+          "hip_per_height": 0.018757643562876822,
+          "chest_per_height": 0.0205390176676502,
+          "average": 0.02130264613457234
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": 0.0030189131051669687,
+            "ci95": [
+              0.0009458239155796572,
+              0.005142263284688949
+            ]
+          },
+          "hip_per_height": {
+            "mean": 0.0015803049315370606,
+            "ci95": [
+              -3.373739960588174e-05,
+              0.0032797287010651616
+            ]
+          },
+          "chest_per_height": {
+            "mean": -5.5022842254236816e-05,
+            "ci95": [
+              -0.002100152731502639,
+              0.0020382465962671095
+            ]
+          },
+          "average": {
+            "mean": 0.0015147317314832642,
+            "ci95": [
+              6.191004473583851e-05,
+              0.002917593467821899
+            ]
+          }
+        }
+      }
+    },
+    "ridge": {
+      "one_front": {
+        "people": 334,
+        "front": {
+          "waist_per_height": 0.028178918564068862,
+          "hip_per_height": 0.019374362938868833,
+          "chest_per_height": 0.025305772763298078,
+          "average": 0.024286351422078592
+        },
+        "front_side": {
+          "waist_per_height": 0.029115801993412377,
+          "hip_per_height": 0.018312222761490603,
+          "chest_per_height": 0.02086528264389877,
+          "average": 0.02276443579960058
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": 0.0009368834293434844,
+            "ci95": [
+              -0.0009156030474312337,
+              0.0027220088948412408
+            ]
+          },
+          "hip_per_height": {
+            "mean": -0.001062140177378225,
+            "ci95": [
+              -0.00201898331347846,
+              -8.972188117430872e-05
+            ]
+          },
+          "chest_per_height": {
+            "mean": -0.004440490119399295,
+            "ci95": [
+              -0.00602322167762687,
+              -0.002825101683572881
+            ]
+          },
+          "average": {
+            "mean": -0.001521915622478012,
+            "ci95": [
+              -0.0025834992460726154,
+              -0.00044550649701929326
+            ]
+          }
+        }
+      },
+      "two_front_control": {
+        "people": 172,
+        "two_front": {
+          "waist_per_height": 0.027100703314680282,
+          "hip_per_height": 0.017543300669537364,
+          "chest_per_height": 0.022298867038637066,
+          "average": 0.022314290340951563
+        },
+        "front_side": {
+          "waist_per_height": 0.029188000617963516,
+          "hip_per_height": 0.01900757535941974,
+          "chest_per_height": 0.020568642943629176,
+          "average": 0.02292140630700415
+        },
+        "paired_minus_baseline": {
+          "waist_per_height": {
+            "mean": 0.002087297303283253,
+            "ci95": [
+              -0.00043277118670204855,
+              0.004531026630584947
+            ]
+          },
+          "hip_per_height": {
+            "mean": 0.0014642746898823943,
+            "ci95": [
+              -9.047963078908764e-05,
+              0.0030063616902449015
+            ]
+          },
+          "chest_per_height": {
+            "mean": -0.001730224095007887,
+            "ci95": [
+              -0.0038714876961184336,
+              0.00034128399374425545
+            ]
+          },
+          "average": {
+            "mean": 0.0006071159660525865,
+            "ci95": [
+              -0.0010090346252746248,
+              0.002159951758828728
+            ]
+          }
+        }
+      }
+    }
+  }
+}
