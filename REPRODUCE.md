@@ -205,3 +205,9 @@ done
 ~~~
 
 The last commands compare rounded summaries. Every participant-level output, feature cache and fitted parameter file stays in the ignored working directories. The release only includes aggregate studies and research implementations. It excludes personal media, browser integration and individual predictions.
+
+## V30 to v33
+
+Run `sh test_v33.sh` with the environment from Quick start. The smoke tests use synthetic inputs and aggregate statistics. The release includes the v30 correction, v31 appearance and geometry regression, v32 pooling, v33 residual model, paired statistics and selected results. All external inputs must be supplied locally. No command sends images to a provider.
+
+For a new authorized study, split by person before fitting. Fit the local models on training adults. Use inner participant folds to generate held-out local predictions for calibration. Pass training-only local estimates, independent direct estimates, six-column visual ratings, targets and the training lean mask to `v33/model33.py` via `fit`. Use `predict` on the separate test fold. Repeat separately for each budget. [Methods](v33/METHODS.md) describe the original experiment. The public package omits participant-level inputs and model weights, so exact refitting requires separately authorized data and new provider observations. Provider versions and ratings can vary.

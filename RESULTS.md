@@ -6,7 +6,7 @@ A model trained on frontal torso measurements predicted studio bioimpedance read
 
 ## Follow-up studies
 
-The original v6–v7 results below serve as the baseline. Later studies reuse that cohort, so a new participant split does not remove prior development exposure. See the [study index](README.md#new-studies) for all follow-ups.
+The original v6–v7 results below serve as the baseline. Later studies reuse that cohort, so a new participant split does not remove prior development exposure. See the [study index](README.md#earlier-studies) for all follow-ups.
 
 * **Bias and calibration.** The [v8 recalibration comparison](v8/README.md) improved mean absolute error (MAE) modestly. [Partial views](v9/README.md) changed very little. The [subgroup audit](subgroups/README.md) found near-zero aggregate bias in 94 portrait sessions alongside −1.14 points in women and +1.16 in men.
 * **Visible lower body.** The [v10 experiment](v10/README.md) tested hips, thighs and additional views separately. In 39 women with repeated lower-body evidence, pooling these measurements instead of taking the best one changed MAE by −0.14 points [−0.33, +0.05] with torso evidence fixed. [Matching the camera setup](v10/change/README.md) reduced same-recording drift. Real changes between visits remain untested.
@@ -188,3 +188,15 @@ The [v28 frame-count study](v28/README.md) found diminishing returns after the f
 | V29 both changes | 926 | 500 | 3.525 |
 
 V29 retained all 106 adults. Its MAE changed by +0.016 points [−0.027, +0.059] against full v28. For 51 women MAE rose from 3.680 to 3.697. Among ten women below 20% measured BIA, it rose from 3.725 to 3.744, with a remaining positive bias of 3.60 points. Intervals use 10,000 paired adult resamples and are descriptive because the cohort has been reused. The two evaluation programs use different frame budgets. The main v28 comparison to v27 used up to four selected frames, while this comparison used up to 18.
+
+## Multi-image estimation and visual ratings
+
+[V30](v30/README.md) reduced overestimation in lean men while increasing overall error. [V31](v31/README.md) combined appearance and shape. The simpler multi-image branch of [v32](v32/README.md) achieved 3.362 points at normal stopping on 106 adults. We evaluated [v33](v33/README.md) at two fixed budgets to isolate the effect of additional frames.
+
+| Four frames, MAE in BIA points | Adults | v31 | v32 | Gemini Neon High | v33 |
+|---|---:|---:|---:|---:|---:|
+| All | 93 | 3.25 | 3.29 | 3.41 | 3.09 |
+| Men below 12% | 7 | 5.18 | 4.42 | 3.01 | 3.04 |
+| Women below 20% | 8 | 3.98 | 4.18 | 4.91 | 3.93 |
+
+The four-frame change from one frame for v33 was −0.46 points (paired 95% interval −0.83 to −0.09). Error for lean women barely changed with more frames. Their four-frame MAE moved to 4.08 when only the additional 63 adults were rated again and the model was refitted. The original 30 supplied all eligible lean cases. The [tables](v33/TABLES.md) report controls, bias, alternate folds, both directions of the batch holdout, uncertainty and adjusted tests.

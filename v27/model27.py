@@ -87,7 +87,7 @@ def reference(views):
     return {k:np.stack(v) for k,v in zip(('geom','std','center','scale','known'),zip(*stats))}
 
 
-def fit(groups,y,lean=None):
+def fit(groups,y,lean=None,*,person_weights=None):
     """One weight per person, split over real views, true crops and masked examples."""
     if len(groups)!=len(y) or not np.isfinite(y).all() or len(y)<20:raise ValueError('Bad training cohort')
     model=reference([np.concatenate([a,b.reshape(-1,*SHAPE)]) for a,b in groups])
@@ -114,11 +114,16 @@ def fit(groups,y,lean=None):
     if len(set(ids))<20:raise ValueError('Insufficient training support')
     x=features(model,np.stack(xs))
     weight=np.array(weights)
-    if lean is not None:weight*=np.where(lean[ids],4.,1.)
+    if person_weights is not None:
+        w=np.asarray(person_weights,float)
+        if lean is not None or w.shape!=y.shape or not np.isfinite(w).all() or np.any(w<=0):
+            raise ValueError('Invalid person weights')
+        weight*=w[ids]
+    elif lean is not None:weight*=np.where(lean[ids],4.,1.)
     center=np.average(x,axis=0,weights=weight)
     mean=np.average(y[ids],weights=weight)
     a=(x-center)*np.sqrt(weight[:,None])
-    regularizer=(.018 if lean is None else .004)*len(set(ids))
+    regularizer=(.018 if lean is None and person_weights is None else .004)*len(set(ids))
     dual=solve(a @ a.T+regularizer*np.eye(len(a)),(y[ids]-mean)*np.sqrt(weight),assume_a='pos')
     beta=a.T @ dual
     model.update(beta=beta,bias=mean-center @ beta,bounds=np.array([min(y),max(y)]))

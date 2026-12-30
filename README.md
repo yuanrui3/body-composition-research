@@ -2,9 +2,15 @@
 
 **When do extra photos improve a body-fat estimate?** In a studio, holding the framing steady reduced apparent drift. Additional hip and thigh measurements reduced average underestimation in women, but the change in individual accuracy was uncertain. A model trained on studio outlines performed worse than a constant when transferred to walking silhouettes.
 
-This repository contains v6–v29 research code and aggregate evaluations, with fitted parameters for selected earlier models. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
+This repository contains v6–v33 research code and aggregate evaluations, with fitted parameters for selected earlier models. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
 
 [Scientific report](RESULTS.md) · [Model card](MODEL_CARD.md) · [Reproduction guide](REPRODUCE.md) · [Data sources and terms](SOURCES.md)
+
+## V30–v33 · Multi-image estimation and visual ratings
+
+On 93 adults, four-frame mean absolute error was **3.09 percentage points for v33**, 3.25 for v31, 3.29 for v32 and 3.41 for Gemini Neon High. Error fell substantially for the seven lean men compared with the two earlier local models. V33 still overestimated seven of the eight lean women. None of the nine primary comparisons passed multiplicity correction.
+
+[Calibration](v30/README.md) · [Appearance and shape](v31/README.md) · [Multi-image pooling](v32/README.md) · [V33 analysis](v33/README.md) · [All 26 comparisons](v33/TABLES.md)
 
 ## Does adding frames help?
 
@@ -110,6 +116,7 @@ sh test_v21.sh
 sh test_v26.sh
 sh test_v27.sh
 sh test_v29.sh
+sh test_v33.sh
 ~~~
 
 Use only consented images of a single adult. Keep images, measurements and output files private. Start with a quality check. The examples use placeholder filenames.
