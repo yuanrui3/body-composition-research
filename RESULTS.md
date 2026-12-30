@@ -147,3 +147,15 @@ Only 39 adults supplied a supported lower-outline view with failed portrait geom
 ## Studio data sources
 
 The studio analysis used the [recordings and target descriptions on Zenodo](https://doi.org/10.5281/zenodo.22195794) and the [physical fitness data on OSF](https://doi.org/10.17605/OSF.IO/EFD2M). The shape and coverage datasets are linked in their respective sections. All results here summarize groups.
+
+## Same-person consistency
+
+[V22](v22/README.md) learned a bounded residual correction on inner held-out predictions. It reduced error among women with low measured BIA, but raised error among other women. [V23](v23/README.md) found that selecting by a low measurement can generate apparent overestimation even in a simulation centered on the predictions. This limits conclusions about a particular person from membership in a measured subgroup.
+
+[V24](v24/README.md), [v25](v25/README.md) and [v26](v26/README.md) used five folds with all views from an adult held together. Of 106 adults, 100 had multiple complete frames and the four primary comparisons accepted the same 96. The 86 with four frames each supplied three partitions into disjoint pairs. We averaged the three absolute differences within each person before averaging over people.
+
+* V25 decreased mean pair disagreement from 1.50 to 1.04 points versus v24. Error for nine women with measured BIA below 20% increased from 2.10 to 2.57.
+* V26 used visibility checks and region dropout. The initial rule left only 28 of 389 abdominal features. After seeing this result, we tested a waist outline rule that retained 385. Its pair disagreement was 1.38 points, with a paired reduction versus v24 of 0.124 points and a descriptive 95% bootstrap interval of 0.019 to 0.235.
+* For that follow-up the lean-group error change versus v24 was +0.009 points, with a 95% interval of −0.158 to +0.173. Overall error rose by 0.123 points and error for the other 38 women rose by 0.269. Both mask variants missed the prespecified error tolerances.
+
+The bootstrap holds predictions fixed. Ten further partitions reuse these people. Estimating change across visits would require repeated visits and paired reference measurements. No social-media or competition photo provided a training target. Individual case results and fitted weights stay private.

@@ -1,0 +1,381 @@
+{
+  "offered": 106,
+  "fixed": 96,
+  "common": 96,
+  "four": 86,
+  "models": {
+    "v24": {
+      "accepted": 96,
+      "lost": 0,
+      "within": 1.43904,
+      "between": 4.90024,
+      "gap": 1.50428,
+      "early": 1.36495,
+      "complete_mae": 3.01358,
+      "common_mae": 2.88206,
+      "all": {
+        "n": 96,
+        "mae": 2.88206,
+        "bias": -0.21329,
+        "over": 46,
+        "below5": 80
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.64275,
+        "bias": -0.49958,
+        "over": 20,
+        "below5": 39
+      },
+      "lean": {
+        "n": 9,
+        "mae": 2.10196,
+        "bias": 2.0545,
+        "over": 8,
+        "below5": 8
+      },
+      "other": {
+        "n": 38,
+        "mae": 2.77083,
+        "bias": -1.10449,
+        "over": 12,
+        "below5": 31
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.1116,
+        "bias": 0.06132,
+        "over": 26,
+        "below5": 41
+      }
+    },
+    "v25": {
+      "accepted": 96,
+      "lost": 0,
+      "within": 0.99149,
+      "between": 4.71522,
+      "gap": 1.03861,
+      "early": 0.94821,
+      "complete_mae": 3.03911,
+      "common_mae": 2.9102,
+      "all": {
+        "n": 96,
+        "mae": 2.9102,
+        "bias": -0.26099,
+        "over": 44,
+        "below5": 85
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.76362,
+        "bias": -0.58103,
+        "over": 18,
+        "below5": 42
+      },
+      "lean": {
+        "n": 9,
+        "mae": 2.57336,
+        "bias": 2.21447,
+        "over": 7,
+        "below5": 8
+      },
+      "other": {
+        "n": 38,
+        "mae": 2.80868,
+        "bias": -1.24312,
+        "over": 11,
+        "below5": 34
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.0508,
+        "bias": 0.04598,
+        "over": 26,
+        "below5": 43
+      }
+    },
+    "v26": {
+      "accepted": 96,
+      "lost": 0,
+      "within": 1.32101,
+      "between": 4.85656,
+      "gap": 1.38036,
+      "early": 1.26379,
+      "complete_mae": 3.15285,
+      "common_mae": 3.00546,
+      "all": {
+        "n": 96,
+        "mae": 3.00546,
+        "bias": -0.27662,
+        "over": 48,
+        "below5": 77
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.86218,
+        "bias": -0.62337,
+        "over": 21,
+        "below5": 37
+      },
+      "lean": {
+        "n": 9,
+        "mae": 2.11056,
+        "bias": 2.11056,
+        "over": 9,
+        "below5": 8
+      },
+      "other": {
+        "n": 38,
+        "mae": 3.04019,
+        "bias": -1.27088,
+        "over": 12,
+        "below5": 29
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.14289,
+        "bias": 0.05598,
+        "over": 27,
+        "below5": 40
+      }
+    },
+    "no_dropout": {
+      "accepted": 96,
+      "lost": 0,
+      "within": 1.28732,
+      "between": 4.82463,
+      "gap": 1.34224,
+      "early": 1.24754,
+      "complete_mae": 3.16275,
+      "common_mae": 3.01641,
+      "all": {
+        "n": 96,
+        "mae": 3.01641,
+        "bias": -0.30036,
+        "over": 48,
+        "below5": 77
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.87158,
+        "bias": -0.65712,
+        "over": 21,
+        "below5": 37
+      },
+      "lean": {
+        "n": 9,
+        "mae": 2.11475,
+        "bias": 2.11475,
+        "over": 9,
+        "below5": 8
+      },
+      "other": {
+        "n": 38,
+        "mae": 3.05082,
+        "bias": -1.31362,
+        "over": 12,
+        "below5": 29
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.15533,
+        "bias": 0.04184,
+        "over": 27,
+        "below5": 40
+      }
+    }
+  },
+  "checks": {
+    "coverage": true,
+    "sd": true,
+    "gap": true,
+    "spread": true,
+    "lean": false,
+    "overall": false,
+    "other": false
+  },
+  "vs": {
+    "v24": {
+      "lean": {
+        "delta": 0.0086,
+        "ci95": [
+          -0.15781,
+          0.17294
+        ],
+        "helped": 4
+      },
+      "gap": {
+        "delta": -0.12392,
+        "ci95": [
+          -0.23499,
+          -0.01923
+        ],
+        "helped": 46
+      },
+      "within": {
+        "delta": -0.11803,
+        "ci95": [
+          -0.19932,
+          -0.04516
+        ],
+        "helped": 59
+      },
+      "overall": {
+        "delta": 0.12339,
+        "ci95": [
+          0.04452,
+          0.19713
+        ],
+        "helped": 36
+      }
+    },
+    "v25": {
+      "lean": {
+        "delta": -0.4628,
+        "ci95": [
+          -0.92184,
+          -0.05062
+        ],
+        "helped": 7
+      },
+      "gap": {
+        "delta": 0.34175,
+        "ci95": [
+          0.22394,
+          0.46111
+        ],
+        "helped": 20
+      },
+      "within": {
+        "delta": 0.32953,
+        "ci95": [
+          0.24384,
+          0.41824
+        ],
+        "helped": 19
+      },
+      "overall": {
+        "delta": 0.09526,
+        "ci95": [
+          -0.04744,
+          0.23909
+        ],
+        "helped": 45
+      }
+    }
+  },
+  "visibility": {
+    "frames": 389,
+    "retained": {
+      "torso": 389,
+      "shoulders": 368,
+      "arms": 389,
+      "abdomen": 385,
+      "hips": 313,
+      "thighs": 354
+    },
+    "all_sampled_frames": 395,
+    "flags": {
+      "equipment": 54,
+      "limb": 85,
+      "draped_clothing": 1
+    }
+  },
+  "repeats": {
+    "columns": [
+      "within",
+      "between",
+      "gap",
+      "early",
+      "lost",
+      "all",
+      "women",
+      "lean",
+      "other"
+    ],
+    "names": [
+      "v24",
+      "v25",
+      "v26",
+      "no_dropout"
+    ],
+    "means": [
+      [
+        1.46159,
+        5.08538,
+        1.5516,
+        1.39536,
+        0.0,
+        2.78559,
+        2.59378,
+        2.12587,
+        2.70211
+      ],
+      [
+        1.01869,
+        4.90228,
+        1.06458,
+        0.9862,
+        0.0,
+        2.82849,
+        2.66889,
+        2.62505,
+        2.67763
+      ],
+      [
+        1.31382,
+        4.97,
+        1.38565,
+        1.21919,
+        0.0,
+        2.86097,
+        2.74001,
+        2.10967,
+        2.88634
+      ],
+      [
+        1.27374,
+        4.95468,
+        1.33909,
+        1.19192,
+        0.0,
+        2.86404,
+        2.74364,
+        2.13296,
+        2.88534
+      ]
+    ],
+    "lower_vs_v24": [
+      10,
+      10,
+      10,
+      10,
+      0,
+      0,
+      0,
+      7,
+      0
+    ],
+    "lower_vs_v25": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      10,
+      0
+    ],
+    "count": 10,
+    "passed": {
+      "coverage": 10,
+      "sd": 10,
+      "gap": 10,
+      "spread": 10,
+      "lean": 7,
+      "overall": 8,
+      "other": 1
+    }
+  }
+}

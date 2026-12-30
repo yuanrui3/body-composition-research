@@ -1,0 +1,439 @@
+{
+  "offered": 106,
+  "complete": 100,
+  "fixed": 96,
+  "models": {
+    "v21": {
+      "accepted": 96,
+      "lost": 0,
+      "all_complete": {
+        "n": 100,
+        "mae": 2.9613,
+        "bias": -0.20289,
+        "over": 48,
+        "below5": 82
+      },
+      "within_sd": 1.49348,
+      "between_sd": 5.04696,
+      "lighting_drift": 2.40728,
+      "all": {
+        "n": 96,
+        "mae": 2.83254,
+        "bias": -0.14572,
+        "over": 46,
+        "below5": 81
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.53308,
+        "bias": -0.06263,
+        "over": 22,
+        "below5": 41
+      },
+      "lean_women": {
+        "n": 9,
+        "mae": 2.60127,
+        "bias": 2.60127,
+        "over": 9,
+        "below5": 8
+      },
+      "other_women": {
+        "n": 38,
+        "mae": 2.51693,
+        "bias": -0.69355,
+        "over": 13,
+        "below5": 33
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.11979,
+        "bias": -0.22542,
+        "over": 24,
+        "below5": 40
+      }
+    },
+    "v22": {
+      "accepted": 96,
+      "lost": 0,
+      "all_complete": {
+        "n": 100,
+        "mae": 3.02318,
+        "bias": -0.27932,
+        "over": 47,
+        "below5": 82
+      },
+      "within_sd": 1.64912,
+      "between_sd": 4.91968,
+      "lighting_drift": 2.87565,
+      "all": {
+        "n": 96,
+        "mae": 2.89147,
+        "bias": -0.21661,
+        "over": 45,
+        "below5": 80
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.64583,
+        "bias": -0.49621,
+        "over": 19,
+        "below5": 39
+      },
+      "lean_women": {
+        "n": 9,
+        "mae": 2.08107,
+        "bias": 2.02441,
+        "over": 8,
+        "below5": 8
+      },
+      "other_women": {
+        "n": 38,
+        "mae": 2.77958,
+        "bias": -1.0932,
+        "over": 11,
+        "below5": 31
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.12709,
+        "bias": 0.05159,
+        "over": 26,
+        "below5": 41
+      }
+    },
+    "penalty_only": {
+      "accepted": 96,
+      "lost": 0,
+      "all_complete": {
+        "n": 100,
+        "mae": 2.97558,
+        "bias": -0.22989,
+        "over": 46,
+        "below5": 84
+      },
+      "within_sd": 1.17113,
+      "between_sd": 4.94399,
+      "lighting_drift": 1.8506,
+      "all": {
+        "n": 96,
+        "mae": 2.8504,
+        "bias": -0.17979,
+        "over": 44,
+        "below5": 83
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.60464,
+        "bias": -0.12177,
+        "over": 21,
+        "below5": 41
+      },
+      "lean_women": {
+        "n": 9,
+        "mae": 2.7448,
+        "bias": 2.7448,
+        "over": 9,
+        "below5": 8
+      },
+      "other_women": {
+        "n": 38,
+        "mae": 2.57144,
+        "bias": -0.80069,
+        "over": 12,
+        "below5": 33
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.08612,
+        "bias": -0.23544,
+        "over": 23,
+        "below5": 42
+      }
+    },
+    "v24": {
+      "accepted": 96,
+      "lost": 0,
+      "all_complete": {
+        "n": 100,
+        "mae": 3.01358,
+        "bias": -0.26109,
+        "over": 48,
+        "below5": 81
+      },
+      "within_sd": 1.43904,
+      "between_sd": 4.90024,
+      "lighting_drift": 2.63813,
+      "all": {
+        "n": 96,
+        "mae": 2.88206,
+        "bias": -0.21329,
+        "over": 46,
+        "below5": 80,
+        "vs_v21": {
+          "delta": 0.04952,
+          "ci95": [
+            -0.06197,
+            0.16336
+          ],
+          "helped": 47
+        },
+        "vs_v22": {
+          "delta": -0.00941,
+          "ci95": [
+            -0.06377,
+            0.04417
+          ],
+          "helped": 49
+        }
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.64275,
+        "bias": -0.49958,
+        "over": 20,
+        "below5": 39,
+        "vs_v21": {
+          "delta": 0.10967,
+          "ci95": [
+            -0.07258,
+            0.28961
+          ],
+          "helped": 23
+        },
+        "vs_v22": {
+          "delta": -0.00307,
+          "ci95": [
+            -0.089,
+            0.07955
+          ],
+          "helped": 25
+        }
+      },
+      "lean_women": {
+        "n": 9,
+        "mae": 2.10196,
+        "bias": 2.0545,
+        "over": 8,
+        "below5": 8,
+        "vs_v21": {
+          "delta": -0.49931,
+          "ci95": [
+            -0.76571,
+            -0.23202
+          ],
+          "helped": 7
+        },
+        "vs_v22": {
+          "delta": 0.02089,
+          "ci95": [
+            -0.1558,
+            0.22759
+          ],
+          "helped": 5
+        }
+      },
+      "other_women": {
+        "n": 38,
+        "mae": 2.77083,
+        "bias": -1.10449,
+        "over": 12,
+        "below5": 31,
+        "vs_v21": {
+          "delta": 0.2539,
+          "ci95": [
+            0.06876,
+            0.44138
+          ],
+          "helped": 16
+        },
+        "vs_v22": {
+          "delta": -0.00875,
+          "ci95": [
+            -0.10192,
+            0.08539
+          ],
+          "helped": 20
+        }
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.1116,
+        "bias": 0.06132,
+        "over": 26,
+        "below5": 41,
+        "vs_v21": {
+          "delta": -0.00818,
+          "ci95": [
+            -0.13288,
+            0.125
+          ],
+          "helped": 24
+        },
+        "vs_v22": {
+          "delta": -0.01549,
+          "ci95": [
+            -0.08161,
+            0.0575
+          ],
+          "helped": 24
+        }
+      }
+    },
+    "v23": {
+      "accepted": 96,
+      "lost": 0,
+      "all_complete": {
+        "n": 100,
+        "mae": 3.01749,
+        "bias": -0.20553,
+        "over": 48,
+        "below5": 82
+      },
+      "within_sd": 0.91656,
+      "between_sd": 4.53164,
+      "lighting_drift": 1.91637,
+      "all": {
+        "n": 96,
+        "mae": 2.91333,
+        "bias": -0.15391,
+        "over": 46,
+        "below5": 81
+      },
+      "women": {
+        "n": 47,
+        "mae": 2.73872,
+        "bias": -0.38129,
+        "over": 21,
+        "below5": 39
+      },
+      "lean_women": {
+        "n": 9,
+        "mae": 2.91727,
+        "bias": 2.91727,
+        "over": 9,
+        "below5": 7
+      },
+      "other_women": {
+        "n": 38,
+        "mae": 2.69644,
+        "bias": -1.16252,
+        "over": 12,
+        "below5": 32
+      },
+      "men": {
+        "n": 49,
+        "mae": 3.08081,
+        "bias": 0.06418,
+        "over": 25,
+        "below5": 42
+      }
+    }
+  },
+  "checks": {
+    "coverage": true,
+    "stability": true,
+    "spread": true,
+    "all": true,
+    "lean_women": true,
+    "other_women": true,
+    "other_women_vs_v21": false
+  },
+  "repeated": {
+    "splits": 10,
+    "names": [
+      "v21",
+      "v22",
+      "penalty_only",
+      "v24",
+      "v23"
+    ],
+    "columns": [
+      "mae_all",
+      "mae_women",
+      "mae_lean",
+      "mae_other_women",
+      "mae_men",
+      "within_sd",
+      "between_sd",
+      "lighting_drift",
+      "lost"
+    ],
+    "average": [
+      [
+        2.725,
+        2.44807,
+        2.43396,
+        2.45009,
+        2.99728,
+        1.54836,
+        5.23739,
+        2.42101,
+        0.0
+      ],
+      [
+        2.78822,
+        2.58175,
+        2.01477,
+        2.71347,
+        2.99089,
+        1.69311,
+        5.10257,
+        2.94178,
+        0.0
+      ],
+      [
+        2.73742,
+        2.47102,
+        2.53421,
+        2.45493,
+        2.99955,
+        1.20609,
+        5.11028,
+        1.85532,
+        0.0
+      ],
+      [
+        2.78559,
+        2.59378,
+        2.12587,
+        2.70211,
+        2.97406,
+        1.46159,
+        5.08538,
+        2.63742,
+        0.0
+      ],
+      [
+        2.82522,
+        2.55079,
+        2.85767,
+        2.47746,
+        3.0954,
+        0.94167,
+        4.71015,
+        1.83482,
+        0.0
+      ]
+    ],
+    "lower_than_v22": [
+      5,
+      4,
+      1,
+      7,
+      9,
+      10,
+      9,
+      10,
+      0
+    ],
+    "check_counts": {
+      "coverage": 10,
+      "stability": 10,
+      "spread": 10,
+      "all": 10,
+      "lean_women": 4,
+      "other_women": 10,
+      "other_women_vs_v21": 0
+    }
+  }
+}

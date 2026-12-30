@@ -1,0 +1,604 @@
+{
+  "offered": 106,
+  "coverage": [
+    96,
+    96,
+    96,
+    95
+  ],
+  "paired": {
+    "all": {
+      "coverage": [
+        96,
+        96
+      ],
+      "lowered": 52,
+      "v21": {
+        "n": 96,
+        "mae": 2.83254,
+        "bias": -0.14572,
+        "over": 46,
+        "below5": 81
+      },
+      "v22": {
+        "n": 96,
+        "mae": 2.89147,
+        "bias": -0.21661,
+        "over": 45,
+        "below5": 80
+      },
+      "unweighted": {
+        "n": 96,
+        "mae": 2.85621,
+        "bias": 0.06143,
+        "over": 48,
+        "below5": 80
+      },
+      "subtract2": {
+        "n": 95,
+        "mae": 3.39537,
+        "bias": -2.15675,
+        "over": 25,
+        "below5": 76
+      },
+      "mae_change": {
+        "delta": 0.05893,
+        "ci95": [
+          -0.04481,
+          0.16289
+        ],
+        "helped": 45
+      },
+      "bias_change": {
+        "delta": -0.07088,
+        "ci95": [
+          -0.18159,
+          0.04117
+        ],
+        "helped": 52
+      }
+    },
+    "women": {
+      "coverage": [
+        47,
+        47
+      ],
+      "lowered": 40,
+      "v21": {
+        "n": 47,
+        "mae": 2.53308,
+        "bias": -0.06263,
+        "over": 22,
+        "below5": 41
+      },
+      "v22": {
+        "n": 47,
+        "mae": 2.64583,
+        "bias": -0.49621,
+        "over": 19,
+        "below5": 39
+      },
+      "unweighted": {
+        "n": 47,
+        "mae": 2.5707,
+        "bias": 0.01023,
+        "over": 22,
+        "below5": 40
+      },
+      "subtract2": {
+        "n": 47,
+        "mae": 3.18722,
+        "bias": -2.06263,
+        "over": 11,
+        "below5": 39
+      },
+      "mae_change": {
+        "delta": 0.11274,
+        "ci95": [
+          -0.04933,
+          0.28243
+        ],
+        "helped": 21
+      },
+      "bias_change": {
+        "delta": -0.43358,
+        "ci95": [
+          -0.56634,
+          -0.30585
+        ],
+        "helped": 40
+      }
+    },
+    "lean_women": {
+      "coverage": [
+        9,
+        9
+      ],
+      "lowered": 9,
+      "v21": {
+        "n": 9,
+        "mae": 2.60127,
+        "bias": 2.60127,
+        "over": 9,
+        "below5": 8
+      },
+      "v22": {
+        "n": 9,
+        "mae": 2.08107,
+        "bias": 2.02441,
+        "over": 8,
+        "below5": 8
+      },
+      "unweighted": {
+        "n": 9,
+        "mae": 2.65872,
+        "bias": 2.65358,
+        "over": 8,
+        "below5": 8
+      },
+      "subtract2": {
+        "n": 9,
+        "mae": 1.71533,
+        "bias": 0.60127,
+        "over": 4,
+        "below5": 8
+      },
+      "mae_change": {
+        "delta": -0.5202,
+        "ci95": [
+          -0.70178,
+          -0.32402
+        ],
+        "helped": 8
+      },
+      "bias_change": {
+        "delta": -0.57687,
+        "ci95": [
+          -0.72075,
+          -0.43646
+        ],
+        "helped": 9
+      }
+    },
+    "other_women": {
+      "coverage": [
+        38,
+        38
+      ],
+      "lowered": 31,
+      "v21": {
+        "n": 38,
+        "mae": 2.51693,
+        "bias": -0.69355,
+        "over": 13,
+        "below5": 33
+      },
+      "v22": {
+        "n": 38,
+        "mae": 2.77958,
+        "bias": -1.0932,
+        "over": 11,
+        "below5": 31
+      },
+      "unweighted": {
+        "n": 38,
+        "mae": 2.54985,
+        "bias": -0.61583,
+        "over": 14,
+        "below5": 32
+      },
+      "subtract2": {
+        "n": 38,
+        "mae": 3.53582,
+        "bias": -2.69355,
+        "over": 7,
+        "below5": 31
+      },
+      "mae_change": {
+        "delta": 0.26265,
+        "ci95": [
+          0.09611,
+          0.43481
+        ],
+        "helped": 13
+      },
+      "bias_change": {
+        "delta": -0.39964,
+        "ci95": [
+          -0.55517,
+          -0.23916
+        ],
+        "helped": 31
+      }
+    },
+    "men": {
+      "coverage": [
+        49,
+        49
+      ],
+      "lowered": 12,
+      "v21": {
+        "n": 49,
+        "mae": 3.11979,
+        "bias": -0.22542,
+        "over": 24,
+        "below5": 40
+      },
+      "v22": {
+        "n": 49,
+        "mae": 3.12709,
+        "bias": 0.05159,
+        "over": 26,
+        "below5": 41
+      },
+      "unweighted": {
+        "n": 49,
+        "mae": 3.13008,
+        "bias": 0.11054,
+        "over": 26,
+        "below5": 40
+      },
+      "subtract2": {
+        "n": 48,
+        "mae": 3.59918,
+        "bias": -2.24891,
+        "over": 14,
+        "below5": 37
+      },
+      "mae_change": {
+        "delta": 0.00731,
+        "ci95": [
+          -0.11171,
+          0.12702
+        ],
+        "helped": 24
+      },
+      "bias_change": {
+        "delta": 0.27701,
+        "ci95": [
+          0.18096,
+          0.37691
+        ],
+        "helped": 12
+      }
+    }
+  },
+  "before_gates": {
+    "all": {
+      "coverage": [
+        100,
+        100
+      ],
+      "lowered": 55,
+      "v21": {
+        "n": 100,
+        "mae": 2.9613,
+        "bias": -0.20289,
+        "over": 48,
+        "below5": 82
+      },
+      "v22": {
+        "n": 100,
+        "mae": 3.02318,
+        "bias": -0.27932,
+        "over": 47,
+        "below5": 82
+      },
+      "unweighted": {
+        "n": 100,
+        "mae": 2.98625,
+        "bias": 0.00471,
+        "over": 50,
+        "below5": 81
+      },
+      "subtract2": {
+        "n": 100,
+        "mae": 3.47863,
+        "bias": -2.20289,
+        "over": 27,
+        "below5": 79
+      },
+      "mae_change": {
+        "delta": 0.06188,
+        "ci95": [
+          -0.03816,
+          0.16218
+        ],
+        "helped": 46
+      },
+      "bias_change": {
+        "delta": -0.07643,
+        "ci95": [
+          -0.18127,
+          0.03061
+        ],
+        "helped": 55
+      }
+    },
+    "women": {
+      "coverage": [
+        51,
+        51
+      ],
+      "lowered": 43,
+      "v21": {
+        "n": 51,
+        "mae": 2.80902,
+        "bias": -0.18124,
+        "over": 24,
+        "below5": 42
+      },
+      "v22": {
+        "n": 51,
+        "mae": 2.92333,
+        "bias": -0.59726,
+        "over": 21,
+        "below5": 41
+      },
+      "unweighted": {
+        "n": 51,
+        "mae": 2.84805,
+        "bias": -0.09696,
+        "over": 24,
+        "below5": 41
+      },
+      "subtract2": {
+        "n": 51,
+        "mae": 3.41185,
+        "bias": -2.18124,
+        "over": 13,
+        "below5": 41
+      },
+      "mae_change": {
+        "delta": 0.11431,
+        "ci95": [
+          -0.04141,
+          0.27863
+        ],
+        "helped": 22
+      },
+      "bias_change": {
+        "delta": -0.41601,
+        "ci95": [
+          -0.54144,
+          -0.28565
+        ],
+        "helped": 43
+      }
+    },
+    "lean_women": {
+      "coverage": [
+        10,
+        10
+      ],
+      "lowered": 10,
+      "v21": {
+        "n": 10,
+        "mae": 2.91031,
+        "bias": 2.91031,
+        "over": 10,
+        "below5": 8
+      },
+      "v22": {
+        "n": 10,
+        "mae": 2.36886,
+        "bias": 2.31786,
+        "over": 9,
+        "below5": 9
+      },
+      "unweighted": {
+        "n": 10,
+        "mae": 2.93872,
+        "bias": 2.93409,
+        "over": 9,
+        "below5": 8
+      },
+      "subtract2": {
+        "n": 10,
+        "mae": 1.91296,
+        "bias": 0.91031,
+        "over": 5,
+        "below5": 9
+      },
+      "mae_change": {
+        "delta": -0.54144,
+        "ci95": [
+          -0.70395,
+          -0.35258
+        ],
+        "helped": 9
+      },
+      "bias_change": {
+        "delta": -0.59244,
+        "ci95": [
+          -0.7209,
+          -0.45934
+        ],
+        "helped": 10
+      }
+    },
+    "other_women": {
+      "coverage": [
+        41,
+        41
+      ],
+      "lowered": 33,
+      "v21": {
+        "n": 41,
+        "mae": 2.78432,
+        "bias": -0.93528,
+        "over": 14,
+        "below5": 34
+      },
+      "v22": {
+        "n": 41,
+        "mae": 3.05857,
+        "bias": -1.30826,
+        "over": 12,
+        "below5": 32
+      },
+      "unweighted": {
+        "n": 41,
+        "mae": 2.82594,
+        "bias": -0.83624,
+        "over": 15,
+        "below5": 33
+      },
+      "subtract2": {
+        "n": 41,
+        "mae": 3.77744,
+        "bias": -2.93528,
+        "over": 8,
+        "below5": 32
+      },
+      "mae_change": {
+        "delta": 0.27425,
+        "ci95": [
+          0.12088,
+          0.43595
+        ],
+        "helped": 13
+      },
+      "bias_change": {
+        "delta": -0.37298,
+        "ci95": [
+          -0.52011,
+          -0.21867
+        ],
+        "helped": 33
+      }
+    },
+    "men": {
+      "coverage": [
+        49,
+        49
+      ],
+      "lowered": 12,
+      "v21": {
+        "n": 49,
+        "mae": 3.11979,
+        "bias": -0.22542,
+        "over": 24,
+        "below5": 40
+      },
+      "v22": {
+        "n": 49,
+        "mae": 3.12709,
+        "bias": 0.05159,
+        "over": 26,
+        "below5": 41
+      },
+      "unweighted": {
+        "n": 49,
+        "mae": 3.13008,
+        "bias": 0.11054,
+        "over": 26,
+        "below5": 40
+      },
+      "subtract2": {
+        "n": 49,
+        "mae": 3.54813,
+        "bias": -2.22542,
+        "over": 14,
+        "below5": 38
+      },
+      "mae_change": {
+        "delta": 0.00731,
+        "ci95": [
+          -0.11171,
+          0.12702
+        ],
+        "helped": 24
+      },
+      "bias_change": {
+        "delta": 0.27701,
+        "ci95": [
+          0.18096,
+          0.37691
+        ],
+        "helped": 12
+      }
+    }
+  },
+  "shift": [
+    2.40728,
+    2.87565
+  ],
+  "repeated": {
+    "all": {
+      "count": 10,
+      "mae": [
+        2.725,
+        2.78822
+      ],
+      "bias": [
+        -0.16425,
+        -0.30654
+      ],
+      "min_common": 96,
+      "max_common": 99,
+      "lower_mae": 2,
+      "lower_abs_bias": 1
+    },
+    "women": {
+      "count": 10,
+      "mae": [
+        2.44807,
+        2.58175
+      ],
+      "bias": [
+        -0.15917,
+        -0.66696
+      ],
+      "min_common": 47,
+      "max_common": 50,
+      "lower_mae": 1,
+      "lower_abs_bias": 0
+    },
+    "lean_women": {
+      "count": 10,
+      "mae": [
+        2.43396,
+        2.01477
+      ],
+      "bias": [
+        2.24133,
+        1.56313
+      ],
+      "min_common": 9,
+      "max_common": 10,
+      "lower_mae": 10,
+      "lower_abs_bias": 10
+    },
+    "other_women": {
+      "count": 10,
+      "mae": [
+        2.45009,
+        2.71347
+      ],
+      "bias": [
+        -0.72653,
+        -1.19378
+      ],
+      "min_common": 38,
+      "max_common": 40,
+      "lower_mae": 0,
+      "lower_abs_bias": 0
+    },
+    "men": {
+      "count": 10,
+      "mae": [
+        2.99728,
+        2.99089
+      ],
+      "bias": [
+        -0.16963,
+        0.048
+      ],
+      "min_common": 49,
+      "max_common": 49,
+      "lower_mae": 5,
+      "lower_abs_bias": 7
+    }
+  }
+}

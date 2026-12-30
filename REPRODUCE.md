@@ -134,3 +134,26 @@ python -B v21/study21.py rerun_v21/cpu.npz rerun_v21/cpu
 ~~~
 
 After authorized local fitting, `python -B v21/predict21.py --same-session first.jpg second.jpg` compares two models on distinct photographs of one consenting adult at one visit. The same-session flag records a user assertion. Software cannot establish consent or identity from pixels. Treat the result as an unvalidated research output.
+
+## V22 through v26
+
+Run `sh test_v26.sh` with the same BODY_PYTHON used above. These synthetic tests and report checks need no private files, network, parser or training checkpoints.
+
+For an authorized refit, first complete the v21 CPU workflow above. Preserve the same studio input and participant order. Keep the environment variables from those steps. For v26, set BODY_PARSE_PYTHON to a second local interpreter with NumPy, Torch and Transformers. Set BODY_PARSE_CACHE to the snapshots directory for the [SegFormer clothing parser](https://huggingface.co/mattmdjaga/segformer_b2_clothes), with one snapshot containing config.json and model.safetensors. Parsing runs offline. The original comparison used Torch 2.5 and Transformers 4.35. The original archive and earlier embeddings must match. Replay writes private maps under rerun_v26.
+
+~~~sh
+umask 077
+export BODY_SOURCE="$STUDIO" BODY_PARSE_PYTHON BODY_PARSE_CACHE
+export VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B v22/study22.py
+python -B v23/study23.py
+python -B v24/study24.py
+python -B v25/study25.py
+python -B v25/without_thighs.py
+python -B v26/replay26.py
+python -B v26/study26.py
+python -B v26/study26.py --outline
+python -B v26/shared26.py
+~~~
+
+New fits and reports go into ignored rerun directories. Published JSON summaries are rounded and omit selected small prediction-defined subgroups. The second v26 fit tests a rule proposed after the first analysis. The shared-region check is exploratory. Private field replays and the local browser integration are outside this research release.

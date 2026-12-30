@@ -2,11 +2,24 @@
 
 **When do extra photos improve a body-fat estimate?** In a studio, holding the framing steady reduced apparent drift. Additional hip and thigh measurements reduced average underestimation in women, but the change in individual accuracy was uncertain. A model trained on studio outlines performed worse than a constant when transferred to walking silhouettes.
 
-This repository contains v6–v21 research code and aggregate evaluations, with fitted parameters for selected earlier models. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
+This repository contains v6–v26 research code and aggregate evaluations, with fitted parameters for selected earlier models. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
 
 [Scientific report](RESULTS.md) · [Model card](MODEL_CARD.md) · [Reproduction guide](REPRODUCE.md) · [Data sources and terms](SOURCES.md)
 
-## New studies
+## Repeatability and error through v26
+
+**Steadier estimates sometimes came at the cost of accuracy.** In the same studio recording, the v26 waist outline variant reduced disagreement between two pairs of frames by 8% relative to v24. On nine women with measured BIA below 20%, mean absolute error changed by +0.009 percentage points. The paired interval includes both improvement and harm. Overall error increased.
+
+| Study | Pair disagreement, 86 adults | Overall MAE, 96 adults | Lean women MAE, 9 adults |
+|---|---:|---:|---:|
+| [v24 · Weaker consistency penalty](v24/README.md) | 1.50 | 2.88 | 2.10 |
+| [v25 · Adjustment after calibration](v25/README.md) | 1.04 | 2.91 | 2.57 |
+| [v26 · Region masks](v26/README.md) | 1.45 | 2.99 | 2.26 |
+| [v26 · Waist outline follow-up](v26/outline_results.json) | 1.38 | 3.01 | 2.11 |
+
+All figures are percentage points. [V22](v22/README.md) tested a correction for lean-group overestimation. [V23](v23/README.md) explored how selecting a group by its measurement affects observed bias. [Study details](RESULTS.md#same-person-consistency) · [Run the checks](REPRODUCE.md#v22-through-v26)
+
+## Regional inputs and transfer
 
 **V21 was more stable under simulated lighting and framing changes. Real-world coverage remained poor.** Of 299 nonstudio photos, 80 passed repeated geometry checks. Neither v20 nor v21 accepted any under the upper-body model's appearance check. The field test used no body-fat labels. [Read the transfer study](v21/README.md).
 
@@ -64,7 +77,7 @@ The paired 95% interval for the difference in session error, v7 minus v6, was **
 
 ## Quick start
 
-Use Python 3.12 and a dedicated environment. The CPU detector rebuild uses the installed MediaPipe wheel. FFmpeg and ffprobe are needed for videos and the full v6 tests. After installing dependencies, inference runs offline. The quick start and tests need no training data. The v15–v21 studies provide code and aggregate results. Their weights and private inputs are excluded.
+Use Python 3.12 and a dedicated environment. The CPU detector rebuild uses the installed MediaPipe wheel. FFmpeg and ffprobe are needed for videos and the full v6 tests. After installing dependencies, inference runs offline. The quick start and tests need no training data. The v15–v26 studies provide code and aggregate results. Their weights and private inputs are excluded.
 
 ~~~sh
 python3.12 -m venv .venv
@@ -82,6 +95,7 @@ sh test_v12.sh
 sh test_v13.sh
 sh test_v14.sh
 sh test_v21.sh
+sh test_v26.sh
 ~~~
 
 Use only consented images of a single adult. Keep images, measurements and output files private. Start with a quality check. The examples use placeholder filenames.

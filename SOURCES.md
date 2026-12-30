@@ -29,3 +29,7 @@ The competition sensitivity check used six published illustrations in the top ro
 The [MediaPipe pose models](https://github.com/google-ai-edge/mediapipe/tree/v0.10.21/mediapipe/modules) come from the installed wheel. The local converter rebuilds a detector using the [ONNX format](https://github.com/onnx/onnx/blob/v1.15.0/onnx/onnx.proto). The repository omits the original model files and the converted binary. The dependencies, source datasets and any third-party models retain their own terms. References to their licenses apply only to the identified materials. This release grants no blanket license to the code or fitted parameters.
 
 Cite the version of this repository used in your analysis, together with the original studies for the datasets you use. Credit to the data providers implies no endorsement of the fitted models.
+
+### Regional visibility in v26
+
+The offline clothing parser uses the [SegFormer B2 clothing checkpoint](https://huggingface.co/mattmdjaga/segformer_b2_clothes). Its labels contribute to visibility checks alongside geometry and edge heuristics. We have no annotated accuracy evaluation for exercise equipment or clothing occlusions. The checkpoint and all derived masks are excluded. Use authorized local copies under the provider's terms.
