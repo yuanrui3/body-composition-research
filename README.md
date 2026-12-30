@@ -2,9 +2,15 @@
 
 **When do extra photos improve a body-fat estimate?** In a studio, holding the framing steady reduced apparent drift. Additional hip and thigh measurements reduced average underestimation in women, but the change in individual accuracy was uncertain. A model trained on studio outlines performed worse than a constant when transferred to walking silhouettes.
 
-This repository contains v6–v27 research code and aggregate evaluations, with fitted parameters for selected earlier models. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
+This repository contains v6–v29 research code and aggregate evaluations, with fitted parameters for selected earlier models. The main image target is a Tanita MC-980 bioelectrical impedance analysis (BIA) reading. The experiments use controlled recordings and separate datasets for transfer and sensitivity checks. No paired everyday-photo or longitudinal DXA validation is available.
 
 [Scientific report](RESULTS.md) · [Model card](MODEL_CARD.md) · [Reproduction guide](REPRODUCE.md) · [Data sources and terms](SOURCES.md)
+
+## Does adding frames help?
+
+With four preselected frames from each of 93 adults, [v28](v28/README.md) reduced mean absolute error from **3.41 to 3.30 percentage points** compared with a single frame, averaging over every subset of each size. Gains beyond four frames were small and uncertain.
+
+[V29](v29/README.md) tried selecting different views and pausing when estimates settled. On 106 adults it retained **500 of 937** previously contributing observations, but still checked 926 of 952 eligible inputs. Mean absolute error changed from 3.509 to 3.525 points. The longest eligible sequence had 18 frames. [Paired results](RESULTS.md#adaptive-sampling) · [Reproduce](REPRODUCE.md#v28-and-v29)
 
 ## V27 · Partial views and coverage
 
@@ -83,7 +89,7 @@ The paired 95% interval for the difference in session error, v7 minus v6, was **
 
 ## Quick start
 
-Use Python 3.12 and a dedicated environment. The CPU detector rebuild uses the installed MediaPipe wheel. FFmpeg and ffprobe are needed for videos and the full v6 tests. After installing dependencies, inference runs offline. The quick start and tests need no training data. The v15–v27 studies provide code and aggregate results. Their weights and private inputs are excluded.
+Use Python 3.12 and a dedicated environment. The CPU detector rebuild uses the installed MediaPipe wheel. FFmpeg and ffprobe are needed for videos and the full v6 tests. After installing dependencies, inference runs offline. The quick start and tests need no training data. The v15–v29 studies provide code and aggregate results. Their weights and private inputs are excluded.
 
 ~~~sh
 python3.12 -m venv .venv
@@ -103,6 +109,7 @@ sh test_v14.sh
 sh test_v21.sh
 sh test_v26.sh
 sh test_v27.sh
+sh test_v29.sh
 ~~~
 
 Use only consented images of a single adult. Keep images, measurements and output files private. Start with a quality check. The examples use placeholder filenames.

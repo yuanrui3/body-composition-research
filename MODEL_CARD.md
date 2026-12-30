@@ -1,4 +1,4 @@
-# Model card · v6–v27
+# Model card · v6–v29
 
 ## Purpose and boundaries
 
@@ -27,6 +27,12 @@ These commands report geometry by default. Numerical output requires explicit co
 
 The [walking transfer test](v11/walk/README.md) uses newly fitted side-silhouette regressions. Its deliberately extrapolated results expose failure outside the training range. The [measurement simulation](v11/noise/README.md) propagates shape measurement errors through anthropometric regressions. Neither study establishes the accuracy of the RGB photo models.
 
+## V28 and v29
+
+[V28](v28/README.md) combines two renderings of a single frame, then pools regional observations across views and sources. Its limited upper-body tier only supports an experimental range. The correction uses the prediction and local silhouette geometry. Group labels affect training and evaluation only.
+
+[V29](v29/README.md) selects views online and can pause sampling. A stable estimate can still be wrong. The operator must verify the same consenting adult and visit across all inputs. The model has no identity tracking. The 64-input safety limit was tested with synthetic data. The measured cohort supplied at most 18 eligible frames per person. Neither model establishes longitudinal accuracy or validity outside the studio.
+
 ## V27 regional model
 
 [V27](v27/README.md) processes one or more distinct views of a consenting adult at one visit. The operator must establish consent and group the views. The model uses local landmarks and foreground features, and can pool different regions across views. Occlusion, clothing, camera angle and framing can still distort the result. The studio timestamps had already passed portrait screening. The nonstudio evaluation only checked inputs.
@@ -41,7 +47,7 @@ The [calibration and repeatability studies](RESULTS.md#same-person-consistency) 
 * [v15](v15/README.md) pools partially visible torso widths. Its rotation study uses synthetic projections. [v16](v16/README.md) tested forearm appearance on selected stills without direct muscle-definition or visible-vein ratings.
 * [v17](v17/README.md) uses BodyM silhouette pretraining. [v18](v18/README.md) uses a frozen ResNet feature extractor. [v19](v19/README.md) checks how consistently the pose can be recovered under framing changes.
 * [v20](v20/README.md) combines six aligned regions with a pairwise ordering term. [v21](v21/README.md) learns to suppress directions associated with five synthetic image transformations. The main estimator requires two distinct supported captures. Never substitute two crops of one photo. The upper-body experiment uses a separate single-photo regression.
-* For v15–v27 this release includes research implementations and aggregate statistics. Refitting needs authorized source data. We omit fitted weights from these versions, participant-level arrays, study photographs, galleries and feedback. Never commit private rerun outputs.
+* For v15–v29 this release includes research implementations and aggregate statistics. Refitting needs authorized source data. We omit fitted weights from these versions, participant-level arrays, study photographs, galleries and feedback. Never commit private rerun outputs.
 
 The studies reuse a small studio cohort. The full v21 model improved simulated stability, yet rejected more adults. Lean women remained overestimated. The 299-image coverage test includes no verified body-fat references. None of these models is validated for clinical use, individual health judgments, monitoring change or deployment on social media.
 

@@ -1,0 +1,398 @@
+{
+  "study": {
+    "v27_full": {
+      "all": {
+        "n": 106,
+        "mae": 3.491,
+        "bias": -0.518,
+        "in_band": 0.896
+      },
+      "women": {
+        "n": 51,
+        "mae": 3.557,
+        "bias": -1.076,
+        "in_band": 0.882
+      },
+      "lean": {
+        "n": 10,
+        "mae": 4.087,
+        "bias": 3.944,
+        "in_band": 0.8
+      },
+      "other": {
+        "n": 41,
+        "mae": 3.428,
+        "bias": -2.3,
+        "in_band": 0.902
+      },
+      "men": {
+        "n": 55,
+        "mae": 3.428,
+        "bias": -0.0,
+        "in_band": 0.909
+      }
+    },
+    "full": {
+      "all": {
+        "n": 106,
+        "mae": 3.505,
+        "bias": -0.817,
+        "in_band": 0.896
+      },
+      "women": {
+        "n": 51,
+        "mae": 3.666,
+        "bias": -1.392,
+        "in_band": 0.882
+      },
+      "lean": {
+        "n": 10,
+        "mae": 3.83,
+        "bias": 3.765,
+        "in_band": 0.9
+      },
+      "other": {
+        "n": 41,
+        "mae": 3.626,
+        "bias": -2.65,
+        "in_band": 0.878
+      },
+      "men": {
+        "n": 55,
+        "mae": 3.357,
+        "bias": -0.283,
+        "in_band": 0.909
+      }
+    },
+    "scale": {
+      "all": {
+        "n": 106,
+        "mae": 3.482,
+        "bias": -0.698,
+        "in_band": 0.887
+      },
+      "women": {
+        "n": 51,
+        "mae": 3.575,
+        "bias": -1.233,
+        "in_band": 0.863
+      },
+      "lean": {
+        "n": 10,
+        "mae": 4.022,
+        "bias": 3.9,
+        "in_band": 0.8
+      },
+      "other": {
+        "n": 41,
+        "mae": 3.466,
+        "bias": -2.485,
+        "in_band": 0.878
+      },
+      "men": {
+        "n": 55,
+        "mae": 3.396,
+        "bias": -0.202,
+        "in_band": 0.909
+      }
+    },
+    "correction": {
+      "all": {
+        "n": 106,
+        "mae": 3.5,
+        "bias": -0.614,
+        "in_band": 0.906
+      },
+      "women": {
+        "n": 51,
+        "mae": 3.621,
+        "bias": -1.248,
+        "in_band": 0.902
+      },
+      "lean": {
+        "n": 10,
+        "mae": 3.924,
+        "bias": 3.823,
+        "in_band": 0.9
+      },
+      "other": {
+        "n": 41,
+        "mae": 3.547,
+        "bias": -2.485,
+        "in_band": 0.902
+      },
+      "men": {
+        "n": 55,
+        "mae": 3.388,
+        "bias": -0.027,
+        "in_band": 0.909
+      }
+    },
+    "all": {
+      "all": {
+        "n": 106,
+        "mae": 3.476,
+        "bias": -0.549,
+        "in_band": 0.896
+      },
+      "women": {
+        "n": 51,
+        "mae": 3.558,
+        "bias": -1.09,
+        "in_band": 0.882
+      },
+      "lean": {
+        "n": 10,
+        "mae": 4.0,
+        "bias": 3.871,
+        "in_band": 0.8
+      },
+      "other": {
+        "n": 41,
+        "mae": 3.45,
+        "bias": -2.3,
+        "in_band": 0.902
+      },
+      "men": {
+        "n": 55,
+        "mae": 3.4,
+        "bias": -0.047,
+        "in_band": 0.909
+      }
+    },
+    "v28_clips": {
+      "all": {
+        "n": 106,
+        "mae": 3.545,
+        "bias": -0.674,
+        "in_band": 0.906
+      },
+      "women": {
+        "n": 51,
+        "mae": 3.675,
+        "bias": -1.384,
+        "in_band": 0.902
+      },
+      "lean": {
+        "n": 10,
+        "mae": 3.938,
+        "bias": 3.852,
+        "in_band": 0.9
+      },
+      "other": {
+        "n": 41,
+        "mae": 3.611,
+        "bias": -2.661,
+        "in_band": 0.902
+      },
+      "men": {
+        "n": 55,
+        "mae": 3.425,
+        "bias": -0.016,
+        "in_band": 0.909
+      }
+    }
+  },
+  "paired": {
+    "all": {
+      "n": 106,
+      "change": 0.015,
+      "low": -0.08,
+      "high": 0.106
+    },
+    "women": {
+      "n": 51,
+      "change": 0.109,
+      "low": -0.03,
+      "high": 0.245
+    },
+    "lean": {
+      "n": 10,
+      "change": -0.258,
+      "low": -0.473,
+      "high": -0.008
+    },
+    "other": {
+      "n": 41,
+      "change": 0.198,
+      "low": 0.044,
+      "high": 0.343
+    },
+    "men": {
+      "n": 55,
+      "change": -0.072,
+      "low": -0.202,
+      "high": 0.052
+    }
+  },
+  "eligibility": {
+    "v27": {
+      "native": 94,
+      "small": 89,
+      "both": 74,
+      "changed": 59,
+      "combined_both": 29,
+      "combined": 51,
+      "upper": 43
+    },
+    "v28": {
+      "native": 111,
+      "small": 103,
+      "both": 96,
+      "changed": 47,
+      "combined_both": 45,
+      "combined": 66,
+      "upper": 45
+    }
+  },
+  "scaling": {
+    "playback": {
+      "1_to_4": {
+        "offered": 93,
+        "both": 93,
+        "before": 3.462,
+        "after": 3.341,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 16,
+        "worse_over_one": 16,
+        "paired": {
+          "n": 93,
+          "change": -0.121,
+          "low": -0.366,
+          "high": 0.116
+        }
+      },
+      "4_to_8": {
+        "offered": 68,
+        "both": 68,
+        "before": 3.253,
+        "after": 3.261,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 2,
+        "worse_over_one": 1,
+        "paired": {
+          "n": 68,
+          "change": 0.008,
+          "low": -0.1,
+          "high": 0.114
+        }
+      },
+      "4_to_12": {
+        "offered": 30,
+        "both": 30,
+        "before": 4.181,
+        "after": 4.136,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 0,
+        "worse_over_one": 0,
+        "paired": {
+          "n": 30,
+          "change": -0.045,
+          "low": -0.191,
+          "high": 0.094
+        }
+      },
+      "4_to_all": {
+        "offered": 88,
+        "both": 88,
+        "before": 3.421,
+        "after": 3.378,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 3,
+        "worse_over_one": 1,
+        "paired": {
+          "n": 88,
+          "change": -0.043,
+          "low": -0.139,
+          "high": 0.051
+        }
+      }
+    },
+    "spread": {
+      "1_to_4": {
+        "offered": 93,
+        "both": 93,
+        "before": 3.462,
+        "after": 3.297,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 14,
+        "worse_over_one": 13,
+        "paired": {
+          "n": 93,
+          "change": -0.165,
+          "low": -0.387,
+          "high": 0.053
+        }
+      },
+      "4_to_8": {
+        "offered": 68,
+        "both": 68,
+        "before": 3.232,
+        "after": 3.221,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 1,
+        "worse_over_one": 0,
+        "paired": {
+          "n": 68,
+          "change": -0.011,
+          "low": -0.127,
+          "high": 0.096
+        }
+      },
+      "4_to_12": {
+        "offered": 30,
+        "both": 30,
+        "before": 4.01,
+        "after": 4.111,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 1,
+        "worse_over_one": 0,
+        "paired": {
+          "n": 30,
+          "change": 0.101,
+          "low": -0.067,
+          "high": 0.266
+        }
+      },
+      "4_to_all": {
+        "offered": 88,
+        "both": 88,
+        "before": 3.374,
+        "after": 3.378,
+        "lost": 0,
+        "gained": 0,
+        "improved_over_one": 2,
+        "worse_over_one": 1,
+        "paired": {
+          "n": 88,
+          "change": 0.004,
+          "low": -0.099,
+          "high": 0.104
+        }
+      }
+    }
+  },
+  "subsets": {
+    "offered": 93,
+    "complete": 93,
+    "mae": {
+      "1": 3.412,
+      "2": 3.343,
+      "3": 3.307,
+      "4": 3.297
+    },
+    "four_minus_one": {
+      "n": 93,
+      "change": -0.115,
+      "low": -0.211,
+      "high": -0.024
+    }
+  }
+}

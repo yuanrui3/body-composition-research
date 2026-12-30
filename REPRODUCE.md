@@ -180,3 +180,28 @@ diff -u v27/results.json rerun_v27/summary.json
 ~~~
 
 The 960 × 540 replays use the earlier timestamps. Reuse caches only when all inputs and preprocessing match. The comparison verifies v26 held-out scores before reevaluating the smaller frames. The last two commands compare rounded results. Numerical differences across environments can affect threshold decisions. All new intermediate files and detailed reports stay under the ignored `rerun_v27/` directory. Keep that directory private.
+
+## V28 and v29
+
+Run `sh test_v29.sh` for synthetic checks and aggregate consistency tests. To refit privately, complete the v27 instructions and keep the same environment and source permissions. Use a fresh private checkout with the earlier caches. The second rendering and extended playback studies stream the authorized archive. Reuse of eligible timestamps does not require exporting original frames.
+
+~~~sh
+umask 077
+python -B v28/extract28.py
+python -B v28/extract28.py --field
+python -B v28/references28.py
+python -B v28/study28.py
+python -B v28/field28.py
+python -B v28/frame_count28.py
+python -B v28/scaling28.py
+python -B v28/subsets28.py
+python -B v29/extract29.py
+python -B v29/study29.py
+python -B v29/verify29.py
+for version in v28 v29; do
+    python -B v29/summary29.py "$version" > "rerun_$version/summary.json"
+    diff -u "$version/results.json" "rerun_$version/summary.json"
+done
+~~~
+
+The last commands compare rounded summaries. Every participant-level output, feature cache and fitted parameter file stays in the ignored working directories. The release only includes aggregate studies and research implementations. It excludes personal media, browser integration and individual predictions.

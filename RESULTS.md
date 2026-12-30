@@ -174,3 +174,17 @@ The additional ten cases averaged 4.77 points of absolute error. For the ten sha
 Within v27, the full set versus the first frame changed MAE by −0.12 points [−0.32, +0.08] on 106 adults. For real upper and lower crops from separate times, just two of 100 pairs contributed both views. We cannot conclude that adding a complementary photo improves accuracy. The 10,000-draw intervals resample adults and hold model fits fixed. Changes use unrounded scores. The v26 pair comparison uses diagnostic scores within accepted sets.
 
 In the ARA coverage check, 94 of 299 photos met the initial v27 evidence requirements and 74 passed at both sizes. No body-fat estimates were calculated on ARA. Studio and field upper-body RGB features were perfectly separable in the image-source test. This limits generalization claims. [Methods](v27/PROTOCOL.md) · [Rounded results](v27/results.json)
+
+## Adaptive sampling
+
+The [v28 frame-count study](v28/README.md) found diminishing returns after the first few frames. [V29](v29/README.md) then tested whether view selection and early stopping could reduce work without materially changing average error. Both use the same person-disjoint fits and the same 952 eligible studio timestamps across 106 adults. MAE is in percentage points against Tanita BIA.
+
+| Playback method | Checked | Contributed | MAE |
+|---|---:|---:|---:|
+| V28 first eight or fewer | 711 | 701 | 3.527 |
+| V28 all available | 952 | 937 | 3.509 |
+| Stopping only | 730 | 720 | 3.528 |
+| Selection only | 952 | 502 | 3.523 |
+| V29 both changes | 926 | 500 | 3.525 |
+
+V29 retained all 106 adults. Its MAE changed by +0.016 points [−0.027, +0.059] against full v28. For 51 women MAE rose from 3.680 to 3.697. Among ten women below 20% measured BIA, it rose from 3.725 to 3.744, with a remaining positive bias of 3.60 points. Intervals use 10,000 paired adult resamples and are descriptive because the cohort has been reused. The two evaluation programs use different frame budgets. The main v28 comparison to v27 used up to four selected frames, while this comparison used up to 18.
