@@ -33,3 +33,7 @@ Cite the version of this repository used in your analysis, together with the ori
 ### Regional visibility in v26
 
 The offline clothing parser uses the [SegFormer B2 clothing checkpoint](https://huggingface.co/mattmdjaga/segformer_b2_clothes). Its labels contribute to visibility checks alongside geometry and edge heuristics. We have no annotated accuracy evaluation for exercise equipment or clothing occlusions. The checkpoint and all derived masks are excluded. Use authorized local copies under the provider's terms.
+
+### V27 regional study
+
+V27 reuses the studio recordings and BIA references above, the v18 frozen backbone and the same 299 image-only ARA inputs. V26 Outline supplies the comparison and uses the clothing parser. No additional study data are distributed. The release omits private field cases, participant-level outputs, embeddings and fitted v27 parameters.

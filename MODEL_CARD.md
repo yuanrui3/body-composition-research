@@ -1,4 +1,4 @@
-# Model card · v6–v26
+# Model card · v6–v27
 
 ## Purpose and boundaries
 
@@ -27,6 +27,12 @@ These commands report geometry by default. Numerical output requires explicit co
 
 The [walking transfer test](v11/walk/README.md) uses newly fitted side-silhouette regressions. Its deliberately extrapolated results expose failure outside the training range. The [measurement simulation](v11/noise/README.md) propagates shape measurement errors through anthropometric regressions. Neither study establishes the accuracy of the RGB photo models.
 
+## V27 regional model
+
+[V27](v27/README.md) processes one or more distinct views of a consenting adult at one visit. The operator must establish consent and group the views. The model uses local landmarks and foreground features, and can pool different regions across views. Occlusion, clothing, camera angle and framing can still distort the result. The studio timestamps had already passed portrait screening. The nonstudio evaluation only checked inputs.
+
+The combined tier requires an upper torso plus a waist or hip region. Limited upper evidence can yield a range alone. The pelvic-only tier had insufficient calibration data. Bands summarize studio errors and have unknown coverage on everyday photographs. On ten women below 20% measured BIA, mean absolute error rose from 3.02 to 4.09 points in the matched resolution comparison. The subgroup helped motivate tuning. It provides no independent test of that tuning.
+
 ## Experimental models through v26
 
 The [calibration and repeatability studies](RESULTS.md#same-person-consistency) use one BIA measurement per adult. V26 takes up to four different views from one visit. It gates regional features with a clothing parser, pose landmarks and heuristic occlusion checks. It still needs the broad torso appearance to match the training distribution. Segmentation errors and changes in which regions are visible can alter the score. Accuracy in the small lean group remains uncertain. No version has established accuracy for competitive athletes, unconstrained media or change between visits.
@@ -35,7 +41,7 @@ The [calibration and repeatability studies](RESULTS.md#same-person-consistency) 
 * [v15](v15/README.md) pools partially visible torso widths. Its rotation study uses synthetic projections. [v16](v16/README.md) tested forearm appearance on selected stills without direct muscle-definition or visible-vein ratings.
 * [v17](v17/README.md) uses BodyM silhouette pretraining. [v18](v18/README.md) uses a frozen ResNet feature extractor. [v19](v19/README.md) checks how consistently the pose can be recovered under framing changes.
 * [v20](v20/README.md) combines six aligned regions with a pairwise ordering term. [v21](v21/README.md) learns to suppress directions associated with five synthetic image transformations. The main estimator requires two distinct supported captures. Never substitute two crops of one photo. The upper-body experiment uses a separate single-photo regression.
-* For v15–v26 this release includes research implementations and aggregate statistics. Refitting needs authorized source data. We omit fitted weights from these versions, participant-level arrays, study photographs, galleries and feedback. Never commit private rerun outputs.
+* For v15–v27 this release includes research implementations and aggregate statistics. Refitting needs authorized source data. We omit fitted weights from these versions, participant-level arrays, study photographs, galleries and feedback. Never commit private rerun outputs.
 
 The studies reuse a small studio cohort. The full v21 model improved simulated stability, yet rejected more adults. Lean women remained overestimated. The 299-image coverage test includes no verified body-fat references. None of these models is validated for clinical use, individual health judgments, monitoring change or deployment on social media.
 

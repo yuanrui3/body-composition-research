@@ -157,3 +157,26 @@ python -B v26/shared26.py
 ~~~
 
 New fits and reports go into ignored rerun directories. Published JSON summaries are rounded and omit selected small prediction-defined subgroups. The second v26 fit tests a rule proposed after the first analysis. The shared-region check is exploratory. Private field replays and the local browser integration are outside this research release.
+
+## V27
+
+Run `sh test_v27.sh` from the project root with the existing Python environment. This checks synthetic region pooling, output tiers, paired intervals, imports and consistency of the published aggregates. It requires no participant data, parser checkpoint or network access.
+
+For an authorized refit, complete the v21 CPU workflow, the image-only ARA extraction and the v22 through v26 steps above, including the outline run. Use the same environment variables and archive. The v26 appearance probe needs the offline parser. The v27 model uses local pose, mask and RGB features. Run these commands in a private checkout.
+
+~~~sh
+umask 077
+export BODY_SOURCE="$STUDIO" BODY_PARSE_PYTHON BODY_PARSE_CACHE
+export VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B v27/baseline.py
+python -B v27/extract27.py --field
+python -B v27/extract27.py
+python -B v27/resolution.py
+python -B v27/study27.py --initial
+python -B v27/study27.py
+python -B v27/compare27.py
+python -B v27/summary27.py > rerun_v27/summary.json
+diff -u v27/results.json rerun_v27/summary.json
+~~~
+
+The 960 × 540 replays use the earlier timestamps. Reuse caches only when all inputs and preprocessing match. The comparison verifies v26 held-out scores before reevaluating the smaller frames. The last two commands compare rounded results. Numerical differences across environments can affect threshold decisions. All new intermediate files and detailed reports stay under the ignored `rerun_v27/` directory. Keep that directory private.

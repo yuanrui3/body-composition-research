@@ -159,3 +159,18 @@ The studio analysis used the [recordings and target descriptions on Zenodo](http
 * For that follow-up the lean-group error change versus v24 was +0.009 points, with a 95% interval of −0.158 to +0.173. Overall error rose by 0.123 points and error for the other 38 women rose by 0.269. Both mask variants missed the prespecified error tolerances.
 
 The bootstrap holds predictions fixed. Ten further partitions reuse these people. Estimating change across visits would require repeated visits and paired reference measurements. No social-media or competition photo provided a training target. Individual case results and fitted weights stay private.
+
+## Partial views and coverage
+
+[V27](v27/README.md) tested whether local body regions could support estimates when the entire torso was unavailable. The earlier portrait screen supplied the timestamps. Both models received 960 × 540 inputs. V26 Outline retained its original fitted transformations and visibility masks. V27 was trained at this resolution and allowed partial views. The shared 96 adults differ from the original high-resolution comparison.
+
+| Paired metric in percentage points | Adults | V26 Outline | V27 | Change and 95% interval |
+|---|---:|---:|---:|---:|
+| Mean absolute error against BIA | 96 | 3.13 | 3.36 | +0.22 [−0.14, +0.57] |
+| Mean gap between disjoint pairs | 86 | 1.34 | 1.05 | −0.29 [−0.46, −0.11] |
+
+The additional ten cases averaged 4.77 points of absolute error. For the ten shared women with measured BIA below 20%, error increased from 3.02 to 4.09 points. A first fit informed the final regularization and training weights. The comparisons are exploratory.
+
+Within v27, the full set versus the first frame changed MAE by −0.12 points [−0.32, +0.08] on 106 adults. For real upper and lower crops from separate times, just two of 100 pairs contributed both views. We cannot conclude that adding a complementary photo improves accuracy. The 10,000-draw intervals resample adults and hold model fits fixed. Changes use unrounded scores. The v26 pair comparison uses diagnostic scores within accepted sets.
+
+In the ARA coverage check, 94 of 299 photos met the initial v27 evidence requirements and 74 passed at both sizes. No body-fat estimates were calculated on ARA. Studio and field upper-body RGB features were perfectly separable in the image-source test. This limits generalization claims. [Methods](v27/PROTOCOL.md) · [Rounded results](v27/results.json)
