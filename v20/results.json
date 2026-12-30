@@ -1,0 +1,836 @@
+{
+  "offered": 106,
+  "complete_sets": 100,
+  "frames": 395,
+  "coverage": {
+    "v19": 98,
+    "global": 98,
+    "global_rank": 98,
+    "regional": 98,
+    "v20": 98
+  },
+  "paired": {
+    "all": {
+      "offered": 106,
+      "common": 98,
+      "scores": {
+        "v19": {
+          "n": 98,
+          "mae": 3.9034,
+          "bias": 0.9749,
+          "below5": 71,
+          "order_correct": 640,
+          "pairs": 773
+        },
+        "global": {
+          "n": 98,
+          "mae": 3.1597,
+          "bias": -0.0049,
+          "below5": 74,
+          "order_correct": 648,
+          "pairs": 773
+        },
+        "global_rank": {
+          "n": 98,
+          "mae": 3.1648,
+          "bias": -0.0402,
+          "below5": 76,
+          "order_correct": 646,
+          "pairs": 773
+        },
+        "regional": {
+          "n": 98,
+          "mae": 3.0433,
+          "bias": -0.0375,
+          "below5": 78,
+          "order_correct": 659,
+          "pairs": 773
+        },
+        "v20": {
+          "n": 98,
+          "mae": 2.9607,
+          "bias": -0.0636,
+          "below5": 79,
+          "order_correct": 666,
+          "pairs": 773
+        }
+      },
+      "delta": {
+        "delta": -0.9427,
+        "ci95": [
+          -1.3366,
+          -0.5435
+        ],
+        "helped": 68
+      }
+    },
+    "women": {
+      "offered": 51,
+      "common": 49,
+      "scores": {
+        "v19": {
+          "n": 49,
+          "mae": 3.2957,
+          "bias": -0.7109,
+          "below5": 39,
+          "order_correct": 133,
+          "pairs": 175
+        },
+        "global": {
+          "n": 49,
+          "mae": 2.9337,
+          "bias": -0.1819,
+          "below5": 39,
+          "order_correct": 141,
+          "pairs": 175
+        },
+        "global_rank": {
+          "n": 49,
+          "mae": 2.9282,
+          "bias": 0.0031,
+          "below5": 41,
+          "order_correct": 143,
+          "pairs": 175
+        },
+        "regional": {
+          "n": 49,
+          "mae": 2.845,
+          "bias": -0.2211,
+          "below5": 40,
+          "order_correct": 142,
+          "pairs": 175
+        },
+        "v20": {
+          "n": 49,
+          "mae": 2.7067,
+          "bias": -0.0179,
+          "below5": 41,
+          "order_correct": 146,
+          "pairs": 175
+        }
+      },
+      "delta": {
+        "delta": -0.589,
+        "ci95": [
+          -1.0725,
+          -0.1122
+        ],
+        "helped": 32
+      }
+    },
+    "women_below20": {
+      "offered": 10,
+      "common": 10,
+      "scores": {
+        "v19": {
+          "n": 10,
+          "mae": 4.1287,
+          "bias": 3.9222,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        },
+        "global": {
+          "n": 10,
+          "mae": 3.6895,
+          "bias": 2.9527,
+          "below5": 7,
+          "order_correct": 1,
+          "pairs": 3
+        },
+        "global_rank": {
+          "n": 10,
+          "mae": 3.6628,
+          "bias": 2.6653,
+          "below5": 8,
+          "order_correct": 1,
+          "pairs": 3
+        },
+        "regional": {
+          "n": 10,
+          "mae": 3.4599,
+          "bias": 3.366,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        },
+        "v20": {
+          "n": 10,
+          "mae": 3.3,
+          "bias": 3.2015,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        }
+      },
+      "delta": {
+        "delta": -0.8286,
+        "ci95": [
+          -1.4436,
+          -0.2208
+        ],
+        "helped": 7
+      }
+    },
+    "men": {
+      "offered": 55,
+      "common": 49,
+      "scores": {
+        "v19": {
+          "n": 49,
+          "mae": 4.511,
+          "bias": 2.6607,
+          "below5": 32,
+          "order_correct": 132,
+          "pairs": 177
+        },
+        "global": {
+          "n": 49,
+          "mae": 3.3857,
+          "bias": 0.1722,
+          "below5": 35,
+          "order_correct": 129,
+          "pairs": 177
+        },
+        "global_rank": {
+          "n": 49,
+          "mae": 3.4014,
+          "bias": -0.0834,
+          "below5": 35,
+          "order_correct": 126,
+          "pairs": 177
+        },
+        "regional": {
+          "n": 49,
+          "mae": 3.2415,
+          "bias": 0.1462,
+          "below5": 38,
+          "order_correct": 134,
+          "pairs": 177
+        },
+        "v20": {
+          "n": 49,
+          "mae": 3.2147,
+          "bias": -0.1094,
+          "below5": 38,
+          "order_correct": 137,
+          "pairs": 177
+        }
+      },
+      "delta": {
+        "delta": -1.2963,
+        "ci95": [
+          -1.8871,
+          -0.6394
+        ],
+        "helped": 36
+      }
+    }
+  },
+  "before_gates": {
+    "all": {
+      "offered": 106,
+      "common": 100,
+      "scores": {
+        "v19": {
+          "n": 100,
+          "mae": 3.9248,
+          "bias": 0.8559,
+          "below5": 72,
+          "order_correct": 676,
+          "pairs": 810
+        },
+        "global": {
+          "n": 100,
+          "mae": 3.1403,
+          "bias": -0.0342,
+          "below5": 76,
+          "order_correct": 683,
+          "pairs": 810
+        },
+        "global_rank": {
+          "n": 100,
+          "mae": 3.1533,
+          "bias": -0.0589,
+          "below5": 78,
+          "order_correct": 683,
+          "pairs": 810
+        },
+        "regional": {
+          "n": 100,
+          "mae": 3.0302,
+          "bias": -0.0527,
+          "below5": 80,
+          "order_correct": 695,
+          "pairs": 810
+        },
+        "v20": {
+          "n": 100,
+          "mae": 2.9565,
+          "bias": -0.0644,
+          "below5": 81,
+          "order_correct": 702,
+          "pairs": 810
+        }
+      },
+      "delta": {
+        "delta": -0.9684,
+        "ci95": [
+          -1.3632,
+          -0.563
+        ],
+        "helped": 70
+      }
+    },
+    "women": {
+      "offered": 51,
+      "common": 51,
+      "scores": {
+        "v19": {
+          "n": 51,
+          "mae": 3.3616,
+          "bias": -0.8782,
+          "below5": 40,
+          "order_correct": 150,
+          "pairs": 193
+        },
+        "global": {
+          "n": 51,
+          "mae": 2.9046,
+          "bias": -0.2325,
+          "below5": 41,
+          "order_correct": 157,
+          "pairs": 193
+        },
+        "global_rank": {
+          "n": 51,
+          "mae": 2.9149,
+          "bias": -0.0352,
+          "below5": 43,
+          "order_correct": 161,
+          "pairs": 193
+        },
+        "regional": {
+          "n": 51,
+          "mae": 2.8271,
+          "bias": -0.2437,
+          "below5": 42,
+          "order_correct": 159,
+          "pairs": 193
+        },
+        "v20": {
+          "n": 51,
+          "mae": 2.7083,
+          "bias": -0.0211,
+          "below5": 43,
+          "order_correct": 163,
+          "pairs": 193
+        }
+      },
+      "delta": {
+        "delta": -0.6533,
+        "ci95": [
+          -1.1139,
+          -0.1787
+        ],
+        "helped": 34
+      }
+    },
+    "women_below20": {
+      "offered": 10,
+      "common": 10,
+      "scores": {
+        "v19": {
+          "n": 10,
+          "mae": 4.1287,
+          "bias": 3.9222,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        },
+        "global": {
+          "n": 10,
+          "mae": 3.6895,
+          "bias": 2.9527,
+          "below5": 7,
+          "order_correct": 1,
+          "pairs": 3
+        },
+        "global_rank": {
+          "n": 10,
+          "mae": 3.6628,
+          "bias": 2.6653,
+          "below5": 8,
+          "order_correct": 1,
+          "pairs": 3
+        },
+        "regional": {
+          "n": 10,
+          "mae": 3.4599,
+          "bias": 3.366,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        },
+        "v20": {
+          "n": 10,
+          "mae": 3.3,
+          "bias": 3.2015,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        }
+      },
+      "delta": {
+        "delta": -0.8286,
+        "ci95": [
+          -1.4436,
+          -0.2208
+        ],
+        "helped": 7
+      }
+    },
+    "men": {
+      "offered": 55,
+      "common": 49,
+      "scores": {
+        "v19": {
+          "n": 49,
+          "mae": 4.511,
+          "bias": 2.6607,
+          "below5": 32,
+          "order_correct": 132,
+          "pairs": 177
+        },
+        "global": {
+          "n": 49,
+          "mae": 3.3857,
+          "bias": 0.1722,
+          "below5": 35,
+          "order_correct": 129,
+          "pairs": 177
+        },
+        "global_rank": {
+          "n": 49,
+          "mae": 3.4014,
+          "bias": -0.0834,
+          "below5": 35,
+          "order_correct": 126,
+          "pairs": 177
+        },
+        "regional": {
+          "n": 49,
+          "mae": 3.2415,
+          "bias": 0.1462,
+          "below5": 38,
+          "order_correct": 134,
+          "pairs": 177
+        },
+        "v20": {
+          "n": 49,
+          "mae": 3.2147,
+          "bias": -0.1094,
+          "below5": 38,
+          "order_correct": 137,
+          "pairs": 177
+        }
+      },
+      "delta": {
+        "delta": -1.2963,
+        "ci95": [
+          -1.8871,
+          -0.6394
+        ],
+        "helped": 36
+      }
+    }
+  },
+  "feedback_simulation": {
+    "all": {
+      "offered": 106,
+      "common": 98,
+      "scores": {
+        "v19": {
+          "n": 98,
+          "mae": 3.9034,
+          "bias": 0.9749,
+          "below5": 71,
+          "order_correct": 640,
+          "pairs": 773
+        },
+        "v20": {
+          "n": 98,
+          "mae": 2.9607,
+          "bias": -0.0636,
+          "below5": 79,
+          "order_correct": 666,
+          "pairs": 773
+        },
+        "ideal_votes": {
+          "n": 98,
+          "mae": 2.997,
+          "bias": -0.0664,
+          "below5": 79,
+          "order_correct": 666,
+          "pairs": 773
+        },
+        "noisy_votes": {
+          "n": 98,
+          "mae": 3.007,
+          "bias": 0.0229,
+          "below5": 78,
+          "order_correct": 666,
+          "pairs": 773
+        }
+      },
+      "delta": {
+        "delta": -0.9427,
+        "ci95": [
+          -1.3366,
+          -0.5435
+        ],
+        "helped": 68
+      }
+    },
+    "women": {
+      "offered": 51,
+      "common": 49,
+      "scores": {
+        "v19": {
+          "n": 49,
+          "mae": 3.2957,
+          "bias": -0.7109,
+          "below5": 39,
+          "order_correct": 133,
+          "pairs": 175
+        },
+        "v20": {
+          "n": 49,
+          "mae": 2.7067,
+          "bias": -0.0179,
+          "below5": 41,
+          "order_correct": 146,
+          "pairs": 175
+        },
+        "ideal_votes": {
+          "n": 49,
+          "mae": 2.6974,
+          "bias": -0.0009,
+          "below5": 41,
+          "order_correct": 146,
+          "pairs": 175
+        },
+        "noisy_votes": {
+          "n": 49,
+          "mae": 2.6906,
+          "bias": 0.0292,
+          "below5": 41,
+          "order_correct": 146,
+          "pairs": 175
+        }
+      },
+      "delta": {
+        "delta": -0.589,
+        "ci95": [
+          -1.0725,
+          -0.1122
+        ],
+        "helped": 32
+      }
+    },
+    "women_below20": {
+      "offered": 10,
+      "common": 10,
+      "scores": {
+        "v19": {
+          "n": 10,
+          "mae": 4.1287,
+          "bias": 3.9222,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        },
+        "v20": {
+          "n": 10,
+          "mae": 3.3,
+          "bias": 3.2015,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        },
+        "ideal_votes": {
+          "n": 10,
+          "mae": 3.2246,
+          "bias": 3.2246,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        },
+        "noisy_votes": {
+          "n": 10,
+          "mae": 3.2876,
+          "bias": 3.2641,
+          "below5": 7,
+          "order_correct": 2,
+          "pairs": 3
+        }
+      },
+      "delta": {
+        "delta": -0.8286,
+        "ci95": [
+          -1.4436,
+          -0.2208
+        ],
+        "helped": 7
+      }
+    },
+    "men": {
+      "offered": 55,
+      "common": 49,
+      "scores": {
+        "v19": {
+          "n": 49,
+          "mae": 4.511,
+          "bias": 2.6607,
+          "below5": 32,
+          "order_correct": 132,
+          "pairs": 177
+        },
+        "v20": {
+          "n": 49,
+          "mae": 3.2147,
+          "bias": -0.1094,
+          "below5": 38,
+          "order_correct": 137,
+          "pairs": 177
+        },
+        "ideal_votes": {
+          "n": 49,
+          "mae": 3.2965,
+          "bias": -0.132,
+          "below5": 38,
+          "order_correct": 137,
+          "pairs": 177
+        },
+        "noisy_votes": {
+          "n": 49,
+          "mae": 3.3233,
+          "bias": 0.0166,
+          "below5": 37,
+          "order_correct": 137,
+          "pairs": 177
+        }
+      },
+      "delta": {
+        "delta": -1.2963,
+        "ci95": [
+          -1.8871,
+          -0.6394
+        ],
+        "helped": 36
+      }
+    }
+  },
+  "ablation_deltas": {
+    "all": {
+      "global_minus_v19": {
+        "delta": -0.7437,
+        "ci95": [
+          -1.1191,
+          -0.3647
+        ],
+        "helped": 67
+      },
+      "regional_minus_global": {
+        "delta": -0.1164,
+        "ci95": [
+          -0.3427,
+          0.1198
+        ],
+        "helped": 52
+      },
+      "v20_minus_regional": {
+        "delta": -0.0825,
+        "ci95": [
+          -0.1575,
+          -0.0089
+        ],
+        "helped": 60
+      },
+      "v20_minus_global": {
+        "delta": -0.199,
+        "ci95": [
+          -0.4454,
+          0.0458
+        ],
+        "helped": 50
+      },
+      "ideal_votes_minus_v20": {
+        "delta": 0.0362,
+        "ci95": [
+          -0.0101,
+          0.084
+        ],
+        "helped": 30
+      },
+      "noisy_votes_minus_v20": {
+        "delta": 0.0462,
+        "ci95": [
+          0.0002,
+          0.0935
+        ],
+        "helped": 34
+      }
+    },
+    "women": {
+      "global_minus_v19": {
+        "delta": -0.362,
+        "ci95": [
+          -0.7289,
+          0.0063
+        ],
+        "helped": 31
+      },
+      "regional_minus_global": {
+        "delta": -0.0887,
+        "ci95": [
+          -0.4656,
+          0.2806
+        ],
+        "helped": 27
+      },
+      "v20_minus_regional": {
+        "delta": -0.1383,
+        "ci95": [
+          -0.2448,
+          -0.0268
+        ],
+        "helped": 32
+      },
+      "v20_minus_global": {
+        "delta": -0.227,
+        "ci95": [
+          -0.6384,
+          0.1776
+        ],
+        "helped": 25
+      },
+      "ideal_votes_minus_v20": {
+        "delta": -0.0093,
+        "ci95": [
+          -0.0588,
+          0.0402
+        ],
+        "helped": 17
+      },
+      "noisy_votes_minus_v20": {
+        "delta": -0.0161,
+        "ci95": [
+          -0.0677,
+          0.0334
+        ],
+        "helped": 18
+      }
+    },
+    "women_below20": {
+      "global_minus_v19": {
+        "delta": -0.4392,
+        "ci95": [
+          -0.866,
+          -0.0571
+        ],
+        "helped": 6
+      },
+      "regional_minus_global": {
+        "delta": -0.2295,
+        "ci95": [
+          -0.7592,
+          0.3126
+        ],
+        "helped": 6
+      },
+      "v20_minus_regional": {
+        "delta": -0.1599,
+        "ci95": [
+          -0.2964,
+          -0.0277
+        ],
+        "helped": 7
+      },
+      "v20_minus_global": {
+        "delta": -0.3894,
+        "ci95": [
+          -0.9683,
+          0.189
+        ],
+        "helped": 6
+      },
+      "ideal_votes_minus_v20": {
+        "delta": -0.0755,
+        "ci95": [
+          -0.2069,
+          0.0545
+        ],
+        "helped": 5
+      },
+      "noisy_votes_minus_v20": {
+        "delta": -0.0125,
+        "ci95": [
+          -0.1435,
+          0.1141
+        ],
+        "helped": 4
+      }
+    },
+    "men": {
+      "global_minus_v19": {
+        "delta": -1.1254,
+        "ci95": [
+          -1.7095,
+          -0.4856
+        ],
+        "helped": 36
+      },
+      "regional_minus_global": {
+        "delta": -0.1441,
+        "ci95": [
+          -0.4124,
+          0.1393
+        ],
+        "helped": 25
+      },
+      "v20_minus_regional": {
+        "delta": -0.0268,
+        "ci95": [
+          -0.1321,
+          0.0847
+        ],
+        "helped": 28
+      },
+      "v20_minus_global": {
+        "delta": -0.1709,
+        "ci95": [
+          -0.457,
+          0.1275
+        ],
+        "helped": 25
+      },
+      "ideal_votes_minus_v20": {
+        "delta": 0.0818,
+        "ci95": [
+          0.0014,
+          0.1581
+        ],
+        "helped": 13
+      },
+      "noisy_votes_minus_v20": {
+        "delta": 0.1085,
+        "ci95": [
+          0.0288,
+          0.1843
+        ],
+        "helped": 16
+      }
+    }
+  }
+}

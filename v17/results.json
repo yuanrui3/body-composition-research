@@ -1,0 +1,86 @@
+{
+  "full": {
+    "adults": 97,
+    "offered": 106,
+    "v15_supported": 97,
+    "common": 97,
+    "v17": 3.5415,
+    "v15": 3.5342,
+    "ridge": 3.5862,
+    "no_transfer": 3.6013,
+    "vs_v15": {
+      "delta": 0.0073,
+      "ci95": [
+        -0.3538,
+        0.3547
+      ],
+      "helped": 52
+    },
+    "vs_ridge": {
+      "delta": -0.0447,
+      "ci95": [
+        -0.1279,
+        0.0392
+      ],
+      "helped": 60
+    },
+    "nll": 3.0014,
+    "constant_nll": 2.9837
+  },
+  "rotation_sim": {
+    "adults": 100,
+    "offered": 3392,
+    "v15_supported": 3052,
+    "common": 3052,
+    "v17": 4.0038,
+    "v15": 3.8714,
+    "ridge": 4.0694,
+    "no_transfer": 4.1226,
+    "vs_v15": {
+      "delta": 0.1324,
+      "ci95": [
+        -0.0289,
+        0.3039
+      ],
+      "helped": 43
+    },
+    "vs_ridge": {
+      "delta": -0.0656,
+      "ci95": [
+        -0.1506,
+        0.0206
+      ],
+      "helped": 57
+    },
+    "nll": 3.0651,
+    "constant_nll": 3.0502
+  },
+  "three_band_sim": {
+    "adults": 100,
+    "offered": 3392,
+    "v15_supported": 2593,
+    "common": 2591,
+    "v17": 4.1296,
+    "v15": 4.0723,
+    "ridge": 4.1995,
+    "no_transfer": 4.2737,
+    "vs_v15": {
+      "delta": 0.0573,
+      "ci95": [
+        -0.0771,
+        0.1912
+      ],
+      "helped": 49
+    },
+    "vs_ridge": {
+      "delta": -0.0699,
+      "ci95": [
+        -0.1639,
+        0.0252
+      ],
+      "helped": 58
+    },
+    "nll": 3.1721,
+    "constant_nll": 3.1261
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "reference": "Tanita MC-980 BIA",
+  "field_validated": false,
+  "train_shape": 91,
+  "paired_rgb": 15,
+  "strips": 26,
+  "vessel_localization": {
+    "people": 2,
+    "images": 4,
+    "prevalence": 0.1126,
+    "average_precision": 0.153,
+    "auroc": 0.5462,
+    "top5_f1": 0.1181
+  },
+  "arm_muscle_kg": {
+    "n": 15,
+    "baseline_mae": 0.9914,
+    "mae": 1.0005,
+    "delta": 0.0091,
+    "ci95": [
+      -0.154,
+      0.2118
+    ],
+    "helped": 10
+  },
+  "all_six": {
+    "views": 15,
+    "shading": {
+      "n": 15,
+      "baseline_mae": 3.5812,
+      "mae": 3.5785,
+      "delta": -0.0027,
+      "ci95": [
+        -0.5218,
+        0.4309
+      ],
+      "helped": 8
+    },
+    "vessel": {
+      "n": 15,
+      "baseline_mae": 3.5812,
+      "mae": 3.7283,
+      "delta": 0.1471,
+      "ci95": [
+        -0.1364,
+        0.461
+      ],
+      "helped": 7
+    },
+    "both": {
+      "n": 15,
+      "baseline_mae": 3.5812,
+      "mae": 3.5766,
+      "delta": -0.0046,
+      "ci95": [
+        -0.4788,
+        0.4341
+      ],
+      "helped": 8
+    }
+  },
+  "first_ten": {
+    "views": 10,
+    "shading": {
+      "n": 10,
+      "baseline_mae": 3.2667,
+      "mae": 3.429,
+      "delta": 0.1623,
+      "ci95": [
+        -1.0675,
+        1.5778
+      ],
+      "helped": 6
+    },
+    "vessel": {
+      "n": 10,
+      "baseline_mae": 3.2667,
+      "mae": 3.386,
+      "delta": 0.1193,
+      "ci95": [
+        -0.4857,
+        0.8577
+      ],
+      "helped": 6
+    },
+    "both": {
+      "n": 10,
+      "baseline_mae": 3.2667,
+      "mae": 3.4083,
+      "delta": 0.1416,
+      "ci95": [
+        -1.1888,
+        1.7404
+      ],
+      "helped": 7
+    }
+  },
+  "three_bands": {
+    "views": 300,
+    "shading": {
+      "n": 15,
+      "baseline_mae": 3.6525,
+      "mae": 3.7347,
+      "delta": 0.0822,
+      "ci95": [
+        -0.3735,
+        0.4671
+      ],
+      "helped": 6
+    },
+    "vessel": {
+      "n": 15,
+      "baseline_mae": 3.6525,
+      "mae": 3.9037,
+      "delta": 0.2513,
+      "ci95": [
+        -0.0159,
+        0.5471
+      ],
+      "helped": 7
+    },
+    "both": {
+      "n": 15,
+      "baseline_mae": 3.6525,
+      "mae": 3.8295,
+      "delta": 0.177,
+      "ci95": [
+        -0.2578,
+        0.5681
+      ],
+      "helped": 6
+    }
+  }
+}

@@ -14,6 +14,23 @@ The original v6–v7 results below serve as the baseline. Later studies reuse th
 * **Transfer and calibration.** On 396 adults walking at usual speed, the [studio torso and hip regression](v11/walk/README.md) gave 11.80 points MAE versus 7.03 for the studio mean. Centering on unlabelled profiles reduced pooled MAE to 6.45 but increased women's MAE from 7.92 to 9.03.
 * **Measurement sensitivity.** In a [simulation with 2,424 NHANES adults](v11/noise/README.md), adding hip circumference under assumed BodyM errors reduced MAE by 1.15 points overall and 0.60 in women. Averaging available views reduced MAE by another 0.035 points overall. The [DXA records](subgroup_nhanes/README.md) lack linked photographs. No BIA-to-DXA calibration was estimated.
 
+## RGB models and transfer
+
+The 106-person studio cohort supplies one Tanita BIA reference per adult. The comparisons below use the same people within each row. Differences are later minus earlier mean absolute error in percentage points. Intervals use 4,000 resamples of adults with held-out predictions fixed. They omit refitting uncertainty and prior decisions made on this cohort.
+
+| Paired comparison | Adults | Earlier → later | Difference [95% interval] |
+|---|---:|---:|---:|
+| [v18 to v19, original framing](v19/results.json) | 98 | 3.77 → 3.90 | +0.13 [−0.06, +0.33] |
+| [v19 to v20, full model](v20/results.json) | 98 | 3.90 → 2.96 | −0.94 [−1.34, −0.54] |
+| [v20 to v21, full model](v21/results.json) | 96 | 2.89 → 2.83 | −0.05 [−0.24, +0.13] |
+| [v20 to v21, separate upper crop model](v21/results.json) | 73 | 4.26 → 3.90 | −0.35 [−0.59, −0.10] |
+
+Differences use unrounded predictions. Rejection matters. V21 accepted two fewer adults than v20. Before the appearance and range checks, the two full models each averaged 2.96 points of error on the same 100 eligible adults. The [subgroup results](v21/README.md#studio-accuracy-and-coverage) show persistent overestimation among lean women.
+
+**What improved?** In [v20](v20/README.md), changing the torso regression accounted for 0.74 points of the 0.94-point reduction. The additional contribution of regional inputs and ordering was uncertain. Simulated feedback did not improve overall error. In [v21](v21/README.md), synthetic changes to the aligned input moved the full model's output by 2.41 points versus 3.83 with v20. The upper model moved by 1.48 versus 1.10. Stability and reference accuracy measure different properties.
+
+**What transferred?** Neither upper model accepted any of 299 ARA images at both sizes. The source classifier separated studio from field features with AUC 1.00 in both versions. The accuracy of these models on everyday phone photos remains unknown. Separately, mean change over 22 paired crop perturbations of six competition illustrations fell from 0.92 to 0.70 points. Those repeated photos have no individual measured references and support only a sensitivity check.
+
 ## Paired views, 3D shape and recorded measurements
 
 The [front and side experiment](v12/README.md) kept the number of frames fixed. The front-plus-side model increased absolute error by 0.156 points versus two fronts on the 106 adults. The paired interval was +0.034 to +0.287 with fixed predictions and −0.034 to +0.365 when refitting. [Pose normalization](v13/README.md) reduced projection error on withheld side frames, but adding those features as a correction to v10 showed no clear improvement in body-fat prediction.

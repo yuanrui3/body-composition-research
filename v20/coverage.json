@@ -1,0 +1,118 @@
+{
+  "studio": {
+    "upper": {
+      "offered": 106,
+      "prior_geometry": 0,
+      "anchor": 76,
+      "combined": 75,
+      "alone": {
+        "n": 75,
+        "mae": 4.254,
+        "constant_mae": 5.6445,
+        "bias": 0.0724,
+        "below5": 51
+      },
+      "extra": {
+        "n": 75,
+        "mae": 4.254,
+        "constant_mae": 5.6445,
+        "bias": 0.0724,
+        "below5": 51
+      },
+      "women": {
+        "n": 41,
+        "mae": 3.9649,
+        "constant_mae": 5.1607,
+        "bias": 0.3123,
+        "below5": 28
+      }
+    },
+    "lower": {
+      "offered": 106,
+      "prior_geometry": 0,
+      "anchor": 2,
+      "combined": 0,
+      "alone": {
+        "n": 0
+      },
+      "extra": {
+        "n": 0
+      },
+      "women": {
+        "n": 0
+      }
+    },
+    "portrait": {
+      "offered": 106,
+      "prior_geometry": 79,
+      "anchor": 100,
+      "combined": 99,
+      "alone": {
+        "n": 99,
+        "mae": 3.4478,
+        "constant_mae": 5.199,
+        "bias": -0.0547,
+        "below5": 77
+      },
+      "extra": {
+        "n": 20,
+        "mae": 3.5747,
+        "constant_mae": 5.5273,
+        "bias": -0.3829,
+        "below5": 15
+      },
+      "women": {
+        "n": 51,
+        "mae": 3.4907,
+        "constant_mae": 5.2037,
+        "bias": -0.0524,
+        "below5": 39
+      }
+    }
+  },
+  "field": {
+    "ara": {
+      "offered": 299,
+      "native": 111,
+      "resized": 106,
+      "repeated": 80,
+      "upper_lower": [
+        80,
+        0
+      ],
+      "support_native": 0,
+      "support_repeated": 0,
+      "support_by_anchor": [
+        0,
+        0
+      ]
+    }
+  },
+  "anchor_training": {
+    "upper": {
+      "n": 76,
+      "minimum": 0.8801
+    },
+    "lower": {
+      "n": 2,
+      "minimum": null
+    }
+  },
+  "domain_check": {
+    "studio": 76,
+    "ara": 80,
+    "within_fold_auc": 1.0
+  },
+  "stress": {
+    "original_repeat": 80,
+    "original_supported": 0,
+    "dim_jpeg": {
+      "geometry": 55,
+      "support": 0
+    },
+    "central_block": {
+      "geometry": 55,
+      "support": 0
+    }
+  }
+}

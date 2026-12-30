@@ -1,0 +1,42 @@
+{
+  "complete": {
+    "adults": 97,
+    "trials": 97,
+    "mae": 3.5342,
+    "comparator_mae": 5.0757,
+    "delta_ci95": [
+      -2.2001,
+      -0.9083
+    ]
+  },
+  "masked_rotated": {
+    "adults": 100,
+    "trials": 3052,
+    "mae": 3.8714,
+    "comparator_mae": 5.3934,
+    "delta_ci95": [
+      -2.1958,
+      -0.8353
+    ]
+  },
+  "common_support": {
+    "adults": 100,
+    "trials": 2778,
+    "mae": 3.8793,
+    "comparator_mae": 5.3493,
+    "delta_ci95": [
+      -1.9864,
+      -0.9242
+    ]
+  },
+  "two_frames_three_bands": {
+    "adults": 100,
+    "trials": 2593,
+    "mae": 4.0621,
+    "comparator_mae": 5.3934,
+    "delta_ci95": [
+      -1.974,
+      -0.6981
+    ]
+  }
+}

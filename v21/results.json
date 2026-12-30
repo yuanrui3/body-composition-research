@@ -1,0 +1,462 @@
+{
+  "device": "cpu",
+  "energy_fraction": [
+    0.8594,
+    0.9097,
+    0.9364,
+    0.939,
+    0.8488,
+    0.8723,
+    0.9005
+  ],
+  "full": {
+    "coverage": [
+      98,
+      96
+    ],
+    "paired": {
+      "all": {
+        "n": 96,
+        "v20": {
+          "n": 96,
+          "mae": 2.8852,
+          "bias": -0.0571,
+          "below5": 79,
+          "order_correct": 638,
+          "pairs": 739
+        },
+        "v21": {
+          "n": 96,
+          "mae": 2.8325,
+          "bias": -0.1457,
+          "below5": 81,
+          "order_correct": 637,
+          "pairs": 739
+        },
+        "difference": {
+          "delta": -0.0526,
+          "ci95": [
+            -0.24,
+            0.1295
+          ],
+          "helped": 48
+        }
+      },
+      "women": {
+        "n": 47,
+        "v20": {
+          "n": 47,
+          "mae": 2.5416,
+          "bias": -0.0025,
+          "below5": 41,
+          "order_correct": 133,
+          "pairs": 157
+        },
+        "v21": {
+          "n": 47,
+          "mae": 2.5331,
+          "bias": -0.0626,
+          "below5": 41,
+          "order_correct": 133,
+          "pairs": 157
+        },
+        "difference": {
+          "delta": -0.0085,
+          "ci95": [
+            -0.2485,
+            0.2386
+          ],
+          "helped": 21
+        }
+      },
+      "men": {
+        "n": 49,
+        "v20": {
+          "n": 49,
+          "mae": 3.2147,
+          "bias": -0.1094,
+          "below5": 38,
+          "order_correct": 137,
+          "pairs": 177
+        },
+        "v21": {
+          "n": 49,
+          "mae": 3.1198,
+          "bias": -0.2254,
+          "below5": 40,
+          "order_correct": 135,
+          "pairs": 177
+        },
+        "difference": {
+          "delta": -0.095,
+          "ci95": [
+            -0.383,
+            0.177
+          ],
+          "helped": 27
+        }
+      }
+    },
+    "stress": {
+      "all": {
+        "n": 100,
+        "original_mae": [
+          3.4081,
+          3.4772
+        ],
+        "test_mae": [
+          4.7025,
+          3.751
+        ],
+        "drift": [
+          3.83,
+          2.4073
+        ],
+        "drift_p90": [
+          5.6617,
+          3.9812
+        ],
+        "delta": {
+          "delta": -1.4227,
+          "ci95": [
+            -1.6121,
+            -1.2361
+          ],
+          "helped": 97
+        }
+      },
+      "women": {
+        "n": 51,
+        "original_mae": [
+          3.3901,
+          3.5008
+        ],
+        "test_mae": [
+          5.0141,
+          3.7268
+        ],
+        "drift": [
+          4.2869,
+          2.642
+        ],
+        "drift_p90": [
+          6.3896,
+          4.1771
+        ],
+        "delta": {
+          "delta": -1.6449,
+          "ci95": [
+            -1.9203,
+            -1.3701
+          ],
+          "helped": 50
+        }
+      },
+      "men": {
+        "n": 49,
+        "original_mae": [
+          3.4268,
+          3.4525
+        ],
+        "test_mae": [
+          4.378,
+          3.7762
+        ],
+        "drift": [
+          3.3544,
+          2.163
+        ],
+        "drift_p90": [
+          5.1735,
+          3.35
+        ],
+        "delta": {
+          "delta": -1.1914,
+          "ci95": [
+            -1.4455,
+            -0.9496
+          ],
+          "helped": 47
+        }
+      }
+    },
+    "before_gates": {
+      "n": 100,
+      "v20": {
+        "n": 100,
+        "mae": 2.9565,
+        "bias": -0.0644,
+        "below5": 81,
+        "order_correct": 702,
+        "pairs": 810
+      },
+      "v21": {
+        "n": 100,
+        "mae": 2.9613,
+        "bias": -0.2029,
+        "below5": 82,
+        "order_correct": 703,
+        "pairs": 810
+      },
+      "difference": {
+        "delta": 0.0048,
+        "ci95": [
+          -0.188,
+          0.2101
+        ],
+        "helped": 49
+      }
+    },
+    "offered": 106
+  },
+  "upper": {
+    "coverage": [
+      75,
+      73
+    ],
+    "paired": {
+      "all": {
+        "n": 73,
+        "v20": {
+          "n": 73,
+          "mae": 4.2552,
+          "bias": 0.0429,
+          "below5": 50,
+          "order_correct": 346,
+          "pairs": 440
+        },
+        "v21": {
+          "n": 73,
+          "mae": 3.9037,
+          "bias": 0.049,
+          "below5": 46,
+          "order_correct": 361,
+          "pairs": 440
+        },
+        "difference": {
+          "delta": -0.3514,
+          "ci95": [
+            -0.5933,
+            -0.1016
+          ],
+          "helped": 47
+        }
+      },
+      "women": {
+        "n": 39,
+        "v20": {
+          "n": 39,
+          "mae": 3.9523,
+          "bias": 0.2692,
+          "below5": 27,
+          "order_correct": 70,
+          "pairs": 105
+        },
+        "v21": {
+          "n": 39,
+          "mae": 3.6716,
+          "bias": 0.2257,
+          "below5": 24,
+          "order_correct": 73,
+          "pairs": 105
+        },
+        "difference": {
+          "delta": -0.2807,
+          "ci95": [
+            -0.658,
+            0.094
+          ],
+          "helped": 23
+        }
+      },
+      "men": {
+        "n": 34,
+        "v20": {
+          "n": 34,
+          "mae": 4.6025,
+          "bias": -0.2168,
+          "below5": 23,
+          "order_correct": 51,
+          "pairs": 92
+        },
+        "v21": {
+          "n": 34,
+          "mae": 4.17,
+          "bias": -0.1537,
+          "below5": 22,
+          "order_correct": 61,
+          "pairs": 92
+        },
+        "difference": {
+          "delta": -0.4326,
+          "ci95": [
+            -0.7283,
+            -0.138
+          ],
+          "helped": 24
+        }
+      }
+    },
+    "stress": {
+      "all": {
+        "n": 76,
+        "original_mae": [
+          4.399,
+          4.0164
+        ],
+        "test_mae": [
+          4.213,
+          4.1152
+        ],
+        "drift": [
+          1.0972,
+          1.4805
+        ],
+        "drift_p90": [
+          2.2367,
+          3.1693
+        ],
+        "delta": {
+          "delta": 0.3832,
+          "ci95": [
+            0.1909,
+            0.5824
+          ],
+          "helped": 27
+        }
+      },
+      "women": {
+        "n": 41,
+        "original_mae": [
+          3.9649,
+          3.6582
+        ],
+        "test_mae": [
+          3.9528,
+          4.0018
+        ],
+        "drift": [
+          1.007,
+          1.3899
+        ],
+        "drift_p90": [
+          1.9087,
+          3.2925
+        ],
+        "delta": {
+          "delta": 0.3829,
+          "ci95": [
+            0.1051,
+            0.6579
+          ],
+          "helped": 14
+        }
+      },
+      "men": {
+        "n": 35,
+        "original_mae": [
+          4.9074,
+          4.436
+        ],
+        "test_mae": [
+          4.5179,
+          4.248
+        ],
+        "drift": [
+          1.203,
+          1.5866
+        ],
+        "drift_p90": [
+          2.4719,
+          3.0208
+        ],
+        "delta": {
+          "delta": 0.3836,
+          "ci95": [
+            0.1059,
+            0.6629
+          ],
+          "helped": 13
+        }
+      }
+    },
+    "before_gates": {
+      "n": 76,
+      "v20": {
+        "n": 76,
+        "mae": 4.399,
+        "bias": -0.1295,
+        "below5": 51,
+        "order_correct": 364,
+        "pairs": 479
+      },
+      "v21": {
+        "n": 76,
+        "mae": 4.0164,
+        "bias": -0.08,
+        "below5": 47,
+        "order_correct": 381,
+        "pairs": 479
+      },
+      "difference": {
+        "delta": -0.3825,
+        "ci95": [
+          -0.6161,
+          -0.1377
+        ],
+        "helped": 50
+      }
+    },
+    "offered": 106
+  },
+  "field": {
+    "n": 299,
+    "geometry": 80,
+    "domain_auc": [
+      1.0,
+      1.0
+    ],
+    "v20": {
+      "native": 0,
+      "repeated": 0,
+      "threshold": 0.8801,
+      "native_cosine_quantiles": [
+        0.7671,
+        0.8146,
+        0.8635
+      ],
+      "repeat_dim_jpeg_block": [
+        0,
+        0
+      ]
+    },
+    "v21": {
+      "native": 0,
+      "repeated": 0,
+      "threshold": 0.9421,
+      "native_cosine_quantiles": [
+        0.6858,
+        0.7542,
+        0.8154
+      ],
+      "repeat_dim_jpeg_block": [
+        0,
+        0
+      ]
+    },
+    "v21_expanded": {
+      "native": 0,
+      "repeated": 0,
+      "threshold": 0.9421,
+      "native_cosine_quantiles": [
+        0.6858,
+        0.7542,
+        0.8154
+      ],
+      "repeat_dim_jpeg_block": [
+        0,
+        0
+      ]
+    }
+  }
+}

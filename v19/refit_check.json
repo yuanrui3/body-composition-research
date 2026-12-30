@@ -1,0 +1,164 @@
+{
+  "all": {
+    "offered": 106,
+    "original_coverage_v18_v19": [
+      99,
+      99
+    ],
+    "three_framing_coverage_v18_v19": [
+      99,
+      99
+    ],
+    "original_mae": {
+      "n": 98,
+      "v18": 3.7687,
+      "v19": 3.8371,
+      "v19_minus_v18": {
+        "delta": 0.0684,
+        "ci95": [
+          -0.068,
+          0.1942
+        ],
+        "helped": 41
+      }
+    },
+    "three_framing_range": {
+      "n": 98,
+      "v18": 0.5657,
+      "v19": 0.3151,
+      "v19_minus_v18": {
+        "delta": -0.2507,
+        "ci95": [
+          -0.3242,
+          -0.1837
+        ],
+        "helped": 75
+      }
+    },
+    "three_framing_mae": {
+      "n": 98,
+      "v18": 3.8251,
+      "v19": 3.8326,
+      "v19_minus_v18": {
+        "delta": 0.0075,
+        "ci95": [
+          -0.1066,
+          0.1157
+        ],
+        "helped": 45
+      }
+    },
+    "range_p90_v18_v19": [
+      1.01,
+      0.5347
+    ]
+  },
+  "women": {
+    "offered": 51,
+    "original_coverage_v18_v19": [
+      50,
+      50
+    ],
+    "three_framing_coverage_v18_v19": [
+      50,
+      50
+    ],
+    "original_mae": {
+      "n": 49,
+      "v18": 3.4962,
+      "v19": 3.5775,
+      "v19_minus_v18": {
+        "delta": 0.0813,
+        "ci95": [
+          -0.1294,
+          0.2855
+        ],
+        "helped": 19
+      }
+    },
+    "three_framing_range": {
+      "n": 49,
+      "v18": 0.6222,
+      "v19": 0.3463,
+      "v19_minus_v18": {
+        "delta": -0.2759,
+        "ci95": [
+          -0.3815,
+          -0.1739
+        ],
+        "helped": 39
+      }
+    },
+    "three_framing_mae": {
+      "n": 49,
+      "v18": 3.5339,
+      "v19": 3.5398,
+      "v19_minus_v18": {
+        "delta": 0.0059,
+        "ci95": [
+          -0.1747,
+          0.1801
+        ],
+        "helped": 21
+      }
+    },
+    "range_p90_v18_v19": [
+      1.1229,
+      0.6607
+    ]
+  },
+  "men": {
+    "offered": 55,
+    "original_coverage_v18_v19": [
+      49,
+      49
+    ],
+    "three_framing_coverage_v18_v19": [
+      49,
+      49
+    ],
+    "original_mae": {
+      "n": 49,
+      "v18": 4.0411,
+      "v19": 4.0967,
+      "v19_minus_v18": {
+        "delta": 0.0556,
+        "ci95": [
+          -0.105,
+          0.2127
+        ],
+        "helped": 22
+      }
+    },
+    "three_framing_range": {
+      "n": 49,
+      "v18": 0.5092,
+      "v19": 0.2838,
+      "v19_minus_v18": {
+        "delta": -0.2254,
+        "ci95": [
+          -0.3302,
+          -0.1308
+        ],
+        "helped": 36
+      }
+    },
+    "three_framing_mae": {
+      "n": 49,
+      "v18": 4.1163,
+      "v19": 4.1254,
+      "v19_minus_v18": {
+        "delta": 0.0092,
+        "ci95": [
+          -0.1209,
+          0.1423
+        ],
+        "helped": 24
+      }
+    },
+    "range_p90_v18_v19": [
+      0.8479,
+      0.4742
+    ]
+  }
+}

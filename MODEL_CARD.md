@@ -1,4 +1,4 @@
-# Model card · v6–v14
+# Model card · v6–v21
 
 ## Purpose and boundaries
 
@@ -26,6 +26,15 @@ For v6 and v7, input files should show one consenting adult with visible shoulde
 These commands report geometry by default. Numerical output requires explicit confirmation of the original studio protocol and research mode. Neither a successful reconstruction nor a matching resolution establishes accuracy on new images.
 
 The [walking transfer test](v11/walk/README.md) uses newly fitted side-silhouette regressions. Its deliberately extrapolated results expose failure outside the training range. The [measurement simulation](v11/noise/README.md) propagates shape measurement errors through anthropometric regressions. Neither study establishes the accuracy of the RGB photo models.
+
+## Experimental models through v21
+
+* [v15](v15/README.md) pools partially visible torso widths. Its rotation study uses synthetic projections. [v16](v16/README.md) tested forearm appearance on selected stills without direct muscle-definition or visible-vein ratings.
+* [v17](v17/README.md) uses BodyM silhouette pretraining. [v18](v18/README.md) uses a frozen ResNet feature extractor. [v19](v19/README.md) checks how consistently the pose can be recovered under framing changes.
+* [v20](v20/README.md) combines six aligned regions with a pairwise ordering term. [v21](v21/README.md) learns to suppress directions associated with five synthetic image transformations. The main estimator requires two distinct supported captures. Never substitute two crops of one photo. The upper-body experiment uses a separate single-photo regression.
+* For v15–v21 this release includes research implementations and aggregate statistics. Refitting needs authorized source data. We omit fitted weights from these versions, participant-level arrays, study photographs, galleries and feedback. Never commit private rerun outputs.
+
+The latest studies reuse a small studio cohort. The full v21 model improved simulated stability, yet rejected more adults. Lean women remained overestimated. The 299-image coverage test includes no verified body-fat references. None of these models is validated for clinical use, individual health judgments, monitoring change or deployment on social media.
 
 ## Interpretation and failure modes
 

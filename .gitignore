@@ -51,3 +51,17 @@ movies/
 [0-9][0-9][0-9].json
 features.json
 historical.json
+
+# Private refits and external checkpoints from the v15–v21 studies
+/v15/weights.json
+/v16/shadow.json
+/v16/vessels.json
+/v17/weights.json
+/v18/weights.json
+/v20/weights.json
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npz.tmp
+*.npy.tmp

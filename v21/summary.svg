@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="518" viewBox="0 0 1060 518" role="img" aria-labelledby="title desc">
+<title id="title">The effect of v21 on studio error and sensitivity</title>
+<desc id="desc">Full-model sensitivity decreased, upper-crop sensitivity increased, and neither version accepted a field image.</desc>
+<rect width="1060" height="518" fill="#ffffff"/>
+<text x="32" y="43" fill="#15324a" font-family="Arial, sans-serif" font-size="31" font-weight="700">What changed with v21?</text>
+<text x="32" y="76" fill="#415f72" font-family="Arial, sans-serif" font-size="19" font-weight="400">Mean absolute error and shift in percentage points. Smaller values are better.</text>
+<rect x="806" y="28" width="24.00" height="14" fill="#58728c" rx="3"/>
+<text x="839" y="42" fill="#58728c" font-family="Arial, sans-serif" font-size="19" font-weight="700">v20</text>
+<rect x="910" y="28" width="24.00" height="14" fill="#007563" rx="3"/>
+<text x="943" y="42" fill="#007563" font-family="Arial, sans-serif" font-size="19" font-weight="700">v21</text>
+<text x="32" y="123" fill="#15324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Standard studio error</text>
+<text x="32" y="148" fill="#415f72" font-family="Arial, sans-serif" font-size="17" font-weight="400">96 adults</text>
+<rect x="308" y="103" width="389.50" height="17" fill="#58728c" rx="3"/>
+<text x="708.502" y="118" fill="#58728c" font-family="Arial, sans-serif" font-size="18" font-weight="700">2.89</text>
+<rect x="308" y="130" width="382.39" height="17" fill="#007563" rx="3"/>
+<text x="701.3875" y="145" fill="#007563" font-family="Arial, sans-serif" font-size="18" font-weight="700">2.83</text>
+<text x="32" y="203" fill="#15324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Upper crop error</text>
+<text x="32" y="228" fill="#415f72" font-family="Arial, sans-serif" font-size="17" font-weight="400">73 adults</text>
+<rect x="308" y="183" width="574.45" height="17" fill="#58728c" rx="3"/>
+<text x="893.452" y="198" fill="#58728c" font-family="Arial, sans-serif" font-size="18" font-weight="700">4.26</text>
+<rect x="308" y="210" width="527.00" height="17" fill="#007563" rx="3"/>
+<text x="845.9995" y="225" fill="#007563" font-family="Arial, sans-serif" font-size="18" font-weight="700">3.90</text>
+<text x="32" y="283" fill="#15324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Full model shift</text>
+<text x="32" y="308" fill="#415f72" font-family="Arial, sans-serif" font-size="17" font-weight="400">100 adults</text>
+<rect x="308" y="263" width="517.05" height="17" fill="#58728c" rx="3"/>
+<text x="836.05" y="278" fill="#58728c" font-family="Arial, sans-serif" font-size="18" font-weight="700">3.83</text>
+<rect x="308" y="290" width="324.99" height="17" fill="#007563" rx="3"/>
+<text x="643.9855" y="305" fill="#007563" font-family="Arial, sans-serif" font-size="18" font-weight="700">2.41</text>
+<text x="32" y="363" fill="#15324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Upper crop shift</text>
+<text x="32" y="388" fill="#415f72" font-family="Arial, sans-serif" font-size="17" font-weight="400">76 adults</text>
+<rect x="308" y="343" width="148.12" height="17" fill="#58728c" rx="3"/>
+<text x="467.12199999999996" y="358" fill="#58728c" font-family="Arial, sans-serif" font-size="18" font-weight="700">1.10</text>
+<rect x="308" y="370" width="199.87" height="17" fill="#007563" rx="3"/>
+<text x="518.8675" y="385" fill="#007563" font-family="Arial, sans-serif" font-size="18" font-weight="700">1.48</text>
+<rect x="32" y="416" width="995.00" height="1" fill="#c5d3dc" rx="3"/>
+<text x="32" y="449" fill="#415f72" font-family="Arial, sans-serif" font-size="18" font-weight="400">Shift measures how much the output moved after simulated changes to lighting and framing.</text>
+<text x="32" y="490" fill="#15324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Field photos   /   80 of 299 passed repeat geometry checks. Neither model accepted any.</text>
+</svg>

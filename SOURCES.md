@@ -18,6 +18,12 @@ This repository distributes an independent analysis, fitted statistical paramete
 
 The [paired-visit protocol](v10/change/README.md) is available for authorized use by a data holder. No MetabolicMosaic records or images were acquired or evaluated.
 
+## Additional sources for v15–v21
+
+The v17 experiment uses the training partition of BodyM. The v18–v21 image studies reuse the original studio recordings at native resolution. The frozen feature extractor uses the first three residual stages of a local torchvision Keypoint R-CNN ResNet-50 backbone. The [exporter](v18/export.py) verifies the expected checkpoint hash. No pretrained detector files are distributed.
+
+The competition sensitivity check used six published illustrations in the top row of Figure 1A in [Hulmi et al. (2017)](https://doi.org/10.3389/fphys.2016.00689), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We compared repeat crops and report aggregate stability only. Group measurements in the article cannot be assigned to the photographed individuals. No illustrations or individual outputs are included here.
+
 ## Software and rights
 
 The [MediaPipe pose models](https://github.com/google-ai-edge/mediapipe/tree/v0.10.21/mediapipe/modules) come from the installed wheel. The local converter rebuilds a detector using the [ONNX format](https://github.com/onnx/onnx/blob/v1.15.0/onnx/onnx.proto). The repository omits the original model files and the converted binary. The dependencies, source datasets and any third-party models retain their own terms. References to their licenses apply only to the identified materials. This release grants no blanket license to the code or fitted parameters.
